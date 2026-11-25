@@ -1,5 +1,6 @@
 import argparse
 import math
+import random
 from pathlib import Path
 
 import torch
@@ -8,10 +9,11 @@ from torch.utils.data import DataLoader
 from tqdm import tqdm
 from transformers import get_linear_schedule_with_warmup
 
-from src.config import MODEL_DIR, SEED
+from src.checkpoint import load_checkpoint, save_checkpoint
+from src.config import MODEL_DIR, RUN_DIR, SEED
 from src.data import load_catalog, load_split, product_text, review_texts
 from src.dense import N_REVIEWS, Encoder
-from src.utils import set_seed
+from src.utils import load_json, set_seed
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
@@ -22,11 +24,15 @@ if __name__ == "__main__":
     parser.add_argument("--lr", type=float, default=2e-5)
     parser.add_argument("--warmup-ratio", type=float, default=0.06)
     parser.add_argument("--scale", type=float, default=20.0)
+    parser.add_argument("--negatives", default=None)
+    parser.add_argument("--neg-start", type=int, default=2)
+    parser.add_argument("--neg-end", type=int, default=50)
     args = parser.parse_args()
 
     set_seed()
     products = {it["item_id"]: product_text(it) for it in load_catalog()}
     train, _ = load_split()
+    negatives = load_json(RUN_DIR.parent / "negatives" / f"{args.negatives}.json") if args.negatives else None
 
     encoder = Encoder(args.base)
     encoder.model.gradient_checkpointing_enable(gradient_checkpointing_kwargs={"use_reentrant": False})
@@ -53,25 +59,20 @@ if __name__ == "__main__":
 
     out = Path(args.out)
     ckpt_path = out / "checkpoint.pt"
-    start_epoch = 0
-    if ckpt_path.exists():
-        state = torch.load(ckpt_path, weights_only=False)
-        encoder.model.load_state_dict(state["model"])
-        optimizer.load_state_dict(state["optimizer"])
-        scheduler.load_state_dict(state["scheduler"])
-        torch.set_rng_state(state["cpu_rng"])
-        torch.cuda.set_rng_state_all(state["cuda_rng"])
-        start_epoch = state["epoch"]
-        print(f"resumed from epoch {start_epoch}")
+    start_epoch = load_checkpoint(ckpt_path, encoder.model, optimizer, scheduler)
 
     step = start_epoch * steps_per_epoch
     for epoch in range(start_epoch, args.epochs):
+        rng = random.Random(SEED + epoch)
         bar = tqdm(make_loader(epoch), desc=f"epoch {epoch + 1}/{args.epochs}")
         for idx in bar:
             batch = [train[i] for i in idx.tolist()]
+            doc_ids = [x["item_id"] for x in batch]
+            if negatives:
+                doc_ids += [rng.choice(negatives[x["query_id"]][args.neg_start : args.neg_end]) for x in batch]
             with torch.autocast("cuda", dtype=torch.bfloat16):
                 q = encoder([t for x in batch for t in review_texts(x)]).view(len(batch), N_REVIEWS, -1).mean(1)
-                p = encoder([products[x["item_id"]] for x in batch])
+                p = encoder([products[i] for i in doc_ids])
             scores = args.scale * F.normalize(q.float(), dim=-1) @ F.normalize(p.float(), dim=-1).T
             loss = F.cross_entropy(scores, torch.arange(len(batch), device=scores.device))
             loss.backward()
@@ -84,21 +85,7 @@ if __name__ == "__main__":
             if step % 50 == 0:
                 print(f"step {step}/{total_steps} loss {loss.item():.4f}", flush=True)
 
-        out.mkdir(parents=True, exist_ok=True)
-        tmp = ckpt_path.with_suffix(".tmp")
-        torch.save(
-            {
-                "model": encoder.model.state_dict(),
-                "optimizer": optimizer.state_dict(),
-                "scheduler": scheduler.state_dict(),
-                "cpu_rng": torch.get_rng_state(),
-                "cuda_rng": torch.cuda.get_rng_state_all(),
-                "epoch": epoch + 1,
-            },
-            tmp,
-        )
-        tmp.replace(ckpt_path)
-        print(f"checkpoint saved after epoch {epoch + 1}", flush=True)
+        save_checkpoint(ckpt_path, encoder.model, optimizer, scheduler, epoch + 1)
 
     encoder.model.save_pretrained(out)
     encoder.tokenizer.save_pretrained(out)
