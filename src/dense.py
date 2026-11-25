@@ -13,13 +13,21 @@ class Encoder:
         self.max_len = max_len
         self.device = device
 
-    def __call__(self, texts):
-        batch = self.tokenizer(
-            texts, padding=True, truncation=True, max_length=self.max_len, return_tensors="pt"
-        ).to(self.device)
+    def _pool(self, batch):
         hidden = self.model(**batch).last_hidden_state
         mask = batch["attention_mask"].unsqueeze(-1).to(hidden.dtype)
         return (hidden * mask).sum(1) / mask.sum(1).clamp(min=1e-9)
+
+    def __call__(self, texts, chunk_size=128):
+        enc = self.tokenizer(texts, truncation=True, max_length=self.max_len)
+        order = sorted(range(len(texts)), key=lambda i: len(enc["input_ids"][i]))
+        parts = []
+        for s in range(0, len(order), chunk_size):
+            idx = order[s : s + chunk_size]
+            batch = self.tokenizer.pad({k: [v[i] for i in idx] for k, v in enc.items()}, return_tensors="pt")
+            parts.append(self._pool(batch.to(self.device)))
+        out = torch.cat(parts)
+        return out[torch.argsort(torch.tensor(order, device=out.device))]
 
     @torch.no_grad()
     def encode(self, texts, batch_size=256, desc="encode"):
