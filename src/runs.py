@@ -6,8 +6,8 @@ from .utils import load_json, save_json
 METRIC_KS = (1, 10, 100)
 
 
-def evaluate(run, gold):
-    metrics = {f"R@{k}": sum(gold[q] in run[q][:k] for q in gold) / len(gold) for k in METRIC_KS}
+def evaluate(run, gold, ks=METRIC_KS):
+    metrics = {f"R@{k}": sum(gold[q] in run[q][:k] for q in gold) / len(gold) for k in ks}
     rr = [1 / (run[q].index(gold[q]) + 1) if gold[q] in run[q] else 0.0 for q in gold]
     metrics["MRR"] = sum(rr) / len(rr)
     return metrics
