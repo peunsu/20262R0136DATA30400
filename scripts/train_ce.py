@@ -1,0 +1,106 @@
+import argparse
+import math
+import random
+from pathlib import Path
+
+import torch
+import torch.nn.functional as F
+from torch.utils.data import DataLoader
+from tqdm import tqdm
+from transformers import get_linear_schedule_with_warmup
+from transformers.optimization import Adafactor
+
+from src.checkpoint import load_checkpoint, save_checkpoint
+from src.config import MODEL_DIR, RUN_DIR, SEED
+from src.cross import load_reranker
+from src.data import load_catalog, load_split, product_text, review_texts
+from src.utils import load_json, set_seed
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--base", default="cross-encoder/ms-marco-MiniLM-L-6-v2")
+    parser.add_argument("--negatives", default="contriever-ltr-hn")
+    parser.add_argument("--out", default=str(MODEL_DIR / "ce-minilm"))
+    parser.add_argument("--group-size", type=int, default=16)
+    parser.add_argument("--neg-start", type=int, default=0)
+    parser.add_argument("--neg-end", type=int, default=100)
+    parser.add_argument("--queries-per-step", type=int, default=16)
+    parser.add_argument("--epochs", type=int, default=2)
+    parser.add_argument("--lr", type=float, default=2e-5)
+    parser.add_argument("--warmup-ratio", type=float, default=0.06)
+    parser.add_argument("--review-len", type=int, default=64)
+    parser.add_argument("--grad-checkpointing", action="store_true")
+    parser.add_argument("--loss", choices=["listwise", "pointwise"], default="listwise")
+    parser.add_argument("--optimizer", choices=["adamw", "adafactor"], default="adamw")
+    parser.add_argument("--weight-decay", type=float, default=0.01)
+    args = parser.parse_args()
+
+    set_seed()
+    catalog = load_catalog()
+    train, _ = load_split()
+    negatives = load_json(RUN_DIR.parent / "negatives" / f"{args.negatives}.json")
+
+    ce = load_reranker(args.base, review_len=args.review_len)
+    docs = dict(zip((it["item_id"] for it in catalog), ce.tokenize_docs([product_text(it) for it in catalog])))
+    queries = ce.tokenize_queries([review_texts(x) for x in train])
+    if args.grad_checkpointing:
+        ce.model.gradient_checkpointing_enable(gradient_checkpointing_kwargs={"use_reentrant": False})
+    ce.model.train()
+
+    def make_loader(epoch):
+        return DataLoader(
+            list(range(len(train))),
+            batch_size=args.queries_per_step,
+            shuffle=True,
+            drop_last=True,
+            generator=torch.Generator().manual_seed(SEED + epoch),
+        )
+
+    steps_per_epoch = len(make_loader(0))
+    total_steps = steps_per_epoch * args.epochs
+    if args.optimizer == "adafactor":
+        optimizer = Adafactor(
+            ce.model.parameters(), lr=args.lr, weight_decay=args.weight_decay,
+            scale_parameter=False, relative_step=False, warmup_init=False,
+        )
+    else:
+        optimizer = torch.optim.AdamW(ce.model.parameters(), lr=args.lr, weight_decay=args.weight_decay)
+    scheduler = get_linear_schedule_with_warmup(optimizer, math.ceil(total_steps * args.warmup_ratio), total_steps)
+
+    out = Path(args.out)
+    ckpt_path = out / "checkpoint.pt"
+    start_epoch = load_checkpoint(ckpt_path, ce.model, optimizer, scheduler)
+
+    step = start_epoch * steps_per_epoch
+    for epoch in range(start_epoch, args.epochs):
+        rng = random.Random(SEED + epoch)
+        bar = tqdm(make_loader(epoch), desc=f"epoch {epoch + 1}/{args.epochs}")
+        for idx in bar:
+            pairs = []
+            for i in idx.tolist():
+                x = train[i]
+                pool = negatives[x["query_id"]][args.neg_start : args.neg_end]
+                for d in [x["item_id"], *rng.sample(pool, args.group_size - 1)]:
+                    pairs.append((queries[i], docs[d]))
+            with torch.autocast("cuda", dtype=torch.bfloat16):
+                if args.loss == "listwise":
+                    logits = ce(pairs).float().view(len(idx), args.group_size)
+                    loss = F.cross_entropy(logits, torch.zeros(len(idx), dtype=torch.long, device=logits.device))
+                else:
+                    labels = torch.tensor([1] + [0] * (args.group_size - 1)).repeat(len(idx))
+                    loss = ce.pointwise_loss(pairs, labels)
+            loss.backward()
+            torch.nn.utils.clip_grad_norm_(ce.model.parameters(), 1.0)
+            optimizer.step()
+            scheduler.step()
+            optimizer.zero_grad()
+            step += 1
+            bar.set_postfix(loss=f"{loss.item():.4f}")
+            if step % 100 == 0:
+                print(f"step {step}/{total_steps} loss {loss.item():.4f}", flush=True)
+        save_checkpoint(ckpt_path, ce.model, optimizer, scheduler, epoch + 1)
+
+    ce.model.save_pretrained(out)
+    ce.tokenizer.save_pretrained(out)
+    ckpt_path.unlink()
+    print(f"saved {out}")
