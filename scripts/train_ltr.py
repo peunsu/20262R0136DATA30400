@@ -18,8 +18,8 @@ from src.dense import N_REVIEWS, Encoder, search
 from src.runs import evaluate
 from src.utils import load_json, set_seed
 
-TUNING_FIELDS = ["batch_size", "lr", "epochs", "scale", "similarity", "warmup_ratio", "negatives",
-                 "R@10", "R@50", "R@100", "MRR", "train_min"]
+TUNING_FIELDS = ["batch_size", "lr", "epochs", "scale", "similarity", "warmup_ratio", "negatives", "neg_start",
+                 "neg_end", "batching", "refresh_from", "R@10", "R@50", "R@100", "MRR", "train_min"]
 
 
 def log_tuning(path, row):
@@ -46,6 +46,8 @@ if __name__ == "__main__":
     parser.add_argument("--negatives", default=None)
     parser.add_argument("--neg-start", type=int, default=2)
     parser.add_argument("--neg-end", type=int, default=50)
+    parser.add_argument("--batching", choices=["random", "category"], default="random")
+    parser.add_argument("--refresh-from", type=int, default=0)
     parser.add_argument("--no-save", action="store_true")
     parser.add_argument("--eval", action="store_true")
     parser.add_argument("--tuning-log", default=str(RESULTS_PATH.parent / "tuning_stage1.csv"))
@@ -53,6 +55,7 @@ if __name__ == "__main__":
 
     set_seed()
     products = {it["item_id"]: product_text(it) for it in load_catalog()}
+    ids = list(products)
     train, val = load_split()
     negatives = load_json(RUN_DIR.parent / "negatives" / f"{args.negatives}.json") if args.negatives else None
 
@@ -60,16 +63,39 @@ if __name__ == "__main__":
     encoder.model.gradient_checkpointing_enable(gradient_checkpointing_kwargs={"use_reentrant": False})
     encoder.model.train()
 
-    def make_loader(epoch):
-        return DataLoader(
+    def mine(depth):
+        docs = encoder.encode([products[i] for i in ids], desc="refresh products")
+        queries = encoder.encode_groups([review_texts(x) for x in train], desc="refresh train")
+        top = search(queries, docs, depth + 1, args.similarity)
+        encoder.model.train()
+        return {x["query_id"]: [ids[j] for j in row if ids[j] != x["item_id"]][:depth] for x, row in zip(train, top)}
+
+    def category_batches(epoch):
+        rng = random.Random(SEED + epoch)
+        rank = {}
+
+        def key(i):
+            parts = train[i]["category_path"].split(" > ")
+            return [rank.setdefault(" > ".join(parts[: d + 1]), rng.random()) for d in range(len(parts))] + [rng.random()]
+
+        order = sorted(range(len(train)), key=key)
+        batches = [order[s : s + args.batch_size] for s in range(0, len(order) - args.batch_size + 1, args.batch_size)]
+        rng.shuffle(batches)
+        return batches
+
+    def make_batches(epoch):
+        if args.batching == "category":
+            return category_batches(epoch)
+        loader = DataLoader(
             list(range(len(train))),
             batch_size=args.batch_size,
             shuffle=True,
             drop_last=True,
             generator=torch.Generator().manual_seed(SEED + epoch),
         )
+        return [idx.tolist() for idx in loader]
 
-    steps_per_epoch = len(make_loader(0))
+    steps_per_epoch = len(make_batches(0))
     total_steps = steps_per_epoch * args.epochs
     no_decay = ("bias", "LayerNorm.weight")
     params = [
@@ -87,9 +113,12 @@ if __name__ == "__main__":
     step = start_epoch * steps_per_epoch
     for epoch in range(start_epoch, args.epochs):
         rng = random.Random(SEED + epoch)
-        bar = tqdm(make_loader(epoch), desc=f"epoch {epoch + 1}/{args.epochs}")
+        if args.refresh_from and epoch + 1 >= args.refresh_from:
+            negatives = mine(args.neg_end)
+            print(f"refreshed negatives for epoch {epoch + 1}", flush=True)
+        bar = tqdm(make_batches(epoch), desc=f"epoch {epoch + 1}/{args.epochs}")
         for idx in bar:
-            batch = [train[i] for i in idx.tolist()]
+            batch = [train[i] for i in idx]
             doc_ids = [x["item_id"] for x in batch]
             if negatives:
                 doc_ids += [rng.choice(negatives[x["query_id"]][args.neg_start : args.neg_end]) for x in batch]
@@ -100,6 +129,9 @@ if __name__ == "__main__":
             if args.similarity == "cos":
                 q, p = F.normalize(q, dim=-1), F.normalize(p, dim=-1)
             scores = args.scale * q @ p.T
+            dup = torch.tensor([[d == x["item_id"] for d in doc_ids] for x in batch], device=scores.device)
+            dup.fill_diagonal_(False)
+            scores = scores.masked_fill(dup, float("-inf"))
             loss = F.cross_entropy(scores, torch.arange(len(batch), device=scores.device))
             loss.backward()
             torch.nn.utils.clip_grad_norm_(encoder.model.parameters(), 1.0)
@@ -122,7 +154,6 @@ if __name__ == "__main__":
         print(f"saved {out}")
 
     if args.eval:
-        ids = list(products)
         docs = encoder.encode([products[i] for i in ids], desc="products")
         queries = encoder.encode_groups([review_texts(x) for x in val], desc="val reviews")
         top = search(queries, docs, 100, args.similarity)
@@ -131,6 +162,8 @@ if __name__ == "__main__":
         log_tuning(args.tuning_log, {
             "batch_size": args.batch_size, "lr": args.lr, "epochs": args.epochs, "scale": args.scale,
             "similarity": args.similarity, "warmup_ratio": args.warmup_ratio, "negatives": args.negatives or "",
+            "neg_start": args.neg_start if negatives else "", "neg_end": args.neg_end if negatives else "",
+            "batching": args.batching, "refresh_from": args.refresh_from or "",
             **{k: f"{v:.4f}" for k, v in metrics.items()}, "train_min": f"{train_min:.1f}",
         })
         print("val " + " ".join(f"{k}={v:.4f}" for k, v in metrics.items()) + f" train_min={train_min:.1f}", flush=True)
