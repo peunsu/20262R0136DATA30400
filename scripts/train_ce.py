@@ -29,6 +29,9 @@ if __name__ == "__main__":
     parser.add_argument("--lr", type=float, default=2e-5)
     parser.add_argument("--warmup-ratio", type=float, default=0.06)
     parser.add_argument("--review-len", type=int, default=64)
+    parser.add_argument("--max-len", type=int, default=512)
+    parser.add_argument("--input-mode", default="concat")
+    parser.add_argument("--micro-queries", type=int, default=0)
     parser.add_argument("--grad-checkpointing", action="store_true")
     parser.add_argument("--loss", choices=["listwise", "pointwise"], default="listwise")
     parser.add_argument("--optimizer", choices=["adamw", "adafactor"], default="adamw")
@@ -40,7 +43,8 @@ if __name__ == "__main__":
     train, _ = load_split()
     negatives = load_json(RUN_DIR.parent / "negatives" / f"{args.negatives}.json")
 
-    ce = load_reranker(args.base, review_len=args.review_len)
+    mode = {"mode": args.input_mode} if args.input_mode != "concat" else {}
+    ce = load_reranker(args.base, max_len=args.max_len, review_len=args.review_len, **mode)
     docs = dict(zip((it["item_id"] for it in catalog), ce.tokenize_docs([product_text(it) for it in catalog])))
     queries = ce.tokenize_queries([review_texts(x) for x in train])
     if args.grad_checkpointing:
@@ -82,22 +86,28 @@ if __name__ == "__main__":
                 pool = negatives[x["query_id"]][args.neg_start : args.neg_end]
                 for d in [x["item_id"], *rng.sample(pool, args.group_size - 1)]:
                     pairs.append((queries[i], docs[d]))
-            with torch.autocast("cuda", dtype=torch.bfloat16):
-                if args.loss == "listwise":
-                    logits = ce(pairs).float().view(len(idx), args.group_size)
-                    loss = F.cross_entropy(logits, torch.zeros(len(idx), dtype=torch.long, device=logits.device))
-                else:
-                    labels = torch.tensor([1] + [0] * (args.group_size - 1)).repeat(len(idx))
-                    loss = ce.pointwise_loss(pairs, labels)
-            loss.backward()
+            micro = args.micro_queries or len(idx)
+            total = 0.0
+            for s in range(0, len(idx), micro):
+                part = pairs[s * args.group_size : (s + micro) * args.group_size]
+                n = len(part) // args.group_size
+                with torch.autocast("cuda", dtype=torch.bfloat16):
+                    if args.loss == "listwise":
+                        logits = ce(part).float().view(n, args.group_size)
+                        loss = F.cross_entropy(logits, torch.zeros(n, dtype=torch.long, device=logits.device))
+                    else:
+                        labels = torch.tensor([1] + [0] * (args.group_size - 1)).repeat(n)
+                        loss = ce.pointwise_loss(part, labels)
+                (loss * n / len(idx)).backward()
+                total += loss.item() * n / len(idx)
             torch.nn.utils.clip_grad_norm_(ce.model.parameters(), 1.0)
             optimizer.step()
             scheduler.step()
             optimizer.zero_grad()
             step += 1
-            bar.set_postfix(loss=f"{loss.item():.4f}")
+            bar.set_postfix(loss=f"{total:.4f}")
             if step % 100 == 0:
-                print(f"step {step}/{total_steps} loss {loss.item():.4f}", flush=True)
+                print(f"step {step}/{total_steps} loss {total:.4f}", flush=True)
         save_checkpoint(ckpt_path, ce.model, optimizer, scheduler, epoch + 1)
 
     ce.model.save_pretrained(out)
