@@ -1,5 +1,6 @@
 import argparse
 
+from src.bm25 import BM25, tokenize_all
 from src.config import RUN_DIR
 from src.data import load_catalog, load_split, product_text, review_texts
 from src.dense import Encoder, search
@@ -7,7 +8,8 @@ from src.utils import save_json, set_seed
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("--model", required=True)
+    parser.add_argument("--method", choices=["dense", "bm25"], default="dense")
+    parser.add_argument("--model")
     parser.add_argument("--out", required=True)
     parser.add_argument("--similarity", choices=["dot", "cos"], default="cos")
     parser.add_argument("--depth", type=int, default=100)
@@ -18,10 +20,14 @@ if __name__ == "__main__":
     catalog_ids = [it["item_id"] for it in catalog]
     train, _ = load_split()
 
-    encoder = Encoder(args.model)
-    docs = encoder.encode([product_text(it) for it in catalog], desc="products")
-    queries = encoder.encode_groups([review_texts(x) for x in train], desc="train reviews")
-    top = search(queries, docs, args.depth + 1, args.similarity)
+    if args.method == "bm25":
+        bm25 = BM25(tokenize_all([product_text(it) for it in catalog]))
+        top = bm25.search(tokenize_all(["\n".join(review_texts(x)) for x in train]), args.depth + 1)
+    else:
+        encoder = Encoder(args.model)
+        docs = encoder.encode([product_text(it) for it in catalog], desc="products")
+        queries = encoder.encode_groups([review_texts(x) for x in train], desc="train reviews")
+        top = search(queries, docs, args.depth + 1, args.similarity)
 
     negatives, gold_ranks = {}, []
     for x, row in zip(train, top):
