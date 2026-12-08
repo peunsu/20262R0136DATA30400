@@ -20,13 +20,13 @@ def rerank(first, scores, k, alpha):
     return out
 
 
-def compute_scores(ce, docs, split, first, depth, chunk):
+def compute_scores(ce, docs, split, first, depth, chunk, batch_size):
     queries = ce.tokenize_queries([review_texts(x) for x in split])
     scores = {}
     for s in tqdm(range(0, len(split), chunk), desc="rerank"):
         part = split[s : s + chunk]
         pairs = [(queries[s + j], docs[d]) for j, x in enumerate(part) for d in first[x["query_id"]][:depth]]
-        out = ce.score(pairs).view(len(part), depth)
+        out = ce.score(pairs, batch_size).view(len(part), depth)
         for j, x in enumerate(part):
             scores[x["query_id"]] = out[j].tolist()
     return scores
@@ -43,6 +43,7 @@ if __name__ == "__main__":
     parser.add_argument("--review-len", type=int, default=256)
     parser.add_argument("--max-len", type=int, default=512)
     parser.add_argument("--chunk", type=int, default=32)
+    parser.add_argument("--batch-size", type=int, default=256)
     parser.add_argument("--val-only", action="store_true")
     parser.add_argument("--test-only-weight", type=float, default=None)
     args = parser.parse_args()
@@ -64,7 +65,7 @@ if __name__ == "__main__":
     firsts, all_scores = {}, {}
     for split_name, split in splits:
         firsts[split_name] = load_run(args.first_stage, split_name)
-        all_scores[split_name] = compute_scores(ce, docs, split, firsts[split_name], args.depth, args.chunk)
+        all_scores[split_name] = compute_scores(ce, docs, split, firsts[split_name], args.depth, args.chunk, args.batch_size)
         save_json(all_scores[split_name], RUN_DIR.parent / "ce_scores" / f"{args.name}.{split_name}.json")
 
     if args.test_only_weight is not None:

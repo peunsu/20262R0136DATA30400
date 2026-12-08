@@ -35,19 +35,27 @@ BM25 follows [Robertson et al. (1994)](https://trec.nist.gov/pubs/trec3/papers/c
 
 ## Setup
 
-Tested on Linux with Python 3.12, PyTorch 2.11.0 (CUDA 12.8), and one NVIDIA RTX 5090 (32 GB).
-
 ```bash
 pip install -r requirements.txt
 ```
+
+Requirements:
+- Linux. `run_all.sh` needs bash 4 or newer, and BM25 tokenization uses a Linux-only CPU affinity call.
+- Python 3.12 or newer. The pinned numpy (2.5.5) and transformers (5.24.1) do not install on Python 3.10 or 3.11.
+- An NVIDIA GPU with compute capability 7.5 or higher (Turing or newer) and a driver recent enough for CUDA 12.8, as the pinned PyTorch build requires. V100 and P100 are not supported. The models run in bfloat16, which is native from Ampere (A100, RTX 30xx) on.
+- GPU memory: stage-2 training uses about 17 GB, and reranking with the default batch peaks at about 19 GB, so a 24 GB GPU is enough. On a smaller GPU, set `RERANK_BATCH=128` (about 12 GB) or `RERANK_BATCH=64` (about 8 GB) for reranking. A smaller batch changes bfloat16 rounding, so scores can differ slightly from ours.
+- Internet access, to download the Hugging Face models, the NLTK data, and our trained models.
+
+We ran everything on Linux with Python 3.12, PyTorch 2.11.0 (CUDA 12.8), and one NVIDIA RTX 5090 (32 GB). A clean install from `requirements.txt` on Python 3.12 gave the same BM25 tokens, embeddings, and reranker scores as our environment.
 
 The provided data files are already in `data/`: `catalog.json`, `train_gold.json`, `test_queries.json`, and `category_taxonomy.txt`.
 
 ## Reproduce
 
 ```bash
-./run_all.sh            # train everything from scratch
-./run_all.sh download   # use the trained models from Google Drive
+./run_all.sh                             # train everything from scratch
+./run_all.sh download                    # use the trained models from Google Drive
+RERANK_BATCH=128 ./run_all.sh download   # the same on a GPU with less than 24 GB
 ```
 
 Both modes write the final submission to `outputs/submissions/2021170827_final.csv`.

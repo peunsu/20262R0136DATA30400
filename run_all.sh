@@ -2,12 +2,14 @@
 # Usage:
 #   ./run_all.sh            train every model from scratch, then predict
 #   ./run_all.sh download   download the trained models from Google Drive, then predict
+#   RERANK_BATCH=128 ./run_all.sh ...   smaller reranking batches for GPUs with less than 24 GB
 set -euo pipefail
 cd "$(dirname "$0")"
 export PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
 
 MODE=${1:-train}
 STUDENT_ID=${STUDENT_ID:-2021170827}
+RERANK_BATCH=${RERANK_BATCH:-256}
 
 declare -A DRIVE_IDS=(
   [contriever-ltr-tuned]=1bUMQ7atlr89ri-Bb8e_mZ-uiJiHt6JrE
@@ -45,7 +47,7 @@ if [ "$MODE" != download ]; then
   python -m scripts.train_ce --negatives contriever-ltr-tuned --out models/rankt5-large-ltr2-fid
 fi
 python -m scripts.run_rerank --model models/rankt5-large-ltr2-fid --first-stage dense_ltr_tuned \
-  --name rankt5_large_ltr2_fid --val-only
+  --name rankt5_large_ltr2_fid --val-only --batch-size "$RERANK_BATCH"
 
 # Final pipeline: same recipe retrained on all 20k labelled queries, val-selected depth 100 and weight 0.1
 if [ "$MODE" = download ]; then
@@ -60,7 +62,7 @@ if [ "$MODE" != download ]; then
   python -m scripts.train_ce --full --negatives contriever-ltr-all --out models/rankt5-large-ltr2-fid-all
 fi
 python -m scripts.run_rerank --model models/rankt5-large-ltr2-fid-all --first-stage dense_ltr_all \
-  --name rankt5_large_ltr2_fid_all --depth 100 --test-only-weight 0.1
+  --name rankt5_large_ltr2_fid_all --depth 100 --test-only-weight 0.1 --batch-size "$RERANK_BATCH"
 
 cp outputs/submissions/rankt5_large_ltr2_fid_all.csv "outputs/submissions/${STUDENT_ID}_final.csv"
 echo "final submission: outputs/submissions/${STUDENT_ID}_final.csv"
