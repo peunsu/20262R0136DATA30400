@@ -13,7 +13,7 @@ from transformers import get_linear_schedule_with_warmup
 
 from src.checkpoint import load_checkpoint, save_checkpoint
 from src.config import MODEL_DIR, RESULTS_PATH, RUN_DIR, SEED
-from src.data import load_catalog, load_split, product_text, review_texts
+from src.data import load_catalog, load_pseudo, load_split, load_synth, product_text, review_texts
 from src.dense import N_REVIEWS, Encoder, search
 from src.runs import evaluate
 from src.utils import load_json, set_seed
@@ -48,6 +48,9 @@ if __name__ == "__main__":
     parser.add_argument("--neg-end", type=int, default=50)
     parser.add_argument("--batching", choices=["random", "category"], default="random")
     parser.add_argument("--refresh-from", type=int, default=0)
+    parser.add_argument("--pseudo", default=None)
+    parser.add_argument("--synth", default=None)
+    parser.add_argument("--full", action="store_true")
     parser.add_argument("--no-save", action="store_true")
     parser.add_argument("--eval", action="store_true")
     parser.add_argument("--tuning-log", default=str(RESULTS_PATH.parent / "tuning_stage1.csv"))
@@ -57,7 +60,19 @@ if __name__ == "__main__":
     products = {it["item_id"]: product_text(it) for it in load_catalog()}
     ids = list(products)
     train, val = load_split()
+    if args.full:
+        train = train + val
     negatives = load_json(RUN_DIR.parent / "negatives" / f"{args.negatives}.json") if args.negatives else None
+    if args.pseudo:
+        extra, extra_negatives = load_pseudo(args.pseudo)
+        train += extra
+        if negatives:
+            negatives.update(extra_negatives)
+        print(f"added {len(extra)} pseudo-labeled test queries", flush=True)
+    if args.synth:
+        extra = load_synth(args.synth)
+        train += extra
+        print(f"added {len(extra)} synthetic-review queries", flush=True)
 
     encoder = Encoder(args.base)
     encoder.model.gradient_checkpointing_enable(gradient_checkpointing_kwargs={"use_reentrant": False})

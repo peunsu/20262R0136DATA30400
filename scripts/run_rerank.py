@@ -6,7 +6,8 @@ from tqdm import tqdm
 from src.config import RUN_DIR
 from src.cross import load_reranker
 from src.data import load_catalog, load_split, load_test, product_text, review_texts
-from src.runs import evaluate, finish, load_run, log_results, save_run
+from src.config import SUBMISSION_DIR
+from src.runs import evaluate, finish, load_run, log_results, save_run, write_submission
 from src.utils import load_json, save_json, set_seed
 
 ALPHAS = [round(0.1 * i, 1) for i in range(10)]
@@ -53,6 +54,7 @@ if __name__ == "__main__":
     parser.add_argument("--scores-from", default=None)
     parser.add_argument("--extend-scores", default=None)
     parser.add_argument("--val-only", action="store_true")
+    parser.add_argument("--test-only-weight", type=float, default=None)
     args = parser.parse_args()
 
     set_seed()
@@ -67,7 +69,12 @@ if __name__ == "__main__":
         docs = dict(zip((it["item_id"] for it in catalog), ce.tokenize_docs([product_text(it) for it in catalog])))
 
     firsts, all_scores = {}, {}
-    for split_name, split in (("val", val),) if args.val_only else (("val", val), ("test", test)):
+    splits = (("val", val), ("test", test))
+    if args.val_only:
+        splits = splits[:1]
+    elif args.test_only_weight is not None:
+        splits = splits[1:]
+    for split_name, split in splits:
         firsts[split_name] = load_run(args.first_stage, split_name)
         if args.scores_from:
             all_scores[split_name] = load_json(RUN_DIR.parent / "ce_scores" / f"{args.scores_from}.{split_name}.json")
@@ -82,6 +89,13 @@ if __name__ == "__main__":
             all_scores[split_name] = {q: prev.get(q, [])[:start] + v for q, v in new.items()}
             save_json(all_scores[split_name], RUN_DIR.parent / "ce_scores" / f"{args.name}.{split_name}.json")
 
+    if args.test_only_weight is not None:
+        run = rerank(firsts["test"], all_scores["test"], args.depth, args.test_only_weight)
+        save_run(args.name, "test", run)
+        path = SUBMISSION_DIR / f"{args.name}.csv"
+        write_submission(run, [x["query_id"] for x in test], catalog_ids, path)
+        print(f"[{args.name}] test only, depth = {args.depth}, first-stage weight = {args.test_only_weight}, submission: {path}")
+        raise SystemExit
     raw = isinstance(next(iter(all_scores["val"].values()))[0], list)
     aggregated = {}
     for agg, f in AGGREGATES.items() if raw else (("", None),):

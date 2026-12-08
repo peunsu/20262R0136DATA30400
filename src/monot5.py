@@ -18,7 +18,7 @@ def flex_cap(lengths, budget):
 
 
 class MonoT5:
-    def __init__(self, name, max_len=512, review_len=64, mode="concat", device="cuda"):
+    def __init__(self, name, max_len=512, review_len=64, mode="concat", device="cuda", rankt5=False):
         assert mode in MODES
         self.tokenizer = AutoTokenizer.from_pretrained(name)
         self.model = AutoModelForSeq2SeqLM.from_pretrained(name).to(device)
@@ -28,9 +28,12 @@ class MonoT5:
         self.device = device
         vocab = self.tokenizer.get_vocab()
         self.false_id, self.true_id = vocab["▁false"], vocab["▁true"]
+        self.rankt5 = rankt5 or "rankt5" in str(name).lower() or getattr(self.model.config, "rankt5", False)
+        self.model.config.rankt5 = self.rankt5
+        self.score_id = vocab["<extra_id_10>"]
         self.prefix = self._ids("Query:")
         self.middle = self._ids(" Document:")
-        self.suffix = self._ids(" Relevant:")
+        self.suffix = [] if self.rankt5 else self._ids(" Relevant:")
 
     def _ids(self, text):
         return self.tokenizer(text, add_special_tokens=False)["input_ids"]
@@ -83,14 +86,14 @@ class MonoT5:
 
     def __call__(self, pairs, reduce=True):
         logits = self._first_step_logits(pairs)
-        scores = logits[:, self.true_id] - logits[:, self.false_id]
+        scores = logits[:, self.score_id] if self.rankt5 else logits[:, self.true_id] - logits[:, self.false_id]
         if self.mode == "per-review":
             scores = scores.view(len(pairs), -1)
             return scores.mean(-1) if reduce else scores
         return scores
 
     def pointwise_loss(self, pairs, labels):
-        assert self.mode in ("concat", "flex")
+        assert self.mode in ("concat", "flex") and not self.rankt5
         targets = torch.where(labels.bool(), self.true_id, self.false_id).to(self.device)
         return F.cross_entropy(self._first_step_logits(pairs).float(), targets)
 

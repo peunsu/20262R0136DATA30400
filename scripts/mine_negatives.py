@@ -1,26 +1,36 @@
 import argparse
 
+import numpy as np
+
 from src.bm25 import BM25, tokenize_all
 from src.config import RUN_DIR
-from src.data import load_catalog, load_split, product_text, review_texts
+from src.data import load_catalog, load_split, load_synth, product_text, review_texts
 from src.dense import Encoder, search
 from src.utils import save_json, set_seed
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("--method", choices=["dense", "bm25"], default="dense")
+    parser.add_argument("--method", choices=["dense", "bm25", "random"], default="dense")
     parser.add_argument("--model")
     parser.add_argument("--out", required=True)
     parser.add_argument("--similarity", choices=["dot", "cos"], default="cos")
     parser.add_argument("--depth", type=int, default=100)
+    parser.add_argument("--synth", default=None)
+    parser.add_argument("--full", action="store_true")
     args = parser.parse_args()
 
     set_seed()
     catalog = load_catalog()
     catalog_ids = [it["item_id"] for it in catalog]
-    train, _ = load_split()
+    train, val = load_split()
+    if args.full:
+        train = train + val
+    if args.synth:
+        train += load_synth(args.synth)
 
-    if args.method == "bm25":
+    if args.method == "random":
+        top = [np.random.choice(len(catalog_ids), args.depth + 1, replace=False) for _ in train]
+    elif args.method == "bm25":
         bm25 = BM25(tokenize_all([product_text(it) for it in catalog]))
         top = bm25.search(tokenize_all(["\n".join(review_texts(x)) for x in train]), args.depth + 1)
     else:
@@ -37,5 +47,5 @@ if __name__ == "__main__":
     save_json(negatives, RUN_DIR.parent / "negatives" / f"{args.out}.json")
 
     found = [r for r in gold_ranks if r is not None]
-    print(f"train queries={len(train)} gold@1={sum(r == 1 for r in found) / len(train):.4f} "
+    print(f"queries={len(train)} gold@1={sum(r == 1 for r in found) / len(train):.4f} "
           f"gold@10={sum(r <= 10 for r in found) / len(train):.4f} gold@{args.depth + 1}={len(found) / len(train):.4f}")

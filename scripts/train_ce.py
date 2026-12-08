@@ -13,7 +13,7 @@ from transformers.optimization import Adafactor
 from src.checkpoint import load_checkpoint, save_checkpoint
 from src.config import MODEL_DIR, RUN_DIR, SEED
 from src.cross import load_reranker
-from src.data import load_catalog, load_split, product_text, review_texts
+from src.data import load_catalog, load_pseudo, load_split, load_synth, product_text, review_texts
 from src.utils import load_json, set_seed
 
 if __name__ == "__main__":
@@ -32,18 +32,35 @@ if __name__ == "__main__":
     parser.add_argument("--max-len", type=int, default=512)
     parser.add_argument("--input-mode", default="concat")
     parser.add_argument("--micro-queries", type=int, default=0)
+    parser.add_argument("--pseudo", default=None)
+    parser.add_argument("--synth", default=None)
+    parser.add_argument("--full", action="store_true")
     parser.add_argument("--grad-checkpointing", action="store_true")
     parser.add_argument("--loss", choices=["listwise", "pointwise"], default="listwise")
     parser.add_argument("--optimizer", choices=["adamw", "adafactor"], default="adamw")
     parser.add_argument("--weight-decay", type=float, default=0.01)
+    parser.add_argument("--rankt5-head", action="store_true")
     args = parser.parse_args()
 
     set_seed()
     catalog = load_catalog()
-    train, _ = load_split()
+    train, val = load_split()
+    if args.full:
+        train = train + val
     negatives = load_json(RUN_DIR.parent / "negatives" / f"{args.negatives}.json")
+    if args.pseudo:
+        extra, extra_negatives = load_pseudo(args.pseudo)
+        train += extra
+        negatives.update(extra_negatives)
+        print(f"added {len(extra)} pseudo-labeled test queries", flush=True)
+    if args.synth:
+        extra = load_synth(args.synth)
+        train += extra
+        print(f"added {len(extra)} synthetic-review queries", flush=True)
 
     mode = {"mode": args.input_mode} if args.input_mode != "concat" else {}
+    if args.rankt5_head:
+        mode["rankt5"] = True
     ce = load_reranker(args.base, max_len=args.max_len, review_len=args.review_len, **mode)
     docs = dict(zip((it["item_id"] for it in catalog), ce.tokenize_docs([product_text(it) for it in catalog])))
     queries = ce.tokenize_queries([review_texts(x) for x in train])
@@ -95,6 +112,11 @@ if __name__ == "__main__":
                     if args.loss == "listwise":
                         logits = ce(part).float().view(n, args.group_size)
                         loss = F.cross_entropy(logits, torch.zeros(n, dtype=torch.long, device=logits.device))
+                    elif getattr(ce, "rankt5", False):
+                        logits = ce(part).float().view(n, args.group_size)
+                        targets = torch.zeros_like(logits)
+                        targets[:, 0] = 1
+                        loss = F.binary_cross_entropy_with_logits(logits, targets)
                     else:
                         labels = torch.tensor([1] + [0] * (args.group_size - 1)).repeat(n)
                         loss = ce.pointwise_loss(part, labels)
