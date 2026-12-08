@@ -1,0 +1,640 @@
+{
+ "call": 6,
+ "tag": "synth:val",
+ "model": "gpt-4o-mini",
+ "params": {
+  "temperature": 1.0,
+  "seed": 42,
+  "max_completion_tokens": 16000,
+  "response_format": {
+   "type": "json_schema",
+   "json_schema": {
+    "name": "product_reviews",
+    "strict": true,
+    "schema": {
+     "type": "object",
+     "properties": {
+      "I14347": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I14027": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I34384": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I21792": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I04256": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I33372": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I39321": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I33125": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I21248": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I11096": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I43126": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I34783": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I01050": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I17516": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I23765": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I48910": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I04470": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I45378": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I11680": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I26163": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I48136": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I21261": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I08892": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I46409": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I15782": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I04334": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I33370": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I18164": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I35486": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I21499": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I21393": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I27430": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I28888": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I28320": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I19842": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I28033": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      }
+     },
+     "required": [
+      "I14347",
+      "I14027",
+      "I34384",
+      "I21792",
+      "I04256",
+      "I33372",
+      "I39321",
+      "I33125",
+      "I21248",
+      "I11096",
+      "I43126",
+      "I34783",
+      "I01050",
+      "I17516",
+      "I23765",
+      "I48910",
+      "I04470",
+      "I45378",
+      "I11680",
+      "I26163",
+      "I48136",
+      "I21261",
+      "I08892",
+      "I46409",
+      "I15782",
+      "I04334",
+      "I33370",
+      "I18164",
+      "I35486",
+      "I21499",
+      "I21393",
+      "I27430",
+      "I28888",
+      "I28320",
+      "I19842",
+      "I28033"
+     ],
+     "additionalProperties": false
+    }
+   }
+  }
+ },
+ "request_time": "2026-12-01T18:58:48+00:00",
+ "input": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You are helping build a product search engine. For every product in the user message, write five customer reviews that five different buyers could plausibly post on a shopping site after buying and using the product.\n\nHow to write the reviews:\n- Write like ordinary shoppers: first person, casual, sometimes imperfect grammar.\n- 25 to 60 words each; vary the length.\n- Vary ratings and viewpoints: most buyers are satisfied, some are mixed, a few are negative.\n- Describe the experience of using it: what it was used for, what worked or did not, size, fit, quality, durability, ease of use, value, or how it compared with expectations, whichever fits the product.\n- Each review mentions at least one concrete detail of this specific product the way a buyer would put it, but does not copy marketing text or repeat the full product title.\n- The five reviews must differ from each other in content and wording.\n- Give every product the same care, from the first to the last.\n\nOutput a JSON object that maps every product id to {\"reviews\": [five review strings]}."
+   },
+   {
+    "role": "user",
+    "content": "Products (36):\n\nid: I14347\ntitle: Comfy Nest Memory Foam Bath Mat Ultra Thick Super Soft & Plushy, 17\" W x 24\" L, Rich Chocolate\nstore: Comfy Nest\nfeatures: 100% Polyester Imported Measure before you buy! Reference the size compared to bottle water in pic 4. Best for a compact bathroom. Ultra thick memory foam with soft velvet surface is luxurious underfoot Highly absorbent fibers lock water away. Nonslip backing helps to improve safety. Use it in the bathroom, laundry room, kitchens, entryways, living rooms and dining rooms. Use on dry surface only. Measures 24 inches by 17 inches in size, 1 inch thick. Please get an idea of the size before buying.\ndescription: The most premium quality and luxurious memory foam bath mat You want your home to be as attractive and safe as possible and that means ensuring you have the right rugs and mats in place in every room of your home. The comfy nest memory foam bath mat is uniquely designed to add beauty to your decor, pamper your family and protect your flooring all at once. The comfy nest memory foam bath mat is made out of ultra thick memory foam compared to other bath mats. This luxurious material conforms to ...\n\nid: I14027\ntitle: Lxiyu 6-Pack Vacuum Filter Kit Compatible with Shark Navigator UV650 Zero-M Lift-Away Speed Upright Vacuum ZU560, ZU560C, ZU561, ZU562,ZU572. Compare to # XFFK560\nstore: Lxiyu\nfeatures: 【Widely Compatibility】Compatible with Shark Navigator Zero-M Lift-Away Speed Upright filters ZU560,ZU560C,ZU561,ZU562.Compare Part to # XFFK560. 【High Efficiency Performance】You simply HAVE to remember to change your foam/felt filter every 3 months, and our filter will keep your vacuum efficiently and healthy!Brand new replacement parts for shark with the same excellent performance as the original. 【Washable & Reusable】 Change it and simply rinse with clean water and let it completely air dry before reusing them. Simple, effective, easy to use and clean. 【Package Include】Contains 6 Foam & 6 Felt Filter. 【Customer Service】If you have any questions about the product,please contact our customer service immediately to receive a full refund or new product.\ndescription: Compatible with the following Shark Vacuums: Shark Navigator Zero-M Lift-Away Speed Upright Vacuum ZU560, Shark Navigator Zero-M Lift-Away Speed Upright Vacuum ZU560C, Shark Navigator Zero-M Lift-Away Speed Upright Vacuum ZU561, Shark Navigator Zero-M Lift-Away Speed Upright Vacuum ZU562. Compare Part to # XFFK560. Package included: 6 Foam & 6 Felt Filter. We offer Full 12-month Warranty, 120-day Money Back Guarantee.This is not a Shark OEM product. The Shark brand names and logos are the ...\n\nid: I34384\ntitle: YFS Professional Stainless Steel Cocktail Muddler, Durable Easy to Use Bar Tool , Copper\nstore: YFS\nfeatures: HIGH QUALITY STAINLESS STEEL - This Premium muddler made out of the strongest material available and WILL NOT BREAK when muddling. This bar tool muddler will not peel or rust. BEST MUDDLER FOR YOUR BAR TOOLS COOLECTION - but that wide bottom really gets in there and muddles quite nicely. And reasonably priced，This is exactly what I wanted in a muddler. Not too heavy so that it demolishes the ingredients, but that wide bottom really gets in there and muddles quite nicely. And reasonably priced. This bar muddler is Perfect for: Muddling Mint Leaves, Mashing Citrus Fruits Herbs and Spices and Making Delicious Mojitos and Other Cocktails. This muddler is awesome! I have been meaning to order a nice non-wooden muddler for sometime now as I have been using a pampered chef tool not specified for ...\ndescription: RISK FREE PURCHASE GUARANTEE!-We are commited to bringing you the best quality.If you are not 100% satisfied with us,Please contact us,we will replace your item or refund you.You have my word!!! Customer Voice: This muddler is awesome! I have been meaning to order a nice non-wooden muddler for sometime now as I have been using a pampered chef tool not specified for this purpose. The price was great and I was very excited when it arrived. I have only used it a couple of times, but it works ...\n\nid: I21792\ntitle: Stamp-n-Storage Paper Holder for 12\"x12\" Paper - 12 Slot (fits IKEA Kallax Shelf)\nstore: Stamp-n-Storage\nfeatures: Actual Size of Holder: 13” Wide x 13\" High x 12-3/8\" Deep; Slot Height = 15/16\" | This Paper Holder fits in the IKEA Kallax shelving unit. This 12-Slot Paper Holder is sturdy enough to stack into a tower of creativity or you can place it right inside your cube shelving unit. You can choose to store your 12x12 paper either vertically or horizontally. It's up to you! All Stamp-n-Storage products are designed to work great together as a system. With a common design and product sizing, you can mix and match a variety of items and create a custom storage and display solution for your space. Stamp-n-Storage products are handcrafted in Minnesota and made of Birch plywood. Products are delivered to you pre-assembled, sanded smooth in their natural wood color, and display ready! (Paper Holder ...\ndescription: A Paper Holder that fits inside the IKEA Kallax shelving units! Keep your favorite card-stock and paper organized in a Stamp-n-Storage Paper Holder. Available in the original 12-Slot and 15-Slot versions. Both versions share the same overall cabinet size; the 12-Slot provides larger slots for storing more paper and the 15-Slot has more individual compartments to maximize your different 12x12 paper colors. You'll also have the flexibility to store your paper horizontally or vertically and each ...\n\nid: I04256\ntitle: KAPAS Stainless Steel Chocolate Fondue Fountain, 3 Tiers Assembled, Perfect for Kids' Party, Holidays(Suggest Chocolate Syrup)\nstore: KAPAS\nfeatures: 【Key Information】Size : 5.5X5.5X10.5(H), Power : 110-120V, 50-60Hz, 70W 【Stainless Look】 The Elegant Stanless Steel Tower and Heated Bowl Keeps the Sauces Flowing So You get a Consistent Dip Every Time. 【Three Tiers】 The 3-Tier Fountain Creates a Beautiful Cascading Effect and is Easy to Assemble and Disassemble, Making Setup and Cleanup a Breeze. 【Auger- Style Fountain】The Auger-Styled Fountain (No Pump) Provides the Continuous Flow of Chocolate. 【Great for Other Sauces】 This isn't just a Chocolate Fountain - It's Perfect for Nacho Cheese, BBQ Sauce, Ranch, Liqueurs and More.\ndescription: 【Key Information】 Size : 5.5X5.5X10.5(H) Power : 110-120V, 50-60Hz, 70W suggest to USE CHOCOLATE SAUCE. according to experience, chocolate sauce works good, others will not works well, like, chocolate melt\n\nid: I33372\ntitle: HMDX HX-B320 Sleep Station Plus Projection and Weather Alarm Clock with FM Radio\nstore: Jam\nfeatures: Projects time & weather on ceiling or wall Retractable 3.5mm cable for playing music from your devices Measures & displays indoor/outdoor temperature Full function dual alarm clock with snooze and gradual wake and digital FM radio USB port for easy charging\ndescription: The HMDX Sleep Station Plus Projection & Weather Alarm Clock with digital FM radio projects the time on your ceiling or wall. Need to know the weather today? The Sleep Station Plus measures and displays indoor/outdoor temperature. A retractable 3.5mm cable plays music from your devices, and a USB port allows for easy charging. The full function dual alarm clock features snooze and gradual wake features.\n\nid: I39321\ntitle: ClosetMaid 31220 Double Hang Closet Rod, Nickel\nstore: ClosetMaid\nfeatures: Double hang rod can retrofit existing closets to add two times the hanging space Install by clipping hang rod on existing wire or wood closet rod Height is adjustable from 21-inch to 37-inch; Width is adjustable from 21-inch to 37-inch Product measures 37-inches H X 37-inches W X 3.6-inches D Made of powder coated steel\ndescription: ClosetMaid's Double Hang Rod provides the extra hang space you've always wanted. Clip the Double Hang Rod around your existing wire or wood closet rod and hang twice the amount of clothes. Expand the height and width to fit your space.\n\nid: I33125\ntitle: Homease Removable Wood Wallpaper, Peel and Stick Self Adhesive Vinyl Contact Paper for Cabinets, Walls, Countertops, Realistic Wood Grain Waterproof& Decorative Film (Black Wood, 23.6in x 16.4ft)\nstore: Homease\nfeatures: Realistic Wood Grain Texture: Our wood wallpaper features a detailed wood grain texture that adds warmth and character to any space. The thick vinyl material creates a vintage look and feel. High-Quality Vinyl Material: Made with waterproof and self-adhesive vinyl material, our wood wallpaper is durable and easy to install. Simply peel and stick to any clean and flat surface, including cabinets, furniture, walls, countertops, shelves, and drawers. Removable and Repositionable: Our wood wallpaper is removable and repositionable without damaging surfaces, making it a great option for renters or those who like to switch up their decor often. Plus, the self-adhesive backing allows for easy removal and clean up. Removable and Repositionable: Our wood wallpaper is removable and repositionable ...\n\nid: I21248\ntitle: Snughome Industrial Kitchen Baker's Rack, 3-Tier Microwave Oven Stand Storage Cart on Wheels with 6 Side S-Shaped Hooks, Utility Storage Shelf for Spice Rack Organizer Workstation, Rustic Brown\nstore: Snughome\nfeatures: 【MULTIPURPOSE KITCHEN BAKERS RACK】: Snughome kitchen utility storage rack is a great choice to be your bakers rack, microwave oven stand, coffee bar table, spice rack organizer and kitchen island. The simple retro design, elegant and exquisite appearance are perfectly integrated into various places and will never be out of date. 【STURDY CONSTRUCTION】: Our kitchen baker's rack is contruscted of high-quality particle board and matte black metal frame for a better stability and extended durability. X-bracing on the side provent this kitchen cart island from shaking or waggling. Hard-wearing materials is rust and stain resistent, making this storage shelf easy to clean. Ideal size: 23.6’’L x 15.7’’W x 35.6’’H. 【REMOVABLE & LOCKABLE DESIGN】: Featuring with 6 removable S-shaped hooks on the ...\n\nid: I11096\ntitle: 100PCS Resealable Mylar Bags for Food Storage, 5.9'' x 8.7'' Smell Proof Ziplock Bags Freestanding, Aluminum Foil Packaging Pouches Bag for Cookies, Nuts, Tea, Candy - 6.3 Mil\nstore: ZNCMRR\nfeatures: 【Odourless, Leakproof Material】- These Mylar Bags use 6.3-mil-thick PET and aluminum foil for improved durability and longer life, blocking off moisture, dust and splashes. Not just for home use, they are also great for retail store, sweet shop, accessory shop, grocery shop and so on 【100-Piece Resealable Mylar Bags】- This Ziplock Bag set has 100 pieces middle-sized reusable Mylar Bags (5.9'’ x8.7'') and is great for packing up a wide variety of foods or items, such as Dried Fruits, Dried Flowers, Nuts, Coffee Beans, Candies, Sprinkles, Spices, Oats, Cookies, Pet Food, Makeup Samples, Small Daily Supplies and more 【Tear Notch & Zip Seal】- The Mylar Bag is equipped with a zip seal at top to provide excellent air tightness to keep out moisture and dust, keeping food fresh or dry. 2 tear ...\n\nid: I43126\ntitle: Replacement Part For Bissell Vacuum Cleaner Tool Deep Cleaning Machines Little Green # compare to part 3149162\nstore: TVP\nfeatures: compare to part number 3149162 Fit In Models # 89104, 8910, 89101, 89102, 89103, 89106, 8910J, 8910W, 17201, 1720, 17202 Made from quality material to keep you vacuum safe and in working condition all the time. 100% satisfaction guarantee with your purchase. We offer a 30-day money back guarantee. Buyer is responsible for return shipping.\n\nid: I34783\ntitle: Ahyiyou 16 Pack Constellations Scented Candle Gift Set\nstore: Ahyiyou\nfeatures: 【Special Constellations Scented Candles】\ndescription: Ahyiyou Scented Candles\n\nid: I01050\ntitle: Manual Pepper and Salt Grinder (Spice Mill) with Adjustable Ceramic Blades. Glass body with stainless steel. Easy to fill, use and clean, 6oz.\nstore: Selefina\nfeatures: Durable ceramic blades grind with precision and consistency. Airtight lid maintains full flavor and maximum freshness. Premium stainless steel top with tough and sleek glass body. Easy to use and clean. Your satisfaction is guaranteed.\n\nid: I17516\ntitle: Let's Be Mermaids - Baby Shower or Birthday Party Favor Popcorn Treat Boxes - Set of 12\nstore: Big Dot of Happiness\nfeatures: Let's Be Mermaids Favor Popcorn Treat Boxes INCLUDES 12 Let's Be Mermaids party favor boxes. Let's Be Mermaids treat boxes are perfect for any event. The Lil Mermaid theme is great for a baby shower, birthday party. Let's Be Mermaids party favor popcorn treat boxes SIZE 5.75 inches tall x 3.5 inches square at the top. The unique design and large size makes these 12 Mermaid popcorn boxes are a must-have for any baby shower or birthday party. POPCORN BOX PARTY SUPPLIES: Let's Be Mermaids popcorn boxes will hold a variety of party food. Fill them with sweet treats or salty snacks. Popcorn, caramel corn, candies and other goodies will look amazing on your candy buffet with these Lil Mermaid favor boxes. PREMIUM PARTY FAVOR BOXES: Let's Be Mermaids party treat boxes are professionally printed ...\n\nid: I23765\ntitle: Yankee Candle Company Elevation Collection with Platform Lid, Small 1-Wick Candle, Sheer Linen\nstore: Yankee Candle\nfeatures: Sheer Linen recalls your favorite spot right by an open window—linen sheers dancing in the breeze and welcoming in fresh morning air This decor candle features soft corners and an updated silhouette—perfect for showcasing your style in any room 3.4 oz. candle burn time: 18 to 28 hours Brushed metal lid fits nicely under the candle to create a pedestal Premium-grade colored soy-blend wax delivers a clean, consistent burn 100% recyclable in partnership with TerraCycle\ndescription: Styled with a unique and contemporary silhouette, the Yankee Candle Elevation Collection with Platform Lid features a specially designed lid that securely fits into the bottom of the glass, acting as a pedestal and creating a unified look. The collection balances high-quality glass and minimalist lines, resulting in a distinct shape that complements the style of any home. A smooth soy wax blend and fresh, layered fragrances lead to an enjoyable, room-filling experience.\n\nid: I48910\ntitle: Learning Toddler Desk & Toddler Tower - Foldable 2 in 1 Kitchen Stool & Desk for Toddlers. Convenient Toddler Standing Tower, Converts Into a Toddler Table / Desk for Toddler (Natural Wood)\nstore: Kieno Kids\nfeatures: <p>✅ELEVATE YOUR TODDLER TO COUNTER HEIGHT: Let Them Participate In Daily Meal Prep With Mom And Dad.</p> <p>✅QUALITY MATERIALS: Montessori Type Toddler Tower Made Of Durable Birch Plywood. Built To Last</p> <p>✅CONVENIENT: Kitchen Tower Is Easy To Fold And Store In Small Places</p> <p>✅SIMPLE TO ASSEMBLE : Designed To Be Quickly And Simply Assembled, With Assembly Instructions</p> <p>✅SAFETY CERTIFICATION OBTAINED: CPSC Safety Certification for children products (2 to 4 years old)</p>\ndescription: This kitchen tower (kids stool for kitchen) is perfectly designed to bring your toddler up to counter height, to help out with small kitchen tasks and thus encouraging independence and participation in your cooking activities. It is equipped with safety rails to prevent the child from falling (make sure the tower is always secured against the counter before and during usage). This smart piece of furniture is light enough to move around the kitchen, living room or bathroom. The tower has rails ...\n\nid: I04470\ntitle: isinlive Motorhead Replacement for Dyson V6 DC30 DC31 DC34 DC35 DC39 DC41 DC44 DC45 DC52 DC58 DC59 DC61 DC62 DC63 DC74 Attachments Home Cleaning Tools Brush Kit\nstore: isinlive\nfeatures: 😘 WIDE COMPATIBILITY: isinlive Attachments Kit perfectly fits for DC30 DC31 DC34 DC35 DC39 DC41 DC44 DC45 DC52 DC58 DC59 DC61 DC62 DC63 DC74 Vacuum Cleaners, also apply to Dyson V6 Vacuum Cleaner. 😘 WHAT YOU GET: 1*Mattress Brush,1*Wide Nozzle Brush, 1*Flexi Crevice Dust Brush, 1*Soft Dusting Brush, 😘 WIDE APPLICATION: Quality accessories for vacuum cleaners. Ideal for cleaning car seats, stairs, furniture, sofas, fabrics, stairs, book shelves, appliances, drawers, cabinets, cobwebs, corners, etc 😘 EFFICIENTLY CLEANING: Save your time on cleaning and make your home become more comfortable,keep your vacuums running at peak performance. 😘 CUSTOMER SERVICE: isinlive provides lifetime friendly after-sale service,makes sure the Risk-free shopping for you. Ask a question before return,we will ...\ndescription: Package Included: 1 x Flexi Crevice Dust Brush Tool 1 x Mattress Tool Brush 1 x Wide Nozzle Brush Tool 1 x Soft Dusting Brush Regular replacement of accessories to maximize the effectiveness of vacuum cleaners, improve cleaning capacity, save electricity costs. Note: This is not a Dyson OEM product. The Dyson brand names and logos are the registered trademarks of their respective owners. Any use of the Dyson brand name or model designation for this product is made solely for purposes of ...\n\nid: I45378\ntitle: Pumpkin Carving Kit, 13PCS Pumpkin Cutter Easy Tools with Hammer, Durable Stainless Steel Non-knife Stencils - DIY Pumpkin Carving Set Safe Halloween Decorations Pumpkin Carver Party for Kids\nstore: LACCHOUFEE\nfeatures: Super Value Pumpkin Carving Kits - This Halloween pumpkin carving kit covers 1x wooden hammer, 1x Pumpkin Scoop, 1x V-cutter, and 10x carving stencils. The pumpkin carving tool is made of food-grade stainless steel, which is very strong and durable. The pumpkin carving tool handle is made of thick plastic material, ergonomically designed, and comfortable to handle. Easy to Carving Halloween Pumpkins - This Halloween pumpkin carving kit can make your pumpkin look scary and funny! Use the wooden hammer to hit the pumpkin carving stencils into your pumpkin, then use the pumpkin scoop and v-cutter to remove excess pumpkin crumbs. Different carving templates can be used to create all kinds of Halloween pumpkin expressions you want. Easy Clean and Durable Pumpkin Carving Set - Halloween Pumpkin ...\n\nid: I11680\ntitle: Hudson Essentials Stainless Steel Measuring Cups and Spoons Set (15 Piece Set)\nstore: Hudson Essentials\nfeatures: Complete set of 14 + leveler: includes 1/8, 1/4, 1/3, 1/2, 2/3, 3/4, 1 cup, 2 cup and 1/8 tsp, 1/4 tsp ,1/2 tsp, 3/4 tsp, 1 tsp, 1 tbsp – stainless steel measuring cups and spoons Stack-able design allows each piece to nest inside another, allowing you to store them in any drawer, cabinet or cupboard Premium food-grade 18/8 stainless steel will never rust or corrode, simply throw them in the dishwasher for quick and easy cleanup These measuring cups and spoons are built to last a lifetime, they are rust proof, corrosion proof, and chemical resistant Stamped measurements on every handle and outside of each cup, with partial measurements stamped on the interior of each cup. Square and narrow measuring spoons fit easily in most spice containers.\n\nid: I26163\ntitle: Gourmia GCM470 Coffee Maker with Built-in Grinder - Beans or Pre-Ground - Programmable Timer & LED Display - 10 Cup - Automatic Drip - Glass Carafe - Auto Shut-Off - Stainless Steel\nstore: Gourmia\nfeatures: GRIND AND BREW: This powerful combo will automatically transform your fresh beans or favorite pre-ground blend into piping hot, robust coffee. SET AHEAD: Instantly grind and brew- or save precious morning minutes, and pre-program brewing time the night before! KEEP WARM: Take your time singing in the shower. This hot plate will keep your coffee piping hot for up to 30 minutes after brewing completion! SLEEK DESIGN: Features a durable stainless steel body, 2 oz coffee bean capacity, clear water gauge, and 10 cup glass carafe. ETL CERTIFIED: We, at Gourmia, take the quality of our products seriously. This product is ETL certified so you can be confident that you’re receiving a safe, efficient, high quality appliance.\ndescription: Life is hectic and when you’re in a rush- every minute of your morning counts. With the Gourmia GCM4700 Coffee Maker & Grinder, you can check that five minute daily coffee brewing off your to-do list. Program when your coffee grind & brews the night before, so it'll be piping hot and ready to go when you are! And take your time singing in the shower- the keep warm setting will keep your coffee nice and warm for up to 30 minutes after brewing completion. Need a quick afternoon pick-me-up? Just ...\n\nid: I48136\ntitle: Greaton, 4-Inch Sturdy Box Spring for Mattress Support-Durable and Fully Assembled, Natural Wood Foundation for Twin, Black\nstore: Greaton\nfeatures: Fabric Increased support: Wooden box springs have a natural ability to absorb weight, which can provide additional support for your mattress and distribute your body weight more evenly. This can help reduce pressure points and provide a more comfortable sleeping surface, while also helping to prevent sagging in your mattress over time. Enhanced durability: Wooden box springs are typically made from durable and high-quality lumber, which can help extend the life of your mattress by providing a stable base that resists wear and tear. Improved ventilation: Wooden box springs typically feature slats or a grid design that allows air to circulate beneath the mattress. This can help regulate temperature and reduce moisture build-up, which can improve the longevity and comfort of your mattress. ...\ndescription: A wooden box spring is a type of bed foundation that is made primarily of wood and serves as a sturdy and supportive base for a mattress. It typically consists of a wooden frame with evenly spaced slats that provide support for the mattress and prevent sagging. The wooden box spring is available in white and black colour options, and comes in 4-inch and 8-inch thickness options. It is also available in a range of sizes, including twin, twin XL, full, full XL, queen, king, and California king ...\n\nid: I21261\ntitle: Rome RM2308 Brass Sundial \"Grow Old With Me\"\nstore: Rome Industries\nfeatures: Functional brass sundial with a polished brass finish Solid, thick brass casting with a polished brass gnomon Robert Browning's poem, \"Grow old along with me, the best is yet to be\" is probably the most loved quotation used as a motto on sundials 10\" diameter in a knotwork design with a beautiful Irish claddagh centerpiece which symbolizes everlasting love Great gift idea!\ndescription: This sundial has verdi highlights. It's the perfect sundial to mark weddings and anniverseries with. Motto: \"Grow old along with me the best us yet to be.\" Brass/Verdi.\n\nid: I08892\ntitle: WILDBERRY 50 Incense 11\" Sticks - Shooting Star\nstore: Wild Berry\ndescription: WILDBERRY 50 Incense 11\" Sticks - Shooting Star. Half Bundle.\n\nid: I46409\ntitle: Mofado Crystal Cocktail Mixing Glass - 18oz 550 ml - Thick and Sturdy Bottom, Durable - Premium Seamless Design - Professional Quality\nstore: Mofado\nfeatures: ✅PATENT PENDING DESIGN - We take pride in our products and it shows…Our premium cocktail mixing glass is designed by our team and filed with the United States Patent and Trade Office. Just search for 'MOFADO CRYSTAL' to see our entire lineup. ✅ QUALITY SEAMLESS DESIGN - Cheaper mixing glasses are machine made with seams, crack easily or tip over because they aren’t weighted properly. Mofado’s mixing glasses are handcrafted from high quality, ultra clear lead-free crystal with a thick, weighted bottom to ensure you get the most from your mixing experience. ✅ MIX LIKE A PRO - No more spilled drinks or cracked/broken glasses. Whether it's Whiskey, a Martini, Manhattan or an Old Fashioned, you'll be creating, straining, & serving like a professional bartender. Mix with confidence knowing that ...\n\nid: I15782\ntitle: BBXWANG Lava Dragon Egg 3 Colors Dragon Statue, Handmade Sculpture Lifelike Resin Crystal Transparent Dragon Egg Ornaments, Lava Dragon Egg Souvenirs, for Desktop Ornaments (C-Green)\nstore: BBXWANG\nfeatures: 🐉[DREAM CRYSTAL TRANSPARENT DRAGON EGG] Imagine a real dragon egg with a dragon inside. You will be the conqueror of the world! Carefully crafted by the designer, the powerful lava dragon will appear in this world from its egg. It looks realistic enough to make you brag to party guests or friends! All colors have a lava base. (The battery is included in the package) 💎[SUPERIOR QUALITY MATERIAL] Lava dragon eggs are made of high-quality resin, crystal clear, strong and durable, not easy to damage, and easy to store. Can withstand accidental drops and daily wear and tear. ✨[HAND-PAINTED] This work is completely handmade. The baby dragon in the dragon egg is made of clay and sleeps in epoxy resin. Every part of it, including fangs, claws, wings, tail, spikes all work with incredible detail ...\n\nid: I04334\ntitle: Ball® Regular Mouth 12 Lids (by Jarden Home Brands)\nstore: Ball\nfeatures: Ball Mouth Lids(Not contain acting lid) Ball Regular Mouth Lids for preserving fit all regular mouth glass preserving jars Includes 12 lids Seal in the freshness and enjoy freshly made foods tonight or tomorrow Lids are for one-time use only\ndescription: Ball Regular Mouth 12 Lids (by Jarden Home Brands)\n\nid: I33370\ntitle: Bestier Night Stand, End Table S-Shaped Side Table with Storage Shelf, 3 Tier Sofa Table for Living Room, Bedside Tables for Bedroom, Small Tables for Small Spaces (Light Oak, 15.8 Inch)\nstore: Bestier\nfeatures: More Than A Side Table - The small end table incorporates a compact S-shaped design to bring out the freshness of your interior living room space. It also can be a stylish nightstand in your bedroom and a funky sofa side table, helping keep things within your arm's reach. 3-Tier Ample Storage Space - The unique style of the side table offers plenty of storage space by your side which makes an awesome way to display collectables and keep stuffs well-organized. Sturdy Structure and Quality Material - This sofa table combines sturdy stainless steel and engineered thickened P2 grade particle board which ensures stability and supports up to 75 lbs. The material is friendly to pregnant women, children and pets. Fit in Small Spaces - This little side table is compact with dimensions of 15.8\"D x ...\n\nid: I18164\ntitle: NutriChef 8 Bottle Thermoelectric Wine Cooler/Chiller, Wine Counter Top Red and White Wine Cellar |, FreeStanding Refrigerator, Quiet Operation Fridge | Stainless Steel\nstore: NutriChef\nfeatures: STORE AND SERVE YOUR WINES LIKE A PRO: Chill your favourite red or white wines to perfection inside this efficient wine chiller/beverage cooler. Equipped with a high precision thermo-electric cooling technology, adjustable temperature control, integrated LED lights and built-in circulation fan and ventilation grill, this electric cooler is a must-have for any serious wine enthusiast or aspiring sommelier. LIGHT UP ANY ROOM DÉCOR: Boasting a sleek appearance with an elegant, reinforced glass door with air-tight seal, this electric wine refrigerator will offer an unparalleled style to your living room, office or home kitchen. With a capacity of 8 bottles and a free-standing design, this refrigerator cabinet is ideal for use on the floor, table or under the counter. KEEP ALL THE COOLED AIR ...\n\nid: I35486\ntitle: Lawrence Frames 712457 5x7 Silver Metal Linen Pattern Picture Frame\nstore: Lawrence Frames\nfeatures: Beautiful and decorative picture frame High Quality black velvet backing Vertical or horizontal tabletop display or can be hung on a wall with installed hangers Wipe clean with dry cloth, glass included Holds 5 inch by 7 inch photo, vertical or horizontal\ndescription: Gorgeous decorative silver linen pattern picture frame. This polished silver plated metal frame has a rich and lustrous gold finish. High quality black velvet backing with easel for vertical or horizontal tabletop display, and comes with hangers for vertical or horizontal wall mounting. Heavy weight cast metal picture frame is made with exceptional workmanship and comes individually boxed.\n\nid: I21499\ntitle: FADFAY Floral Embroidered Semi Sheer Curtains Botanical Design Elegant Green Leaves White Sheer American Country Style Room Darkening Window Curtain Panel Pair, Set of 2, 54 x 84, Rod Pocket Style\nstore: FADFAY\nfeatures: Polyester 2 panels.Sold in pair. Material:100% Polyester Each yarn are densely arranged, Natural hang down feeling,delicate and easy care. American Country Style, really beautiful, everyone loves it! Blocks the sunlight which saves energy leading to better temperature regulation of the room while enhancing your decor with these classy Floral window curtains. Products can be customized~We could make any lenth or weith you want,and we can also make them Rod Pocket Style,Grommet Style or Hook Sytle.Both white sheer curtains and soild green curtains can be made..Curtain is custom made products, once sold, we do not accept order cancellation/return/replacement request. Price includs: 2 panels of Rod Pocket Style Embroidered Green Leaves Sheer Curtains & tie backs,these panels have 3\" rod ...\n\nid: I21393\ntitle: SPT WC-3302US 33-Bottle Under-Counter Wine Cooler Commercial Grade\nstore: SPT\nfeatures: Capacity: 33 standard bottles Memory IC (when unit restarts after power failure unit will auto recover at last setting) Adjustable temperature range: 39 ~ 68°F Reversible tempered glass door Auto defrost with circulation fan\ndescription: Product Description In 1993, Sunpentown International (SPT) was founded on the ideal of distributing well trusted appliance brands that offer innovation, value and quality. From the Manufacturer This built-in wine cooler stores up to 33 standard wine bottles. Elegant stainless steel trimmed and dual paned glass door adds sophistication to any kitchen or bar setting. Digital panel with adjustable temperature between 39°F to 68°F. Front ventilation allows flush built-in application and the 15\" ...\n\nid: I27430\ntitle: Electrolux 69315 Genuine Battery Pack for EL1022A Handheld Vacuum\nstore: Electrolux\nfeatures: Contains 1 replacement battery Fits Electrolux Ergorapdio EL1022A Genuine Electrolux Replacement Battery\ndescription: Replacement battery pack for the Electrolux Ergorapdio Ultra 2-in-1 Stick and Handheld Vacuum EL1022A.\n\nid: I28888\ntitle: Amazon Brand – Pinzon 400-Thread-Count Hemstitch Egyptian Cotton Sheet Set - King, Light Grey\nstore: Pinzon\nfeatures: 100% Cotton Imported King set includes flat sheet, fitted sheet, and 2 king-size pillowcases Closely woven with single-ply yarns, the fabric is lightweight and soft Lustrous, understated sheen; 6-inch hem with detailing on flat sheet and pillowcases Recommend washing before first use; Machine wash in cold and tumble dry on low Fitted sheet measures 78 x 80 inches and fits 18-inch deep mattresses; flat sheet measures 108 x 112 inches, and pillowcases measure 20 x 41 inches\ndescription: An Amazon Brand.\n\nid: I28320\ntitle: Kitchnplus Dehydrator Rack Stainless Steel Stand. Compatible with Ninja Foodi 6.5 and 8 Quart and Instant Pot 8 Qt Pressure Cooker. Includes Non-Stick Baking Sheets Accessories and Dehydrating Cookbook\nstore: Kitchnplus\nfeatures: IT FROM XUQCAH MATERIAL AND FOIMOJSK PARTMENT AND Thurder LOVER\n\nid: I19842\ntitle: OXO Good Grips Large Peg Dish Rack\nstore: OXO\nfeatures: Pegs flex to accommodate plates, glasses and odd-shaped items, and stainless steel wire helps contain larger items Drain tray can be adjusted to arrange dish rack in any direction, and is removable for easy cleaning Utensil cup holds items upright and is removable for easy unloading and cleaning Raised ribs in open area keep items away from water at the bottom of the tray, and drain slots in base allow for quick drying Non-slip feet keep dish rack stable on countertops, and convenient handles make for easy transport\ndescription: Product Description OXO large peg dish rack features a wide drying area supported by a stainless steel wire for larger items, and flexible pegs to accommodate plates, glasses, and odd-shaped items. Raised ribs on the bottom of the tray keep dishes from any water accumulation at the bottom, and the drain slots remove excess water quickly. Non-Slip feet on the bottom keep the dish rack stable on the counter-top, and convenient handles allow for easy transport. A unique drain tray snaps in place ...\n\nid: I28033\ntitle: Spiced Pumpkin\nstore: Yankee Candle\nfeatures: Top Note: Citrus, Orange, Nutmeg, Spiced Pumpkin. Top is the initial impression of the fragrance. Mid Note: Cinnamon, Clove . Middle is the main body of the scent. Base Note: Vanilla, Baked Notes. Base is its final impression. Lead-free, 100% natural fibers, and hand straightened to ensure it is centered for the best burn possible. Burn Time: 20-30 hours\ndescription: A perennial customer favorite, this smooth blend of comforting spice and the natural goodness of pumpkin has signaled the start of the autumn season in many a home. First introduced in 1988, this beloved fragrance perfectly captures the inviting scent of pumpkins baked in simmering spices of clove, nutmeg, and cinnamon . . . and sweetened with brown sugar. Irresistible!"
+   }
+  ]
+ },
+ "output": {
+  "model": "gpt-4o-mini-2024-07-18",
+  "finish_reason": "stop",
+  "content": "{\"I14347\":{\"reviews\":[\"I love this bath mat! It feels so plush and soft underfoot, perfect for my small bathroom. The chocolate color is rich and looks great. However, it doesn't completely dry out after use, so I have to hang it up to air out.\",\"This mat is okay. It looks nice, but it's slightly smaller than I expected. The non-slip bottom works well. I wish it absorbed more water, though; it stays damp for a while after my showers.\",\"Finally a bathroom mat that feels like a cloud! I hate stepping on cold tiles, and this is so cozy. The thickness is just right and the color goes perfectly with my decor. Really happy with this purchase!\",\"Decent quality but not as thick as I was expecting; I've had better for the price. Also, the backing doesn't hold as well on my tile. It works but didn't wow me.\",\"For the price, this bath mat is amazing! It's super comfortable and looks great in my bathroom. The only downside is it takes longer to dry than I’d like, but it's worth it.\"]},\"I14027\":{\"reviews\":[\"These filters are a great value! I’ve been using them in my Shark Navigator for months now, and they work just as well as the originals. Just remember to rinse them before using!\",\"Mixed feelings; they fit well but don’t seem to last as long as I expected. I have to replace my filters more often. They’re easy to clean, which is a plus.\",\"Fantastic deal! You get a ton of filters, and they keep my vacuum running like new. Highly recommended for Shark vacuum users. Just be sure to change them regularly!\",\"Okay performance. At first, they worked well but I noticed a decline in suction power after a few weeks. I’ll likely stick with the originals next time.\",\"Not bad, but not perfect either. They fit my vacuum perfectly but I wish they were a little thicker. Great for the price, though!\"]},\"I34384\":{\"reviews\":[\"This muddler is fantastic! Super sturdy and does a great job with mint for mojitos. It feels well-made, and I love that it’s stainless steel, so no wood splinters! Very pleased.\",\"Nice muddler! I’ve used it a few times, and it works well for cocktails. However, it’s a bit heavier than I expected, so be careful with fragile ingredients.\",\"This tool is essential for my bar. I like the copper color and it’s very easy to clean. Feels solid in my hand, I think I’ll use it for years!\",\"It's fine but not as easy to use as I thought. My hand cramps a bit if I'm muddling something tough. I wanted something heavier, but it's not bad for the price.\",\"Great purchase! This muddler is sturdy and effective, but I wish it had some grip on the handle because it can get slippery after a few uses.\"]},\"I21792\":{\"reviews\":[\"I love this paper holder! It fits perfectly in my IKEA Kallax shelves. The 12 slots are great for organizing all my scrapbook paper. It feels really sturdy too!\",\"Great for organization, but I wish the slots were a little taller to accommodate thicker paper packs. Still, it looks nice and keeps everything neat.\",\"Decent product. It holds my paper well, and I appreciate the space-saving design. However, it's a bit deeper than I thought, which makes it hard to reach the back.\",\"I like how it matches my other storage solutions. It’s easy to remove and replace papers, but I found it a bit pricey for what it is.\",\"Slightly disappointed; I thought it would be more versatile. It does the job but seems a bit flimsy for heavy use. Still, it looks nice on display.\"]},\"I04256\":{\"reviews\":[\"Had the best kids' party with this fondue fountain! It worked perfectly with chocolate and was easy to set up. Clean up was a breeze too, which I appreciate!\",\"Okay for chocolate but didn’t work well with cheese, it clumped up. The kids still loved dipping things though! Just wish it could handle more types of sauces.\",\"This fountain is adorable and creates a beautiful flow of chocolate! It was a hit at our gathering. The size is just right for a small group.\",\"A bit small for larger gatherings, but it works just fine. The chocolate flows nicely, and it’s really easy to assemble. Just make sure you use quality chocolate!\",\"Not what I expected; it is an okay fountain but not very durable. It stopped working well after just a few uses. Disappointed, really.\"]},\"I33372\":{\"reviews\":[\"This alarm clock is great! I love the projection feature that shows the time on my bedroom ceiling. The FM radio has decent sound quality too! Totally worth it!\",\"It works, but the projected time isn’t as bright as I thought it would be. The weather display is handy, but sometimes it doesn’t update quickly. Overall, it’s okay.\",\"So easy to use! The dual alarms are handy for different schedules. Plus, it has a stylish design that fits my nightstand nicely! Highly recommend!\",\"Mixed feelings; the sound from the radio is fine, but the projection feature can be a bit glitchy. Still, the overall functionality isn’t too bad.\",\"This is just okay for me. The projection is weak unless it’s really dark, and it doesn’t always stay in sync with the alarm. Could be better.\"]},\"I39321\":{\"reviews\":[\"Finally got some hanging space in my small closet! This double hang rod is super easy to install and sturdy enough for my clothes. Love it!\",\"It's a decent addition to my closet. I can fit more clothes now, but it wobbles a bit if overloaded. Just had to balance the weight better.\",\"Great solution for a small closet, but I was hoping for a bit more height adjustment. Still, it gives me more space for hanging! Really helped a lot!\",\"Easy to install, but make sure you have enough room as it takes up some vertical space. Good quality, just keep your clothes light!\",\"Disappointed; it didn’t fit my closet properly, and I had to modify it to make it work. It’s okay for lighter clothes, but I was hoping for heavy-duty.\"]},\"I33125\":{\"reviews\":[\"The wood wallpaper is so realistic; it transformed my cabinets! Easy to put on and I didn’t have any issues with wrinkles or bubbles. Love it!\",\"Great product, easy to use! I put this in my kitchen and it looks amazing. Only wish it lasted longer; I’ll see how it holds up over time.\",\"This was a fun project! The wood grain texture is lovely, and it covered my old cabinet beautifully. However, it might not stick to odd surfaces well.\",\"Pretty good but took a while to get it aligned right. Make sure to measure before applying. Requires some patience, but the end result is worth it!\",\"I wanted to love this but my surfaces weren’t perfectly smooth, so it didn’t adhere well in some spots. Looks nice after fixing it, though.\"]},\"I21248\":{\"reviews\":[\"This baker's rack exceeded my expectations! It’s sturdy and provides plenty of room for my microwave and other kitchen gadgets. I love the rustic look too!\",\"Really nice rack, but the wheels get stuck on my kitchen floor, making it hard to move around. The quality is great, but maybe a different design would help.\",\"Great for extra storage! I appreciate the hooks on the side for my utensils. It's stable and doesn’t wobble at all. Very happy with this!\",\"It’s a bit smaller than I thought, but still works in my kitchen. I like the look; it's very stylish. Just have to arrange things better on it.\",\"Not what I expected. The quality is decent but I found it hard to assemble! Instructions were unclear. I’m happy with the look, just not the setup!\"]},\"I11096\":{\"reviews\":[\"These Mylar bags are perfect for my baking needs! I use them to store all kinds of goodies, and they keep everything fresh. Only wish they were a little bigger!\",\"Great value for the price! The bags are thick and durable. I can store everything from nuts to cookies, and they hold up well in the pantry.\",\"Very handy product! They zip shut and keep odors locked in. Just wish it had more color options, but overall I’m happy with my purchase!\",\"Solid product, but some bags were difficult to seal completely. I still use them, but I’m cautious about overfilling.\",\"Really good quality! They hold up well, even under pressure. I use them for my homemade granola and it keeps everything fresh for weeks.\"]},\"I43126\":{\"reviews\":[\"This replacement part fits perfectly in my Bissell vacuum! It was easy to install and works like a charm. I'm very satisfied with my purchase!\",\"It works fine, but I wish it came with instructions for installation. It took me a bit to figure it out, but overall, great product!\",\"Good quality part but I had issues with it not staying in place initially. After adjusting, it works great. Just took some time to get it right!\",\"This is a necessary replacement for my vacuum! Easy to switch out, and it really made a difference in suction power. Highly recommend it!\",\"Okay, but it only lasted a few weeks before I had to get a new one. Works well while it lasts, just not super durable!\"]},\"I34783\":{\"reviews\":[\"What a lovely candle set! Each scent is unique and adds such a calming atmosphere to my home. They also look great displayed together. Perfect gifts too!\",\"Great candles! I bought these for a friend, and they were a huge hit. They smell wonderful and the packaging was stunning!\",\"They’re a bit small, but the scents are lovely. Perfect for creating an ambiance, but I wish they burned longer. Still a good value!\",\"So cute! I adore the different scents; they set a lovely mood whenever I light them. However, the scent throw could be improved.\",\"Nice variety in scents, but some smell stronger than others. Still, I really enjoy them for decoration and when I need a little calming!\"]},\"I01050\":{\"reviews\":[\"This pepper grinder is amazing! The adjustable ceramic blades are super easy to use, and I love the glass body. It looks great on my table!\",\"Great quality! It grinds so well, and I appreciate the airtight lid keeping everything fresh. Only drawback is that it can be a bit prone to slipping when it’s too full.\",\"Awesome pepper grinder! It's easy to clean and has a sleek design. Just perfect for my kitchen. However, it took some time to get used to adjusting the grind size.\",\"Fantastic tool! I love the ease of use and how it keeps my spices fresh. Just a bit heavy for my hands, but good quality overall!\",\"It grinds fine, but sometimes I have issues with it clogging up. Still, it’s a solid product and looks stylish on my counter.”\"]},\"I17516\":{\"reviews\":[\"These popcorn treat boxes were perfect for my mermaid-themed baby shower! They held plenty of popcorn, and everyone loved the design! Super cute!\",\"Super adorable! They added a unique touch to my party. The size was just right for snacks, but I wish they were a bit sturdier.\",\"Used these for my daughter's birthday party and they were a hit. Everyone commented on how cute they were! Perfect for any themed event.\",\"They looked so pretty but weren't very strong; a few gave way when filled with heavier snacks. Still cute for light treats!\",\"Overall, very satisfied! They fit the theme perfectly and made for lovely party favors. Just make sure to be gentle when filling!\"]},\"I23765\":{\"reviews\":[\"I love this candle! The Sheer Linen scent is so fresh and calming, perfect for my living room. The burn time is impressive too!\",\"Such a lovely candle! It looks elegant sitting out and really brings that refreshing scent into the room. I will definitely buy again!\",\"Great quality! The soy blend burns evenly and lasts a good while. I appreciate the design with the platform lid too—it’s very classy.\",\"It's pretty and smells nice, but I expected the scent to be stronger. Still, it's a good addition to my decor!\",\"Very happy with my purchase! The clean burn and fresh linen smell make it great for any setting. Plus, it’s a good value!\"]},\"I48910\":{\"reviews\":[\"This toddler desk is amazing! My little one loves sitting up high to help in the kitchen. The quality is great and it's so easy to fold away!\",\"Good product but a bit tricky to assemble. Once set up, it works well. My son enjoys using it for both cooking and drawing.\",\"Excellent quality! The height is perfect for my toddler and it feels sturdy and safe. A must-have for helping parents in the kitchen!\",\"I love how it converts from a tower to a desk! It’s versatile and keeps my child happy while we cook together. Just wish it came in more colors!\",\"Somewhat disappointed in the size; it’s a bit smaller than expected. Still works, but perhaps a bigger version would be better for older kids.\"]},\"I04470\":{\"reviews\":[\"These attachments fit perfectly with my Dyson! They’re easy to switch and work wonderfully for cleaning hard-to-reach places. Very happy with the purchase!\",\"Great quality and really improved the performance of my vacuum. The flexible crevice brush is my favorite—it gets into all the nooks!\",\"Not as durable as I hoped, but they work fine. A bit tricky to attach initially, but once on, they do their job well. Would buy again.\",\"Exact fit for my Dyson, and I appreciate the variety of tools included. Just wish they were made from a sturdier material!\",\"Good for the price, but not as effective as the original Dyson tools. They do get the job done though, so I can’t complain too much!\"]},\"I45378\":{\"reviews\":[\"This pumpkin carving kit is fantastic! Everything needed to create fun designs is included. I had a blast carving with my kids!\",\"Great variety of tools! The stainless steel is durable, and the stencils helped me create some cool pumpkin designs. Perfect for Halloween!\",\"Okay for beginners, but the small knife included could be sharper. Some designs didn’t turn out as well, but overall, it was a fun activity!\",\"Fun set! The wooden hammer could use improvement, but it gets the job done! Had a lot of attention and laughs at my Halloween party!\",\"Very satisfied with the quality! The tools are sturdy and the designs are super fun. My pumpkins look great thanks to this kit!\"]},\"I11680\":{\"reviews\":[\"These measuring cups are heavy-duty and absolutely perfect! I love how they nest together for storage. They’ll last me forever!\",\"I’m so pleased with this set! They’re easy to read and clean, unlike my old plastic ones. The quality is top-notch!\",\"This is a fantastic measuring cup set. No rust or fading! They hold up well in the dishwasher and make cooking so much easier!\",\"Very satisfied with the purchase! They look sleek and professional. I’m loving the nested design and the accuracy of the measurements!\",\"Great value for the number of pieces you get! The range of sizes is very practical, though some are tighter than I expected to accommodate in my drawers.\"]},\"I26163\":{\"reviews\":[\"Wow, this coffee maker is a game changer! I love that I can grind my beans fresh and brew right away. Totally worth the investment!\",\"Works great! I love the programmable feature, but it could be quieter when grinding. Overall, I'm happy with my purchase!\",\"Pretty cool coffee maker! The design is sleek, and it brews a strong cup. Just wish it had a built-in timer for brewing schedules.\",\"This is a good coffee maker, but it’s a bit bulky on my counter. The coffee tastes wonderful though, and that’s what matters!\",\"Mixed feelings; it does a decent job, but the brewing process takes a little longer than my old machine. Still, it brews great coffee!\"]},\"I48136\":{\"reviews\":[\"This box spring is exactly what I needed for better mattress support! It’s sturdy and no assembly was required. Fantastic product!\",\"Pretty good box spring. It’s natural wood, which complements my bedroom decor nicely. Only downside is it’s a bit low to the ground for my taste.\",\"I love the durability of this box spring! Definitely feels more supportive than my old one. Just wish it was available in a taller version.\",\"Great box spring—easy to set up and very supportive. Found it a bit creaky when moving, but overall, a solid purchase!\",\"Not the best; it’s supportive, but some slats came loose within the first few weeks. Still works alright, just could use better quality control!\"]},\"I21261\":{\"reviews\":[\"This sundial is beautiful! It looks stunning in my garden and has a lovely quote. Quality materials too, it feels solid and sturdy.\",\"I bought this as a wedding gift since the quote is so romantic. It's a gorgeous piece, but a bit heavy for my liking. Still, a great conversation starter!\",\"Amazing craftsmanship! The brass finish is stunning, and the inscription is so meaningful. It's a perfect decorative piece for any garden. Highly recommend!\",\"It's very pretty, but I wish it were a little larger. The detail is nice, but it’s smaller than I expected people might notice in a big garden space.\",\"Good purchase for the price. It adds charm to my garden, though I noticed a few spots of tarnish after just a month in the sun.\"]},\"I08892\":{\"reviews\":[\"Love these incense! The scent is lovely and quite calming. They burn well and last a decent amount of time. Definitely will buy again!\",\"These are great! I enjoy lighting them at home; the aroma is delightful, especially for relaxing. The pack is very generous too!\",\"Good fragrance, but I felt like they burned a bit quick. Still, the smell is nice and uplifting! Perfect for everyday use.\",\"Quality incense sticks! I keep them in my living room and love how nicely they scent the space. Just wish they came in more variety, though!\",\"Not bad! The scent is pleasant, but I expected something stronger. They work well for background fragrance when I'm reading!\"]},\"I46409\":{\"reviews\":[\"This cocktail mixing glass is a beauty! The weight is just right, and it feels so professional when making drinks. I love the design!\",\"Absolutely love this mixing glass! It mixes my cocktails perfectly and the thick bottom prevents spills. I’m so impressed with the quality!\",\"Great mixing glass, but I found it a bit hard to clean due to the curved design. Nonetheless, my home bartending has improved!\",\"Very smooth and professional quality! The weight is perfect for mixing drinks. Just be careful with handwash, as it can be fragile when dropped!\",\"I was surprised at how nice this glass is! It feels heavy duty but can chip easily. Overall, it's a great addition to my bar tools!\"]},\"I15782\":{\"reviews\":[\"This dragon egg statue is so cool! I have it displayed on my shelf and it gets a lot of compliments. It's detailed and really lifelike!\",\"Really nice piece! The colors are vibrant and it stands out as a cool decoration. I just wish it was a little larger!\",\"Love this dragon egg! It looks unique and feels sturdy. It’s great as a gift or just for my own collection. I’d recommend it!\",\"The craftsmanship is impressive! It looks amazing in natural light. However, I wouldn’t recommend it for kids as it’s a bit fragile.\",\"This statue is beautiful and whimsical! I was pleasantly surprised by the quality. It's perfect for displaying in my living room!\"]},\"I04334\":{\"reviews\":[\"These Ball lids are a must-have for my canning needs! Perfect fit for my glass jars and keep my food fresh. Highly recommend!\",\"Good quality lids, but I wish they came with more in a pack. They seal well and don’t rust. Just remember they’re single-use!\",\"Fantastic for canning! I use them for my homemade jams and they always seal nicely. Not the cheapest option, but definitely reliable!\",\"They work just as advertised! Sealed my jars well, but you can tell they’re one-time use since they don’t hold up if you try to reuse them.\",\"Very satisfied! They fit my jars perfectly and keep my home preserves fresh and delicious. Will buy again, just wish they were sold in bulk!\"]},\"I33370\":{\"reviews\":[\"I love this side table! It’s perfect for my small space and holds my books and a lamp nicely. Super easy to assemble too!\",\"This little table is so cute! The design is modern, but it feels sturdy. I wish it had a larger surface area, but it works well.\",\"Great purchase for my living room. The unique shape is stylish and doesn’t take up too much space. Very good value for the price!\",\"I like this table, but it’s not as stable as I hoped. It works fine for lightweight items, though. Still a stylish addition to my home!\",\"Really enjoy using this table! It’s compact and fits perfectly by my sofa. The quality is decent, just a bit wobbly.\"]},\"I18164\":{\"reviews\":[\"This wine cooler is awesome! Keeps my reds and whites at the perfect temperature. The layout is great too, just wish it held more bottles!\",\"Super stylish and functional! I love that it fits perfectly under my counter. Great value for the price!\",\"Really nice wine cooler, but it sometimes makes noise when the temperature adjusts. It works well and looks good in my kitchen though!\",\"Great size for a home! It chills my wine perfectly, but I wish the shelves were adjustable for different bottle sizes. Good overall!\",\"Good purchase, but I had a hard time setting the temperature initially. After that, it’s been smooth sailing! I enjoy my perfectly chilled wines.\"]},\"I35486\":{\"reviews\":[\"This picture frame is beautiful! I love the linen pattern—so unique! It holds my favorite family photo perfectly. Great quality!\",\"Really nice frame! The silver finish is elegant and goes with almost everything. I wish the glass was a bit thicker though.\",\"I bought this for my new home, and it's just what I was looking for. Lightweight but sturdy, and it looks great on my shelf!\",\"Great frame, but the backing is a little flimsy. It holds my picture well during normal use, but I’m careful moving it around!\",\"Very happy with this purchase. It matches everything in my guest room and fits my photo nicely. Would buy again!\"]},\"I21499\":{\"reviews\":[\"I love these curtains! They block sunlight well while still letting some light in. The floral design adds a beautiful touch to my room. Just lovely!\",\"Great quality! They are semi-sheer and the floral pattern is perfect for my country-style decor. Very happy with this purchase!\",\"These curtains are beautiful and elegantly designed, but they don't cover as much light as I hoped. Still, they add a nice touch to my space.\",\"Very pleased! The fabric is nice and they hang beautifully. They do a decent job of blocking sunlight too, which is what I needed!\",\"Cute design, but wish they were a bit thicker for better light blocking. Still, they make my room feel fresh and bright!\"]},\"I21393\":{\"reviews\":[\"I love this wine cooler! It fits perfectly under my counter and holds all my favorite wines. The temperature control is easy to use too!\",\"Great wine cooler, but I wish it had a bit more space for larger bottles. It looks sleek in my kitchen and works well!\",\"Really impressed by the features! The adjustable temperature is great for different wines. Just a bit noisy when it cools down, but it gets the job done!\",\"Solid investment for wine lovers! It keeps everything at the right temperature, but it could be a little more spacious inside. Overall, I’m happy!\",\"Good cooler, but the lights inside could be brighter. It’s functional and looks stylish, just not perfect. Still worth the price!\"]},\"I27430\":{\"reviews\":[\"The battery for my Electrolux vacuum works great! It was easy to install, and my vacuum is back to its original power. Totally satisfied!\",\"Works perfectly! It was easy to swap out and my vacuum is finally usable again. Just glad I found a good replacement!\",\"Replacement battery that does its job. A bit too pricey for my taste, but at least it fits well and works like it should!\",\"Good battery, but I wish it had a longer lifespan. It works well when new, just keep that in mind for future purchases!\",\"Not bad! The installation was simple, but I hope it lasts longer than my last one did. For now, it’s working great!\"]},\"I28888\":{\"reviews\":[\"These sheets are heavenly! Soft and luxurious feel, and they fit perfectly on my king-size bed. Would definitely buy again!\",\"So soft and comfortable, I love these sheets! The quality is impressive for the price. Definitely recommend them for anyone looking to upgrade!\",\"Good sheets! They're breathable and keep me cool at night. I just wish they were a little thicker, but overall I’m quite satisfied.\",\"Love the look and feel of these sheets! They wash well and retain that softness. A great value for Egyptian cotton quality!\",\"Nice set, but I found the color lighter than expected. Still comfortable, just not exactly what I envisioned. Will keep them anyway!\"]},\"I28320\":{\"reviews\":[\"This dehydrator rack has been a lifesaver for drying herbs and fruits! It fits perfectly in my pressure cooker and is very durable!\",\"Great addition to my Ninja Foodi! The non-stick sheets are super useful and clean up easily. I’m impressed with this product!\",\"Awesome product! It allows for better airflow and the cookbook has great ideas. Highly recommended for anyone into preserving food!\",\"I love this rack! It fits perfectly and holds a good amount. Just wish it came with a few more sheets for versatility!\",\"Very happy with my purchase! This stand has helped me make dried snacks easily. Simple to set up and great quality!\"]},\"I19842\":{\"reviews\":[\"This dish rack is excellent! It holds everything securely and drains well. I love the flexible pegs; no more broken glasses for me!\",\"Great design! I can fit a lot without worrying about items slipping. Very easy to clean and assemble too. Highly recommend!\",\"This rack is solid for drying dishes! The adjustable drain tray is a genius feature. Only downside is the size; wish it was a bit bigger!\",\"Very pleased with how well this works. It’s stylish and functional, but I found it can wobble a bit if overloaded. So just be careful!\",\"Good quality but the pegs could be tighter; sometimes plates wobble a bit. Overall, it does its job well and looks good on my counter!\"]},\"I28033\":{\"reviews\":[\"I love Spiced Pumpkin! It’s a warm, comforting scent that really brings autumn vibes to my home. The burn time is fantastic too!\",\"Such a delightful fragrance! This candle fills my space with a cozy smell, perfect for the season. I’m definitely getting more!\",\"It smells incredible! The combination of pumpkin and spices is just right. Perfect for those chilly nights! Very satisfied with my purchase!\",\"Great value for the price! It burns cleanly and doesn’t leave any residue. Love lighting this in the evening for a warm atmosphere!\",\"Not what I expected; it's nice but not as strong as I hoped. Still, it’s a pleasant scent for fall and worth trying!\"]}}",
+  "usage": {
+   "completion_tokens": 5765,
+   "prompt_tokens": 8635,
+   "total_tokens": 14400,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": 0,
+    "audio_tokens": 0,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": 0,
+    "text_tokens": null
+   },
+   "prompt_tokens_details": {
+    "audio_tokens": 0,
+    "cache_write_tokens": null,
+    "cached_tokens": 0,
+    "image_tokens": null,
+    "text_tokens": null
+   }
+  }
+ },
+ "error": null,
+ "response_time": "2026-12-01T19:00:17+00:00"
+}

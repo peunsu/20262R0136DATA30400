@@ -1,0 +1,640 @@
+{
+ "call": 630,
+ "tag": "synth:all:v4",
+ "model": "gpt-4o-mini",
+ "params": {
+  "temperature": 1.0,
+  "seed": 42,
+  "max_completion_tokens": 16000,
+  "response_format": {
+   "type": "json_schema",
+   "json_schema": {
+    "name": "product_reviews",
+    "strict": true,
+    "schema": {
+     "type": "object",
+     "properties": {
+      "I11606": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I31997": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I30723": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I45959": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I39780": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I09289": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I09955": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I15605": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I11167": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I05174": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I45939": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I06830": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I08154": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I06234": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I26947": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I35243": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I26516": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I30605": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I19559": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I24099": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I02238": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I27054": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I06427": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I23822": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I25524": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I09013": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I14250": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I25706": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I01942": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I10089": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I12585": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I40328": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I39404": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I10383": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I02927": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I24017": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      }
+     },
+     "required": [
+      "I11606",
+      "I31997",
+      "I30723",
+      "I45959",
+      "I39780",
+      "I09289",
+      "I09955",
+      "I15605",
+      "I11167",
+      "I05174",
+      "I45939",
+      "I06830",
+      "I08154",
+      "I06234",
+      "I26947",
+      "I35243",
+      "I26516",
+      "I30605",
+      "I19559",
+      "I24099",
+      "I02238",
+      "I27054",
+      "I06427",
+      "I23822",
+      "I25524",
+      "I09013",
+      "I14250",
+      "I25706",
+      "I01942",
+      "I10089",
+      "I12585",
+      "I40328",
+      "I39404",
+      "I10383",
+      "I02927",
+      "I24017"
+     ],
+     "additionalProperties": false
+    }
+   }
+  }
+ },
+ "request_time": "2026-12-01T23:00:02+00:00",
+ "input": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You are helping build a product search engine. For every product in the user message, write five customer reviews that five different buyers could plausibly post on a shopping site after buying and using the product.\n\nHow to write the reviews:\n- Write like ordinary shoppers: first person, casual, sometimes imperfect grammar or small typos.\n- Mix lengths like real reviews: for each product, one short review of 10 to 25 words, three reviews of 35 to 60 words, and one longer review of 70 to 110 words.\n- Vary ratings and viewpoints: most buyers are satisfied, some are mixed, a few are negative.\n- Describe the experience: why they bought it, how they use it, what worked or did not, size, fit, quality, durability, ease of use, value, or how it compared with expectations, whichever fits the product. Real reviews also contain side remarks (delivery, a gift, the old one it replaced, family members using it); include some.\n- Most reviews mention a concrete detail of the product in the buyer's own words; some stay vague. Do not copy marketing text and do not repeat the product title.\n- The five reviews must differ from each other in content and wording.\n- Give every product the same care, from the first to the last.\n\nOutput a JSON object that maps every product id to {\"reviews\": [five review strings]}."
+   },
+   {
+    "role": "user",
+    "content": "Products (36):\n\nid: I11606\ntitle: Belleek Group Shamrock Sugar Bowl, 4-Inch, White\nstore: Belleek\nfeatures: Made In Ireland Hand Painted Shamrocks Dishwasher, Microwave, Freezer and Oven Safe to 375 Degree F Collection first created in 1880s Made from elegant porcelain\ndescription: Shamrock Tableware, with its basket weave, is a timeless design frost created in the 1880s. The simplicity of the pattern is based on the weave used in wickerwork baskets, once a common feature of both town and country. Each piece is specifically designed with its user in mind. These simple yet elegant pieces are part of a full range, with Shamrocks hand pained on each one. The products are dishwasher, microwave, freezer and oven safe to 375degreesF.\n\nid: I31997\ntitle: Cobra Products 301 Rubber Plunger, 6\", Red\nstore: Cobra\nfeatures: Clears clogged toilets 6-inch red rubber force cup 18-inch Wood Handle Shipped unassembled\ndescription: Product Description Standard Force Cup Plunger with 18 in. Wooden Handle From the Manufacturer This Cobra Products 301 6-inch Force Cup Plunger with Wood Handle is perfect for most household toilets and drains.\n\nid: I30723\ntitle: cnomg Stainless Steel Skimmer Strainer, Wire Skimmer with Spiral Mesh, Professional Grade Handle Skimmer Spoon Ladle for Pasta Chips\nstore: cnomg\nfeatures: Dimensions: Total length: 15.7 inch; Handle’s length: 10.3 inch; The bowl’s diameter: 5.4 inch; The bowl’s depth: 1.6 inch The long handles protect your hands from hot grease and oils while letting you cook your favorite foods. Material: these skimmer is made by high quality stainless steel. They are durable and anti-rust.Environmental protection, wear resistance, corrosion resistance, low temperature resistance. PROFESSIONAL HIGHEST QUALITY WIRE STRAINERS made with rock hard stainless steel that is the standard in commercial kitchens. No doubt your favorite restaurant has several sets of these on hand for cooking all their most popular dishes. Effectively prevents spills while frying and cooking.The long handles protect your hands from hot grease and oils while letting you cook your ...\ndescription: Product Specification: Material: stainless steel Dimensions:Total length: 15.7 inch; Handle’s length: 10.3 inch; The bowl’s diameter: 5.4 inch; The bowl’s depth: 1.6 inch DON'T MICROWAVE - FRY IT! This handy set of strainer/skimmers let you warm up frozen foods the right way in a big pot of boiling oil. You can get restaurant quality fries, fried vegetables, fried meats and more. No more wimpy microwave food. Enjoy the real thing with a fabulous hot home cooked meal.It can filter out excess ...\n\nid: I45959\ntitle: RÖSLE 95008 Slicer with V-Blade Stainless Steel 46 cm\nstore: Rösle\nfeatures: Sleek, elegantly designed slicer with top performance. The high-quality stainless steel handle is ergonomically shaped and fits perfectly in your hand. The V-shaped blade lets you cut easily with less force and slices cleanly - even through tomatoes. Five settings, adjustable up to 5 mm. The blade is replaceable. Features a silicone base for slip-free work in any position.\ndescription: Noble plane with elegant design and best performance. The high-quality stainless steel handle is ergonomically shaped and therefore fits perfectly in the hand. The V-shaped blade reduces effort and cuts very cleanly. Fivefold adjustable up to 5 mm. The blade is also replaceable. The silicone stand allows non-slip working in any position. The grater can also be used directly over a bowl. The V-shaped plane is perfect for fine carpaccio or coarse gratin. Easy cleaning without dirt corners. ...\n\nid: I39780\ntitle: Freez A Frame Clear Magnetic Picture Frame Pockets For Refrigerator School Locker, or any Magnetic Surface 18 Pack Holds 2.5” x 3.5” Photos (2.5 x 3.5)\nstore: Freez A Frame\nfeatures: HIGH QUALITY: The magnetic photo frame holds the picture in tight from the side so it doesn't fall out. These picture frames are PROUDLY MADE IN USA. WALLET SIZE FRAME: Great way to display the wallet size photos of your loved ones on the fridge at home or metal cabinet at work or school. OPEN POCKET DESIGN: Easily insert and remove the photos when it's time to change the picture in this flexible and open pocket designed Freez-A-Frame small magnetic picture frames. SLAM PROOF MAGNET: The magnetic photo pocket stays firmly on the fridge or metal cabinet with the strong 'Slam Proof' magnet on the full back. INCLUDES: 2.5\" x 3.5\" magnetic frames (Pack of 18).\ndescription: Great magnetic photo frames from Freez A Frames comes with a 'Slam Proof Magnet' on the full back, which keeps them steady on the refrigerator or a file cabinet. Easy to insert the small size photos of your loved ones, family, friends, special events, and pets on your refrigerator, locker, or any metal surface. These magnetic picture frames keep the photos tight in so it doesn't fall out. You can reuse these refrigerator magnet picture frames by simply removing the photos when it's time to ...\n\nid: I09289\ntitle: Sandwich Cutters and Sealers, Bread Sandwich Decruster Pancake Maker DIY Cookie Cutters for Kids Bento -Shapes Include Heart, Star, Dinosaur, Paw Print & Unicorn\nstore: Magigift\nfeatures: Package: 6 different shapes sandwich sutter and sealer, including heart, star, dinosaur, paw print, unicorn Material : high quality stainless steel of food grade material,BPA free,no strange smell,durable and no rust.and can be used repeatedly.Hand wash,dry Immediately,not dishwasher safe. Great quality and safety: each with dismountable PP plastic covers that can effectively prevent hand injuries. Easy To Use: You may be able to make a sandwich that kids like within a minute, which is simple and convenient, easy to use, and saves time. Kid's Favorite: Kid can choose their favorite fillings and make delicious sandwiches according to their own taste. Four interesting shapes, kids will love their bento.\n\nid: I09955\ntitle: BuildASign Personalized Custom Parking Sign 12\" x 9\" Aluminum - Red - Makes a Great Gift!\nstore: BuildASign\nfeatures: Aluminium Made in USA Completely custom and personalized - Enter any text or name Made of durable .040 Aluminum, 12\" (H) x 9\" (W) with rounded corners Single-side digitally printed with state of the art printing technology and UV cured for durabilty indoors or outdoors Great as an outdoor street sign or indoor novelty gift Proudly printed in the USA!\ndescription: Express yourself with a completely custom parking sign! Just add your creative text with the Amazon Customize Now tool and we'll get it printed just like you see it! These make excellent gifts! Product Details Digitally printed with state of the art printing technology and UV cured to endure any kind of weather Digitally printed with state of the art printing technology and UV cured to endure any kind of weather Made with .040 aluminum which does not rust! Made with .040 aluminum which does not ...\n\nid: I15605\ntitle: CRAKTH Bamboo Foil and Plastic Wrap Dispenser with Slide Cutter, Foil Organizer for Drawer, 2 in 1 Aluminum Foil Organization and Storage\nstore: CRAKTH\nfeatures: 2-IN-1 DISPENSER - Crakth dispenser can store plastic wrap, aluminum foil at the same time, making your kitchen more tidy and convenient. SLIDE CUTTER - Specially designed sliding cutter can easily cut cling film, tin foil. MULTI SCENE USE - Aluminum foil dispenser can be used in multiple scenarios in the kitchen, such as in the drawer, on the stove, and on the wall. BAMBOO MATERIAL - Renewable natural bamboo material, hand-polished, sturdy and durable, and beautiful in appearance. DIMENSION-13\" × 5.5\" × 3\", suitable for rolls up to 12\".\n\nid: I11167\ntitle: GOMUM Serrated Slicer 8 Inches High Carbon Stainless Steel Cutter Multi-Purpose Kitchen Knife for Cutting Crusty Breads, Cake, Bag, 18 x 5 x 1 inches, White\nstore: GOMUM\nfeatures: ✅Ultra-sharp serrated edge: GOMUM bread knife blade has an ultra-sharp serrated edge that grips & quickly cuts without tearing. ✅Multi-purpose knife: GOMUM 8 inches high carbon Stainless steel blade provides precise cutting, peeling and slicing. It is ideal for cutting crusty breads, cake, bagel, soft fruits, pineapple, tomatoes and more. ✅Ergonomic Design: our ergonomic handle prevents hand fatigue, protective finger guard keeps your fingers away from blade. More comforter and safer to cut. ✅One-piece design: no plastic, wood parts or screws that tend to move & wear out. The perfect gift! ✅Premium support: if you're unsatisfied for any reason, simply click our company name GOMUM Above to send e-mail to us and we'll offer a free replacement or refund.\ndescription: What make GOMUM serrated bread slicer knives stand out from other knives? 🍞it is 8 inches. Long enough to cut particularly a wide piece of bread as you can push forwards and back much easier with a bit of extra length. 🍞The long blade has a very tiny wavy cut into it So it can slice through bread, Angel food cake and tomatoes or anything else that may be difficult to slice. Additionally, this design ensures a longer life. 🍞Our ergonomic handle prevents hand fatigue, protective finger guard ...\n\nid: I05174\ntitle: Scented Candles Gift Set, Portable Natural Soy Wax Travel Tin Jar Candles, Home Decor Aromatherapy Candles, Christmas Yoga Meditation Candles, Candles Gift for Women Brithday Mother's Day, 4 PCS\nstore: SJLUHS\nfeatures: [Fragrances Scented Candles]: The aromatic candles set include 4 Popular Fragrance, The fragrance smells are Lavender, Rose, Rosemary & Lemon. The scent of these candles can not only clean the house, but also relieve stress and relax you and your family. [Natural Soy Wax]: Our candles are non-toxic and environment friendly. The scented candles with 100% natural soy wax. Made of 100% Eco-freindly pure vegan wax, healthy essential oil & lead-free cotton wick. All of the fragrances come from pure plant essential oils. Without artificial dyes or coloring and burn smoke-free. These candles are safe for pregnant women, families and babies. [Portable Strong Fragrance]: Portable tin candle well sealed and not break, safer and easier taken wherever you go. Scented Candles Gifts Set with Strong ...\n\nid: I45939\ntitle: LEM Products Tinned 3 Pound Capacity Sausage Stuffer Machine with Nickel Plated Cast Iron\nstore: LEM\nfeatures: Cast 3 pound manual sausage stuffer Compact Sausage Stuffing: Our Tinned Sausage Stuffer is designed for those who enjoy crafting homemade sausages on a smaller scale, providing convenience and excellent performance. Efficient and Easy-to-Clean Design: The stuffer’s plunger features a rubber gasket to minimize leakage and a wide-mouth design, ensuring a speedy feeding and hassle-free cleanup after your sausage-making sessions. Versatile Tube Sizes: This Tinned Sausage Stuffer comes with three stainless steel stuffing tubes (1/2\", 3/4\", & 1-1/4\" outer diameter), so you have versatility for all your sausage-making needs. Durable Construction: Our heavy-duty Tinned Sausage Stuffer is crafted from cast iron and finished with nickel plating to ensure long-lasting performance and reliability. ...\ndescription: Upgrade your food processing routine with a heavy-duty sausage stuffer designed to make your sausage-making experience efficient and enjoyable. LEM Products Tinned Sausage Stuffer is perfect for hunters, food processors, chefs, and culinary enthusiasts who desire to make their own foods. It’s also a great solution for those who enjoy making small batches of sausages at home. This compact, user-friendly stuffer comes with three stainless steel stuffing tubes (1/2\"\", 3/4\"\", & 1-1/4\"\"), catering ...\n\nid: I06830\ntitle: Lara's Crafts Double Sided Mason Jar Chalkboard with Jute Hanger\nstore: Lara's Crafts\nfeatures: A stylish and charming addition to any home or special event. Approximately 7 inches x 12 inches Make quick and trendy signage for your next party or reception his great Mason Jar chalkboard is great for multiple uses Use it as a messaging board or put a design on it.Very whimsical- it has great use for messaging and it's own decor. Use with chalk or chalkboard markers (not included) if chalk does not write well, rub chalk against Rough surface to break the hardened outside layer of chalk and try again.\ndescription: A stylish and charming addition to any home or special event. Make quick and trendy signage for your next party or reception.This great Mason Jar chalkboard is great for multiple uses Use it as a messaging board or put a design on it.Very whimsical- it has great use for messaging and it's own decor.Use with chalk or chalkboard markers (not included) if chalk does not write well, rub chalk against Rough surface to break the hardened outside layer of chalk and try again\n\nid: I08154\ntitle: YBEK E17 LED Bulb Under Microwave Oven Light Bulbs, Over Stove Lights,Refrigerator 8206232A Replacement Bulb 2W(25W Incandescent Bulb Equivalent) Non-Dimmable Warm White 2Pack\nstore: YBEK\nfeatures: 【OVEN BULB SPECIFICATION】: 110V-130V,2Watt,250 Lumen,360° Degrees Celsius.Power factor>0.85 is more efficiency and energy saving 【APPLICATION】:8206232A,8206232,1890433,AP4512653,WB36X10003,WB25X10030, 6912W1Z004B.Microwave Oven Stove,Range hood,Oven hood, Refrigerator ,Table lamp ,Ceiling fan ,Chandelier Wall lamp ,Floor lamp ,Sewing machine. 【ENERGY SAVING】: These E17 LED bulb only consume only 2Watts, equivalent to 25W incandescent bulb, saving 90% energy cost and reducing frequency bulb replacement. ETL,REACH,CE,ROHS approved t7 bulb is mercury-free, no UV. 【EASY INSTALLATION】: Fit for standard E17 screw base, you can simply install the appliance bulb directly into the lighting fixtures. Instant on without delay, zero flicker and no buzzing sound. 【 WARRANTY】:E17 light bulb is much ...\n\nid: I06234\ntitle: Top Plaza Healing Rock Crystal Clear Quartz Cluster Mineral Geode Druzy Specimen 1.85-2.5''(Golden Champagne Color)\nstore: Top Plaza\nfeatures: Size: 1.85-2.5 inches Weight:100-150g Quantity: 1pc Titanium coated rock crystal quartz cluster specimen - Golden Champagne Tone. 100% natural and high quality . Great for cabbing, cutting, lapidary, tumbling, polishing, home decor purposes, or for exploring reiki and crystal healing. These cluster might be vary in shape and color due to the natural materials. Each stone comes with a velvet bag and a gift box, easy to store and ready for giving.\ndescription: In cluster form, Clear Quartz Points radiate their energies outward, into the surrounding environment. Clear Quartz Clusters can be programmed with intention and kept in a central place to emit their helpful energies. Placing a Clear Quartz Cluster on your desk where you work can help to relieve stresses and promote peace among those who enter the room. Multiple Clear Quartz Clusters, when strategically placed throughout the home or office, can have the beneficial effect of transmuting negative ...\n\nid: I26947\ntitle: dekora 8 Frozen Birthday Candles\nstore: dekora\nfeatures: Original birthday candles with 8 taper candles with different designs of the Frozen characters: Elsa, Anna, Olaf, Kristoff and Sven | Ideal for a birthday cake for Frozen fans Host a themed birthday party and surprise the birthday girl with their favourite Disney characters Velas decorativas con original diseño con los que decorar tartas, bizcochos, cupcakes, magdalenas o cualquier otro tipo de postre Practical, wide base that ensures stability on all dessert types Set of 8 candles with a stand included\ndescription: Set of 8 special birthday candles for a themed birthday party featuring Elsa, Anna, Olaf and other Frozen characters to create the perfect birthday cake\n\nid: I35243\ntitle: Breville Heavy Duty Panini Maker Sandwich Cooker TG425XLR\nstore: Breville\nfeatures: The heat is variable from 350°F (175°C) for sandwiches to 440°F (225°C) ‘high sear’ for steaks and chicken. The non-stick ribbed plates are completely food safe, allow for cooking without oils or butter Adjustable height control for extra versatility. Stainless steel body 1500 watts\ndescription: This Panini-Grill Press will have Italian-style toasted snacks ready in minutes. The grill features a powerful 1500 watt element, a stylish brushed stainless steel body and a titanium infused Quantanium non stick surface. The heat is variable from 350F for sandwiches to 440F for steaks and chicken. The top plates can be adjusted to six preset heights and the legs can be flipped out, creating an angled grilling surface to maximize drainage. It has ribbed cooking plates for extra crispy toasted ...\n\nid: I26516\ntitle: HEBE Anti Fatigue Kitchen Rug Sets 2 Piece Non Slip Kitchen Floor Mats Cushioned Anti-Fatigue Comfort Standing Mat Runner Waterproof Stain Resistant 18\"x27\"+18\"x48\",Marble\nstore: HEBE\nfeatures: Anti Fatigue Kitchen Mat and Runner Set 2 Piece - These 8mm thick cushioned kitchen floor mats set measure 18\"x27\"+18\"x48\" ; comfort standing mats can provide ample padded workspace when used as a standing desk mat, kitchen chef mat, or other anti-fatigue mat application. Thick Cushioned Kitchen Rug and Runner Set - 10mm(0.31 inch) thick cushioned anti-fatigue comfort mats provide ample support for your foot and knees over long periods of standing,make great laundry room rug,kitchen floor rug and runner. Waterproof and Oil Proof Kitchen Sink Floor Mats- HEBE anti fatigue mats of high quality PVC leather, it can withstand spills or kitchen disasters. Clean surface pattern design will provide a warm and bright accent for any home. Strong enough to use in high traffic areas. Non Skid Comfort ...\n\nid: I30605\ntitle: Joie Cheese Grater with Sprinkle Function, 8.9 x 7.6 x 12.7 cm, Yellow/Silver\nstore: Joie\nfeatures: Grate, sprinkle and store hard cheese, lemon zest, garlic and more Lid rotatable with sprinkle function Dimensions: 8,9 x 7,6 x 12,7 cm\ndescription: Product Description Joie Cheese Grater with Sprinkle Function, 8.9 x 7.6 x 12.7 cm, Yellow/Silver Set Contains: Cheese grater\n\nid: I19559\ntitle: FoodSaver V845 Vacuum-Packaging System, White\nstore: FOODSAVER\nfeatures: Durable home-vacuum packaging system vacuums and seals automatically 2-level seal control; instant seal to stop process; built-in roll storage and cutter Accessory port for vacuum-sealing cans, jars, bottles, and canisters Accessories include FoodSaver bags, 3/4-quart canister, drip tray, instructions, and more Measures 14-3/4 by 9 by 3-1/2 inches; 1-year limited warranty\n\nid: I24099\ntitle: Kids Velvet Hangers (13\" - 30 Pack) - Baby Clothes Hangers with Light Pink Bow Design for Ages 4-12 -Toddler Hangers- Small Hangers - Baby Hangers Velvet & Baby Felt Hangers(Light Pink)\nstore: Sweet Pea's HangUp's\nfeatures: EASY & CUTE ORGANIZATION - (30 Pack) with 3 present help teach your child the importance of organizing, sorting and keeping a tidy room and closet with these adorable hot blue velvet hangers with cute bow detail that your child will love. Perfect for children's clothing from 4 - 12 yrs old, also perfert for yong, women and men. LIGHTWEIGHT, STRONG & DURABLE - Ultra thin profile, lightweight, however, sturdy and strong design allows for extra closet space and strong and durable to hold over 20 lbs of clothing and accessories. Jackets, pants, dresses, skirts, leggings and more. The sleek contoured shoulders allows you to hang sweaters, tops, shirts without the crease lines. These hangers are stylish yet practical.\ndescription: Adorably Cute Space Saving and Organization Are you searching lightweight hangers designed to hold clothing for children ages 4 through 12? Each pack of 30 Sweet Pea's HangUps pink velvet hangers feature hot blue bows that look beautiful in any little girl's closet or bedroom. Holds Tops and Bottoms Our no-slip hangers are great for tiny spaces, regular size spaces or large spaces that need extra boutique style organizing. Each hanger has a horizontal bar to hold pants, jeans, leggings, skirts, ...\n\nid: I02238\ntitle: Tiktun Measuring Spoons, Magnetic Measuring Spoons Set, Dual Sided, Stainless Steel, Fits in Different Spice Jars for Dry and Liquid Ingredients (5pack silver)\nstore: Tiktun\nfeatures: [Food-Grade Stainless Steel] - Our measuring spoons set are made of high quality stainless steel. Our tablepoon set will never rust, and you can put them into your dishwasher safely. [Dishwasher Safe] - Our products are so easy to clean. Just throw into a dishwasher, or wash with soap and water. Will never rust or corrode. [Fine workmanship] unique design, long handle design convenient hand, smooth smooth edge no burr does not hurt the hand, All spoons are held by a ring for easy storage. [Function] High efficiency and energy saving, convenient and durable, comfortable feel, easy to store, does not occupy space.The scale is clear and easy to measure.Clean and beautiful, let you use more at ease. [Widely Used] - The measuring spoon set includes everything you need for measuring dry such as ...\ndescription: Color:Silver Specifications: It is suitable for measuring sugar, salt and other seasonings. The spoon is made of high quality stainless steel, which is durable and non-rust. This is a great tool for kitchen cooking and baking. Item Name: Measuring Spoon Quantity: 5Pcs/Set Material: Stainless Steel Features: Durable, Easy to Use, with Hanging Ring Size: 11.4cm x 1.7cm/4.49\" x 0.67\", 11cm x 1.2cm/4.33\" x 0.47\", 10cm x 1.1cm/3.94\" x 0.43\", 10.8cm x 0.7cm/4.25\" x 0.28\", 10.6cm x 0.6cm/4.17\" x 0.24\" ...\n\nid: I27054\ntitle: FoodSaver 1-Quart Vacuum Sealer, Bags, 90 Count | BPA-Free, Commercial Grade for Food Storage and Sous Vide & Vacuum Sealer Bags for Airtight Food Storage and Sous Vide, 1 Quart Precut Bags (44 Count)\nstore: FOODSAVER\nfeatures: Product 1: Freshness that lasts for weeks, not days: BPA-free multilayer design is constructed of durable yet pliable material that creates an airtight barrier around foods, extending freshness and locking in flavors Product 1: Precut bags offer maximum convenience: quickly and easily portion food from bulk shopping or when storing leftovers. Just add food to the bag, insert the open end in a Food Saver vacuum sealer, and the machine takes care of the rest Product 1: Ideal for use with Food Saver vacuum sealing systems: The sealing strip in Food Saver vacuum sealers heats to a precise temperature that works specifically with Food Saver bag material, ensuring you get a secure airtight seal Product 1: Bpa-free material: safe for storing raw and cooked foods, it's also freezer, refrigerator, ...\ndescription: FoodSaver 1-Quart Vacuum Sealer, Bags, 90 Count | BPA-Free, Commercial Grade for Food Storage and Sous VideFoodSaver 1 quart BPA-free multilayer construction Vacuum seal bags are precut and ready to use, saving you time whenever you’re preserving everyday foods, portioning bulk items in the freezer, or cooking sous vide. Constructed of BPA-free multi-ply material that blocks moisture and oxygen, These bags protect their contents from freezer burn and spoilage up to 5 times longer than nonvacuum ...\n\nid: I06427\ntitle: Norpro 2-Piece Stainless Steel Turkey Lifter Tenderizer\nstore: Norpro\nfeatures: The easiest way to transfer a turkey, ham or roast from pan to the carving board is with this pair of Norpro Stainless Steel turkey lifers Ideal to use as a carving fork and also a great tool for the barbecue Traditional poultry lifters with wide set prongs Measures 10\"/25.5cm 2 piece set\ndescription: The easiest way to transfer a turkey, ham or roast from pan to the carving board is with this pair of Norpro Stainless Steel Turkey Lifters. Traditional poultry lifters with wide set prongs. Stainless steel prongs are strong and durable. Ideal to use as a carving fork and also a great tool for the barbecue. Measures 10\"/25.5cm. Two piece set.\n\nid: I23822\ntitle: YYDS Can Crusher, Floor Foot Can Crushers for Recycling,Aluminium Can Crusher,Easy Storage,Sturdy steel,Heavy Duty Smasher for Seltzer, Soda, Beer Cans\nstore: YYDS\nfeatures: 【Easy to use】It doesn't take much force to use our floor foot can crusher.It can be used only with your feet, simple and convenient. 【Universal use】 This can crusher for recycling is designed for most types of aluminum cans and plastic bottles.Can smasher can compress aluminum can and plastic bottle under 18oz. 【Slip out prevention】Our can crusher has a metal handle to prevent slipping out.Crushes cans from side with very little effort.The whole steel is sturdy and durable. 【Portable】Can crusher with folding and locking function. Easy storage after use. 【Anywhere to use】Our can crusher is easy to use and require no installation so you can use it anywhere. Keep your can compactor in the kitchen, garage, or the RV.\n\nid: I25524\ntitle: Floral Heart Shaped Glass Fridge Magnets (24 Pack)\nstore: Paper Junkie\nfeatures: FUN & UNIQUE DESIGNS: Adults & Kids of all ages absolutely love these cute and vibrant heart shaped glass magnets. You could even give as a gift to teachers, students, principles, colleagues, family or friends DIMENSIONS: Magnets measure approximately 1 x 1.15 inches MULTI-FUNCTIONAL: Perfect for whiteboards, magnetic boards, magnetic pinned boards, memo boards, refrigerators, reward boards, and other metallic surfaces. Use to pin notes, recipes, artwork, doors, lockers, or cubicles HIGH QUALITY: Constructed of crystal glass with flexible magnet WHAT’S INCLUDED: Includes 24 beautiful glass magnets\ndescription: 24 Pack Heart Glass Fridge Magnets FUN & UNIQUE DESIGNS: Adults & Kids of all ages absolutely love these cute and vibrant heart shaped glass magnets. You could even give as a gift to teachers, students, principles, colleagues, family or friends DIMENSIONS: Magnets measure approximately 1 x 1.15 inches MULTI-FUNCTIONAL: Perfect for whiteboards, magnetic boards, magnetic pinned boards, memo boards, refrigerators, reward boards, and other metallic surfaces. Use to pin notes, recipes, artwork, ...\n\nid: I09013\ntitle: NEOVIVA Denim Quilting Heat Resistant Child Oven Mitts for Play Kitchen, Set of 2, Solid Skyway Blue\nstore: NEOVIVA\nfeatures: Made from 100% Quilted Cotton Denim, Soft and Durable. Machine Washable. Bound with Matching Woven Checked Fabric around Cuff Part, Coordinated with Neoviva Aprons. Set of 2, Measures in 4-1/2\"x9\", Extra Long Cuff Gives Extra Protection For Your Forearms and Hands. Each with Hanging Loop, Allowing for Easy Storage. Perfect for Daily Use. Neoviva Kitchen Linens makes the Great Gift for Birthday, Mothers Day, Childrens Day, and Christmas.\ndescription: About Me It is hard to find a good pair of oven mitt these days? No! Now you have just find the right pair for you and your daily kitchen life. We don't require our gloves are great for barbecue, baking, smoking, frying, fireplace... We just want them to be good enough for just the oven, stove, microwave, or the freezer. Not too long, Not too short, we made this oven gloves in the just right size: Give you the right protection, but not too much to be the drag to the flexibility. More About Me I ...\n\nid: I14250\ntitle: T-fal FF492D Stainless Steel 1.2-Liter Oil Capacity Adjustable Temperature Mini Deep Fryer with Removable Lid, 0.66-Pound, Silver - 8000035819\nstore: T-fal\nfeatures: 850-watt small deep fryer for single servings of delicious fried food. Cord length : 36 Inches\ndescription: The product voltage arrange is 110V\n\nid: I25706\ntitle: ATEDEANEI Funny Vintage Signs My Neighbors are Listening to Great Music Plaque Poster 8X12 Inches, for Bar Kitchen Living Room Garden Office\nstore: ATEDEANEI\nfeatures: Waterproof, Non-glare, Clean simple and Colorfast.- Creative, contracted, fashionable design. EASY HANGING：Pre-Drilled Holes For Easy Hanging SIZE：8inch*12inchx0.3inch.Material: Tin (Harmless、Won'T Fade) Suitable for scenes: suitable for indoor or outdoor use, very suitable for bars, family kitchens, living rooms, bedrooms, clubs. Quality Assurance: we make sure that we must offer you high quality products; We will reply you within 24 hours if you send us email; if you have an questions with our products, please feel free to send us message!\ndescription: Specification: Material: Tin/Metal. Size: 20 x 30cm The Package Includes: Retro Metal Tin Sign x 1 The Perfect Gift: These Fun, Retro And Stylish Tin Sign Are The Perfect Gift For Almost Any Occasion. Note: Some Paintings Seem To Have A Rusty Effect. They Are Printed, Not Really Rusty. The Color May Be Slightly Different Due To The Influence Of Light.\n\nid: I01942\ntitle: Nouhaus ErgoDraft – Ergonomic Draft Chair, Computer Chair and Office Chair with Headrest. Rolling Swivel Chair with Wheels (Black)\nstore: Nouhaus\nfeatures: NOW YOU KNOW: Life has a funny way of bringing us things we never knew we needed. Like The ErgoDraft+. It’s the solid drafting table / computer chair with footrest that you were looking for of course, but the High Back, 2D Head Rest and 2:1 Synchro Tilt now lets you sit tall, but better. CREATE YOUR POSTURE: With the curved 2D Headrest / Neck Support, you get to adjust up and down, and tilt forwards and back for optimized head position. The 135 Degree Synchro 2:1 Tilt, allows you to tilt your High Back Office Chair simultaneously with your seat, so you stay focused in comfort. These never-seen-before drafting chair features go beyond simple ergonomics. It’s Seating, with Meaning. HOLDING WHAT’S IMPORTANT: Strong, height variable arms with comfortable Soft-Grip PU holds you at ease as you ...\n\nid: I10089\ntitle: SOLEADER Metal Straws Reusable Straws Drinking Tea Strainer Spoon Straw Yerba Mate Bombilla Straw 18/8 Stainless Steel Swizzle Sticks For 20oz 30oz Venti Tumbler With Straw Cleaner Brush\nstore: SOLEADER\nfeatures: 4 IN 1: Multi-function reusable straw + tea infuser + drink stirrer sticks + spoon. The FINE SIEVE MESH spoon head helps perfectly to strain out whole leaf or more powdery style yerba mate, lemon seeds, passion fruit seeds or herbs in the cocktail drinks. EXTRA LONG:Package includes 2 Pieces of 9\" straws that fit most of the shorter tea cup or 20 oz tumbler, and 2 pieces of 11\" that work for grande size mug or 30 oz venti tumbler. FOOD GRADE 18/8 STAINLESS STEEL: The whole product is built with silver plain food grade 18/8 stainless steel. No worries about peeling off coating or unpleasant flavor. Great for both hot and cold beverages. DETACHABLE FILTERING SPOON HEAD enables you to clean the inside of the spoon head thoroughly. Cleaning brush kit enclosed could be used to clean the inside ...\n\nid: I12585\ntitle: 36 Pieces Letter Fondant Letter Cutters Fondant Letter Cutters Cortador De Letras y Numeros Fondant Numbers Letters Shape Fondant Mold Fondant Stamp DIY Sugar Cookies Fondant Decorating Tools\nstore: ALLRI\nfeatures: Package Included: 36 pcs letter fondan which includes 26pcs upper case letters cake mold and 10pcs numbers cake mold. Food grade plastic, essential kitchen tool, safe and fun for kids, unbreakable and with no sharp edgeseakable and with no sharp edges. Practical and creative: Fondant letter cutters set great for home baking DIY with your families, A to Z upper/lowercase alphabet and exclamation mark for any age and any name you like. The letters include all 26 letters and 0-9 numbers. Easy to Use and Clean: The cookie molds have a spring inside, you can get the letter just by pressing. It's easy to make fun shapes for your fondant cakes and cupcakes. Just simply wash cookie stamps with hot water and leave to air-dry. Easy to Use and Clean: The 1 inch fondant letter cutters have a spring ...\ndescription: 26pcs Uppercase English Alphabet and 10pcs Number Spring Fondant Chocolate Biscuit Plastic Printing Letter Cookies Cutter Mold Alphabet & numbers cake mold made of food grade plastic, durable, without sharp edges, they are also very safe.Make special cookies of your own, to make your families happy, and your kids will eat more.Food grade plastic Specification: Material: Plastic Color: Blue Product Size: 1.26 & 1.02 inch Package include: 36 Pcs x Fondant Cake Alphabet Plunger Set\n\nid: I40328\ntitle: Egg Timer Kitchen Timer Cooking Timer Clock with Loud Alarm Mechanical Magnetic Backing Exquisite Stainless Steel Reminder Oven Timer for Classroom (Silver)\nstore: RBRSLALA\nfeatures: egg timer that emits an 80 dB alarm when time is up; When you are busy with other things in the kitchen, you can easily hear the alarm; You don't have to worry about overcooking anymore egg timer uses the flying saucer design, the numbers are large and clear; This convenient mechanical timer can be applied to many scenarios for students and seniors kitchen timer is mechanical and needs to be wound up. If you do not follow the instructions, the timer will not sound when the time is over. For example, it takes 5 minutes to boil an egg. In the first step, you need to turn the timer clockwise, from 0-5-10-15 to 20-30-40-55. Note :(the hands end at 55 minutes) step 2: turn the timer counterclockwise from 55-40-30-20-15-10-5. Note :(the pointer ends at 5 minutes). Step 3: After 5 minutes, the ...\n\nid: I39404\ntitle: IPAC Watermelon Slicer – Angurello The Original Italian Designed Watermelon Cutter that Makes Slicing Watermelon Fast and Easy – Premium Grade Stainless Steel\nstore: iGenietti\nfeatures: The original angurello, the one and only watermelon cutter that shook the Internet, find out how easy it is to cut a watermelon Durable stainless steel, this watermelon cutting tool is made only from high quality stainless steel, easy to wash, even in the dishwasher, and durable The easiest way to cut watermelon, the easiest way to cut a watermelon and serve it, Angurello is a cool way to cut your watermelon and serve it No mess in the kitchen, the specific design of Angurello makes very easy to cut and serve watermelon, directly scooping from the fruit. Cut only the pulp, not the rind Eat watermelon everywhere you are, with Angurello you just need 1 tool to cut and serve watermelon. On the beach, in a BBQ pit, or just in the wood, you can slice and serve without any mess\ndescription: Ipac gen 100 Genietti Pizza Wheel Tong Stainless Steel Silver\n\nid: I10383\ntitle: giyoca cook 8 in 1 Korean BBQ grill pan, Non-stick Granite Coating, stovetops and Induction Compatible,Round Griddle pan, PFOA free Toxin free(14 inches)\nstore: giyoca cook\nfeatures: 🔥Health & Eco-friendly: Korean BBQ Grill pan is made of natural and environmentally friendly Granite stone non-stick material, which does not produce harmful substances, and is wear-resistant and durable. 100% PFOA free,PFOS free, Toxin free 🔥Excellent quality:Korean BBQ Grill pan is made of high pressure forged aluminum alloy, it’s a precise metal processing technology, which has the advantages of fast and even heat conduction, dense material structure and excellent composition. 🔥Multi-purpose: Korean BBQ grill pan is suitable for a variety of stoves and can also be directly heated by firewood,compatible with all heat sources. You can fry and grill, enjoy steak, bacon, pork belly, pork chop, sausage, seafood, vegetables, ramen and more. 🔥Convenient & easy to clean: The two ears can be ...\n\nid: I02927\ntitle: Linenideas Disney Minnie Mouse 'Shopaholic' Rotary Single Bed Duvet Quilt Cover Set\nstore: Character World\nfeatures: 100% polyester Size 135cm x 200cm Includes 1 pillowcase Design on inlay\ndescription: The popular disney character minnie mouse has over 81 years of heritage and appeals to females of all ages. Currently having a resurgence in popularity, minnie has recently featured in her own tv movie on disney channel. Set comprises 1 single duvet cover and 1 pillowcase; 135cm x 200cm; 100% polyester\n\nid: I24017\ntitle: Peugeot Mignonnette Silver-Plated Salt Mill, 10cm/4-Inch\nstore: Peugeot\nfeatures: Made in France; Silver plate 10cm/4\"; Iconic shape - reproduction of the Z model mill Salt mechanism is made of corrosion resistant stainless steel; Two ribbed plates work to fracture and crush coarse dry sea salt to a consistent size Classic grind adjustment: turn the top knob tighter (clockwise) for finer grinds; looser (counter-clockwise) for coarser grind Use & Care: Hold the body of the mill with one hand and turn the head clockwise with the other hand; To clean, use a soft dry cloth\ndescription: Made in France. Silver plate 10cm/4\". Iconic shape - reproduction of the Z model mill.."
+   }
+  ]
+ },
+ "output": {
+  "model": "gpt-4o-mini-2024-07-18",
+  "finish_reason": "stop",
+  "content": "{\"I11606\":{\"reviews\":[\"Absolutely love my new sugar bowl! Perfect for everyday use. 5 stars!\",\"This sugar bowl is adorable! The shamrock design is perfect for my Irish-themed kitchen. I just wish it was a bit bigger, as I have a big family. Overall, it’s cute and functional.\",\"I bought this as a gift for my sister, and she loved it! The quality is great, hand-painted shamrocks a lovely touch. A nice addition to her collection and seems durable too!\",\"I was delighted to find a sugar bowl that matches my grandmother's old china! It looks beautiful and I've used it several times since I've gotten it. It's dishwasher safe, which makes cleaning easy. However, I did notice a slight chip on the edge when it arrived, which was disappointing, but I didn't return it since it's still usable.\",\"As someone who appreciates fine porcelain, this bowl is stunning and brings a touch of elegance to my tea time. The hand-painted shamrocks make it quite unique. I've had it for a month and it's held up perfectly in the dishwasher. It's versatile too! I've used it for sugar, and even small candies. A great find that I highly recommend.\" ]},\"I31997\":{\"reviews\":[\"Best plunger I’ve ever had! Works like a charm. 5 stars!\",\"I wasn’t expecting much, but this plunger seriously works! I cleared a clogged toilet in minutes. Handle is a good length too. Definitely much better than my old one.\",\"It’s okay, does the job but the handle could be a little sturdier. Sometimes feels like it might break during use. Still, it cleared my clog.\",\"Honestly, I thought this was overhyped. It worked once, but I had to really put effort into it for tougher clogs. Ideal for minor stuff, but not for the heavy-duty jobs.\",\"Good plunger overall! The rubber cup is the right size for most toilets and it’s super easy to store. I just wish it wouldn’t break apart so easily. Still does the job when needed.\" ]},\"I30723\":{\"reviews\":[\"Works perfectly for frying! 5 stars!\",\"I love this skimmer! It's perfect for frying chips and pasta. The long handle keeps my hands away from the hot oil which is a lifesaver!\",\"This is a solid skimmer. I initially thought it looked too flimsy, but it's actually quite sturdy. It grips well and drains excess oil perfectly. The size is just right for my pots.\",\"I really like the design but was surprised how heavy it is. Doesn't feel cheap at all. Great for frying vegetables, but the handle gets hot. Just have to be careful! Much better than the plastic ones I've had.\",\"I bought this to replace my old plastic skimmer. I love that it’s stainless steel which makes it easier to clean. My biggest issue is how hot the handle can get during use. I still prefer it over plastic skimmers though because it’s durable and effective!\" ]},\"I45959\":{\"reviews\":[\"Very sleek and works great! 5 stars!\",\"This slicer is a joy to use! Slices effortlessly through tomatoes and other veggies. I love the adjustable settings for thickness. High quality and elegant look!\",\"I wasn’t sure if the price was justified, but this slicer is worth every penny. It feels so sturdy and the design is beautiful! Just make sure to wash it right after use to keep it clean.\",\"It works well most of the time, but I found it a bit hard to clean due to the design. It does slice well but other slicers have the same function and are easier to clean.\",\"This slicer has a beautiful look but wasn’t what I expected. It’s good for fine slicing but doesn't really slice thicker items well. Still, it's a pleasure to use for my daily meal prep.\" ]},\"I39780\":{\"reviews\":[\"These are great for photo displaying! 5 stars!\",\"I bought these to display my kids’ photos on the fridge and they work perfectly! Strong magnets and easy to swap pictures. Highly recommend!\",\"Good quality frames. They hold my wallet size photos without falling out. I put them in my locker. They stick well and are easy to change whenever I want. No complaints!\",\"I like these frames a lot! Very easy to insert photos but the plastic feels thin. I wonder how long they'll last. Still, I'm happy with how they look on my fridge!\",\"I was disappointed with these. They hold the photos fine, but the magnetic backing isn’t as strong as advertised. I had a couple of them slip down the fridge. Overall, they are cute, just not as sturdy as I'd hoped.\" ]},\"I09289\":{\"reviews\":[\"These are the cutest! 5 stars!\",\"I got this set for my kids and they absolutely love making sandwiches. Such fun shapes! They are easy to use and clean.\",\"Great product! My kids love their sandwiches made this way, but I wish there were more shape options available. They really like the dinosaur cutter!\",\"I find these cutouts really easy to use but I do worry they might rust since they are stainless steel. Still, they work well for both sandwiches and pancakes!\",\"Mixed feelings. The shapes are adorable, but I did find that some of the edges were sharp and worried about my little ones. It's a fun way to get my kids involved in the kitchen, though!\" ]},\"I09955\":{\"reviews\":[\"Awesome sign! Looks perfect! 5 stars!\",\"I ordered this sign as a gag gift for my friend. It turned out amazing and made him laugh! The customization was easy, too.\",\"Nice quality aluminum. The text looks clear and clean. Great gift for my dad for his garage! I just hope it lasts long with the weather.\",\"It was a little smaller than I expected. Still, I love how I could customize it. The kids love it too! It was a big hit for the family gathering!\",\"I’m a bit disappointed with my custom sign. The colors aren't as vibrant as I thought they'd be. Still, it does serve its purpose and adds some character to my space.\" ]},\"I15605\":{\"reviews\":[\"Very handy kitchen tool! 5 stars!\",\"I really love this bamboo foil and plastic wrap dispenser! It keeps my kitchen organized and the slide cutter works perfectly for sharp and clean cuts!\",\"Great product for my kitchen. I used to struggle with roll-wraps, and now this has simplified my life. The bamboo gives a nice organic look too! Saves space!\",\"It's sturdy and does the job well. I just wish the slide cutter was a little smoother; it sometimes gets stuck. Overall, it’s neat and tidy now!\",\"I like this foil dispenser, but I found it a little tricky to load. Once set up, it works well, but I had to watch a video online on how to use the cutter correctly.\" ]},\"I11167\":{\"reviews\":[\"Very sharp and effective! 5 stars!\",\"This serrated knife cuts bread like a dream! I replaced my old one, and this is so much better. Love the handle too, very comfortable!\",\"Very good knife for the price! It cuts through crusty bread without tearing it apart and is super easy to clean. Highly recommend it!\",\"I was skeptical at first, but this knife really holds up. The design is sleek, but it's not a good fit when cutting harder foods. Great for bread and cakes, though!\",\"Honestly, I was hoping for a better grip. It can feel a little awkward sometimes when cutting and the blade could be sharper. Still, it works well enough for daily use.\" ]},\"I05174\":{\"reviews\":[\"Great candles! Love the scents! 5 stars!\",\"I purchased these candles as a gift and they arrived beautifully packaged. The lavender scent is my favorite!\",\"Honestly, these candles are perfect for relaxation. I keep them in my yoga space. The scents are strong but not overwhelming which is nice. Great quality!\",\"The candles burn evenly and for a long time! I love that they are eco-friendly. Just a heads up, the lids tend to dent easily, but it’s not a huge issue.\",\"These tins are adorable and I do enjoy the scents, but I found they don’t burn very long! I need something more lasting for a gift. The designs are lovely, though!\" ]},\"I45939\":{\"reviews\":[\"Fantastic quality sausage stuffer! 5 stars!\",\"This is a great machine for anyone who makes their own sausages. Very heavy-duty and easy to clean. I love the three different size tubes!\",\"I really enjoy making sausages at home, and this stuffer made the process so much easier! The plunger is smooth and the design is efficient for filling sausages!\",\"While it works well, the assembly was a bit tricky. The instructions weren't super clear. However, I do love the quality and ease of cleaning once I figured it out!\",\"Overall, it's good for small batches! Just wish it had a better mechanism for feeding the meat. It works alright, but a little messier than I expected.\" ]},\"I06830\":{\"reviews\":[\"Very cute and useful! 5 stars!\",\"I used this chalkboard for my daughter's birthday party signage. It was perfect and very easy to write on!\",\"So many uses for this chalkboard! I use it for reminders and messages. The size is just right for decoration too! Love how it looks overall!\",\"I like the rustic look, but the chalk doesn’t wipe off easily. Other than that, it works as it should and is a great addition to any decor!\",\"I was disappointed that the chalkboard lost its grip for hanging after a while. It is lovely but definitely not the sturdiest product I’ve owned. Still, it is charming!\" ]},\"I08154\":{\"reviews\":[\"Bright light and easy to install! 5 stars!\",\"These bulbs are great! They fit perfectly and emit a warm light under my microwave. Saves energy too!\",\"Great replacement bulbs for my oven! I was happy with how quickly they arrived. I just hope they last long!\",\"I had issues with flickering at times, which was frustrating. However, once they’re securely in place, they work really well. Would buy again!\",\"I thought these would be brighter. They do the job, but I expected more illumination based on the description. Still, they are nice bulbs overall.\" ]},\"I06234\":{\"reviews\":[\"Beautiful crystal! 5 stars!\",\"I got this quartz cluster for my collection and it's stunning! I love the golden champagne color, it really stands out on my shelf!\",\"It's a lovely piece for decor! The size is perfect for my desk and the quality is impeccable. I just wish it came with a stand!\",\"I love the vibe this crystal gives my office! It is beautiful but slightly smaller than I anticipated. Still, a great addition to my collection!\",\"While it looks lovely, I was a bit disappointed in the weight. I thought it would feel heavier and more substantial. However, it does bring good energy to my space.\" ]},\"I26947\":{\"reviews\":[\"Very cute candles! 5 stars!\",\"These birthday candles are perfect! My daughter loved them for her Frozen-themed party, and they looked great on the cake!\",\"Nice design and good quality! They stood up well and burned nicely during the party. A big hit with the kids!\",\"While they’re cute, I was a little disappointed that some of them melted too quickly during our cake time. Still a great addition overall!\",\"They looked adorable but could have burned a bit longer. My daughter loved them, and that’s what matters most! Cute designs, just wish for better longevity.\" ]},\"I35243\":{\"reviews\":[\"This panini maker is a game changer! 5 stars!\",\"I love this grill! It makes the best paninis; the adjustable height is super helpful for sandwiches of all thicknesses! Great investment!\",\"Perfect for grilling sandwiches and veggies! It heats up quickly, and I love the shiny stainless steel design. The non-stick works brilliantly!\",\"Great grill! My only complaint is that it can take a little while to clean afterward. Overall though, it cooks evenly and makes perfect sandwiches!\",\"I had higher expectations because of the price. It’s good for the most part, but I find it can be a little uneven if not used correctly. Still, it gets the job done!\" ]},\"I26516\":{\"reviews\":[\"Super comfy mats! 5 stars!\",\"These anti-fatigue mats are great! They really help when I'm cooking for long periods. They look good too!\",\"Very happy with my purchase. The cushioning is perfect and they provide great support while standing around the kitchen.\",\"I bought these mats for my new kitchen and I love how much they reduce fatigue! They’re also waterproof which is super helpful!\",\"While I appreciate the look, I wish they weren't so slippery. They do their job well enough, but could be improved for safety!\" ]},\"I30605\":{\"reviews\":[\"Great cheese grater! 5 stars!\",\"This grater is so handy! The sprinkle function is genius, and it’s easy to clean too. Just what I needed!\",\"I love how it allows me to grate cheese and directly sprinkle it over my dishes! Hefty, great design for my kitchen!\",\"Perfect for grating cheese! It could use a little more stability aspect. Otherwise, it works great and cleans up easily. Good purchase for sure!\",\"It’s cute and functional, but the lid feels a bit flimsy. I worry about its durability over time. Still, for daily use, it does the job well.\" ]},\"I19559\":{\"reviews\":[\"This vacuum sealer is awesome! 5 stars!\",\"I had been struggling with food storage until I got this system. It works great and keeps my food fresh longer! Easily worth the price!\",\"So easy to use! I love the built-in cutter for the bags, and the automatic suction is fantastic for sealing. Would recommend!\",\"While it works well, I found the size a bit bulky. It does a good job at sealing but takes up more counter space than I imagined.\",\"Overall good but it's a little noisy! It functions as advertised, but the noise can be off-putting, especially during nighttime sealing.\" ]},\"I24099\":{\"reviews\":[\"These hangers are adorable! 5 stars!\",\"I bought these for my daughter's closet and they’re perfect! Super cute and lightweight. Definitely a space-saver!\",\"Love these velvet hangers! They keep clothes from slipping and fit great in our closet! The bows are a sweet touch!\",\"They’re great for kids’ clothes, but I wish they were a bit sturdier. Seem to work fine for lighter items, but might not hold heavier jackets.\",\"While I love the color and design, they do feel a bit fragile for my needs. Perfect for my daughter though, she adores them!\" ]},\"I02238\":{\"reviews\":[\"Awesome measuring spoons! 5 stars!\",\"These measuring spoons are super sturdy and easy to clean! I love the magnetic feature – no more losing spoons!\",\"Solid set of spoons! The rust-proof material makes them a win for my kitchen! Very convenient and easy to store.\",\"Can’t believe how well they fit in my spice jars. Very practical and the design makes measuring easy. Absolute must-have!\",\"The only issue is they can be a bit heavy. Otherwise, they look sleek and work really well; I’m pleased with my purchase!\" ]},\"I27054\":{\"reviews\":[\"Great quality vacuum bags! 5 stars!\",\"These bags keep food fresh for much longer! High quality and perfect size for my needs. Happy with this purchase!\",\"Perfect for meal prepping! I've stored multiple portions without worrying about spoilage. These bags make my life much easier!\",\"I like that they come precut! Sometimes the seal can be tricky if not aligned perfectly, but overall they work quite well.\",\"The only downside is they can take a bit of effort to seal properly. Still, they’re better than regular bags for keeping things fresh!\" ]},\"I06427\":{\"reviews\":[\"Love these turkey lifters! 5 stars!\",\"These lifters are very sturdy! Made transferring my Thanksgiving turkey a breeze!\",\"Great product! They’re really strong and heavy-duty for lifting roasts and turkeys. Perfect for the holidays!\",\"Could be a little more comfortable to use, but they work great! They don’t slip and do the job well. Very useful for my big dinner parties!\",\"While they are useful, I wish they had a better grip. I’m sometimes worried my turkey could fall! They're still good, just a little clumsy for me.\" ]},\"I23822\":{\"reviews\":[\"Great can crusher! 5 stars!\",\"Super easy to use! Our recycling process just got way faster with this handy tool!\",\"I love that no installation is required. Just step on it and it crushes the cans without making a mess.\",\"The design is a bit flimsy but it crushes cans well enough. I wish it had a larger capacity for more cans at once!\",\"Overall, I like it but the handle can slip off if you’re not careful. Does the trick for recycling!\" ]},\"I25524\":{\"reviews\":[\"Beautiful magnets! 5 stars!\",\"I bought these for my fridge and love all the designs! They hold papers well and look so cute!\",\"These were a hit at my gift exchange! Everyone loves them! They’re perfect for school lockers and not just fridges!\",\"Good quality but could be slightly heavier to hold larger papers. Still, very adorable and functional!\",\"While I like the vibrant colors, some arrived with slight imperfections. Still, they add a lovely touch to my kitchen!\" ]},\"I09013\":{\"reviews\":[\"So cute! 5 stars!\",\"My kids absolutely loved these mitts for their play kitchen! They are adorable and fit perfectly.\",\"These mitts are really good quality for children's items! They’re soft with a nice design, perfect for their little hands!\",\"Cute design but could be a bit thicker for better protection! My kids enjoy them, and they wash up nicely. Good for playtime!\",\"Nice little mitts, but I expected them to be more durable. They seem to hold up okay but are not the most practical for real cooking.\" ]},\"I14250\":{\"reviews\":[\"Great little fryer! 5 stars!\",\"I love how compact this fryer is! Perfect for my small kitchen and fries the food nicely!\",\"Makes the best onion rings!! I was pleasantly surprised at the ease of use and convenience it brings to my cooking.\",\"My only complaint is the capacity – it’s a bit small. Great for single servings, but would recommend a bigger one for families.\",\"It cooks well but the oil splatters a bit when frying. Just have to be more careful! Overall, a good little fryer.\" ]},\"I25706\":{\"reviews\":[\"Hilarious sign! 5 stars!\",\"This sign is perfect for my music-themed bar! It’s well-made and the humor is spot on!\",\"I love the retro style of this plaque! It adds such character to my space.\",\"Quality is decent, but I ended up having to repaint it because the color faded a little in sunlight. Still a fun piece for decor!\",\"While the theme is cute, it could have been a bit larger. Still, it brings a smile to everyone who visits!\" ]},\"I01942\":{\"reviews\":[\"Very comfortable chair! 5 stars!\",\"This chair is a game changer for my home office! It’s comfortable and supports my back really well!\",\"Love the ergonomic design! I can sit for hours without discomfort, and it looks stylish too!\",\"Overall good chair, but sometimes, the wheels don’t glide smoothly on the carpet. I’m still happy with my purchase!\",\"I expected a more durable build based on the description. It feels okay, just wish it was a bit sturdier for long-term use!\" ]},\"I10089\":{\"reviews\":[\"Amazing reusable straws! 5 stars!\",\"These straws are perfect for my daily iced tea! They’re easy to clean and eco-friendly!\",\"I love the different lengths in the pack! Perfect for my tumblers and cups. They work great as straws for all my drinks!\",\"The design allows for easy sipping and they’re sturdy. My only concern is the little mesh head can be hard to thoroughly clean.\",\"Overall good quality, but the straws can feel a bit heavy. They work great nonetheless and I’m glad I purchased them!\" ]},\"I12585\":{\"reviews\":[\"Excellent fondant cutters! 5 stars!\",\"These cutters have made cake decorating with my kids so much fun! Easy to use and clean!\",\"So cute and functional! The letters and numbers work really well for our baking projects! No more boring cookies!\",\"I was surprised at how well they cut through the fondant! Just wish they came with more designs. Still very happy with this purchase!\",\"Only downside is that some of the edges feel a bit rough. But overall, it’s an excellent tool for making our treats!\" ]},\"I40328\":{\"reviews\":[\"Fantastic timer! 5 stars!\",\"I love how loud the alarm is on this timer! Perfect for when I’m busy in the kitchen. Works great!\",\"Easy to use and the design is cute too! This has really helped keep my cooking on track!\",\"I had some issues with the winding mechanism initially, but once I figured it out, it’s been a breeze to use!\",\"While it's effective, I do wish the timer was a little more stylish. Still does its job incredibly well.\" ]},\"I39404\":{\"reviews\":[\"Cuts watermelon perfectly! 5 stars!\",\"I recently got this and it makes slicing watermelon so much easier! No mess! Definitely worth the investment!\",\"The quality is great and it makes serving much easier. I couldn't believe how well it scoops!\",\"I'm impressed with how easily this tool cuts through watermelon. Makes it fun for summer gatherings!\",\"While it does work well, I wish the handle was a bit longer for better leverage while cutting!\" ]},\"I10383\":{\"reviews\":[\"Incredible grill pan! 5 stars!\",\"This grill pan made Korean BBQ night so much better for us! I love the non-stick feature! Perfect for every meal!\",\"Great quality and easy to clean! It cooks evenly and I can't recommend it enough for indoor grilling!\",\"I had a little trouble with sticking at first, but once seasoned well, it works like a charm! Very happy with the purchase!\",\"While it’s versatile, I wish it came with a lid. Still, it’s a fantastic tool for grilling every kind of meat!\" ]},\"I02927\":{\"reviews\":[\"Cute duvet cover! 5 stars!\",\"My daughter loves her new Minnie Mouse duvet! The colors are vibrant and the fabric feels soft!\",\"Great quality and easy to care for! It fits perfectly on her bed, and she enjoys using it!\",\"I bought this for my granddaughter and she adores it. The design is so fun for her room!\",\"Only wish it came with more pillowcases. Overall, it’s a good purchase and very cute!\" ]},\"I24017\":{\"reviews\":[\"Love this salt mill! 5 stars!\",\"The design is elegant and it functions perfectly. The grind adjustment is excellent!\",\"It looks great on my kitchen table and works like a charm! The salt consistency is always spot on!\",\"A little on the pricier side, but totally worth it for quality. It feels really luxurious!\",\"While the design is beautiful, I wish it had a larger capacity. Still, it’s a fantastic salt grinder!\" ]}}",
+  "usage": {
+   "completion_tokens": 4890,
+   "prompt_tokens": 9564,
+   "total_tokens": 14454,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": 0,
+    "audio_tokens": 0,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": 0,
+    "text_tokens": null
+   },
+   "prompt_tokens_details": {
+    "audio_tokens": 0,
+    "cache_write_tokens": null,
+    "cached_tokens": 0,
+    "image_tokens": null,
+    "text_tokens": null
+   }
+  }
+ },
+ "error": null,
+ "response_time": "2026-12-01T23:01:10+00:00"
+}

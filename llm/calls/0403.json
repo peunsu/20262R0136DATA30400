@@ -1,0 +1,617 @@
+{
+ "call": 403,
+ "tag": "synth:all:v4",
+ "model": "gpt-4o-mini",
+ "params": {
+  "temperature": 1.0,
+  "seed": 42,
+  "max_completion_tokens": 16000,
+  "response_format": {
+   "type": "json_schema",
+   "json_schema": {
+    "name": "product_reviews",
+    "strict": true,
+    "schema": {
+     "type": "object",
+     "properties": {
+      "I19551": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I06007": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I06800": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I05686": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I14536": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I03679": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I47254": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I47739": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I08990": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I31852": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I25923": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I38637": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I49710": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I12131": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I46668": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I37889": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I45204": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I11500": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I11132": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I05754": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I09729": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I45995": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I03453": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I11039": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I06295": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I42068": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I19509": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I40880": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I12590": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I01148": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I03986": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I40913": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I11807": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I00583": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I27375": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I26080": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      }
+     },
+     "required": [
+      "I19551",
+      "I06007",
+      "I06800",
+      "I05686",
+      "I14536",
+      "I03679",
+      "I47254",
+      "I47739",
+      "I08990",
+      "I31852",
+      "I25923",
+      "I38637",
+      "I49710",
+      "I12131",
+      "I46668",
+      "I37889",
+      "I45204",
+      "I11500",
+      "I11132",
+      "I05754",
+      "I09729",
+      "I45995",
+      "I03453",
+      "I11039",
+      "I06295",
+      "I42068",
+      "I19509",
+      "I40880",
+      "I12590",
+      "I01148",
+      "I03986",
+      "I40913",
+      "I11807",
+      "I00583",
+      "I27375",
+      "I26080"
+     ],
+     "additionalProperties": false
+    }
+   }
+  }
+ },
+ "request_time": "2026-12-01T21:46:12+00:00",
+ "input": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You are helping build a product search engine. For every product in the user message, write five customer reviews that five different buyers could plausibly post on a shopping site after buying and using the product.\n\nHow to write the reviews:\n- Write like ordinary shoppers: first person, casual, sometimes imperfect grammar or small typos.\n- Mix lengths like real reviews: for each product, one short review of 10 to 25 words, three reviews of 35 to 60 words, and one longer review of 70 to 110 words.\n- Vary ratings and viewpoints: most buyers are satisfied, some are mixed, a few are negative.\n- Describe the experience: why they bought it, how they use it, what worked or did not, size, fit, quality, durability, ease of use, value, or how it compared with expectations, whichever fits the product. Real reviews also contain side remarks (delivery, a gift, the old one it replaced, family members using it); include some.\n- Most reviews mention a concrete detail of the product in the buyer's own words; some stay vague. Do not copy marketing text and do not repeat the product title.\n- The five reviews must differ from each other in content and wording.\n- Give every product the same care, from the first to the last.\n\nOutput a JSON object that maps every product id to {\"reviews\": [five review strings]}."
+   },
+   {
+    "role": "user",
+    "content": "Products (36):\n\nid: I19551\ntitle: Oil Dispenser Olive Oil Spray Bottle for Cooking - Caminti 2 PACK SET Food Grade Oil Sprayer Mister and Glass Oil Dispenser Bottle with Measuring for cooking, Salad, Airfryer, Kitchen Baking, Roasting\nstore: Caminti\nfeatures: --【𝐎𝐢𝐥 𝐃𝐢𝐬𝐩𝐞𝐧𝐬𝐞𝐫 - 𝐂𝐨𝐧𝐯𝐞𝐧𝐢𝐞𝐭】: Made of premium stainless steel spout and Borosiliate glass(300ML). Unlike others,The automatic opening and closing cap design allows you to pour the oil without opening it, which is more convenient. Oil does'nt hang on the bottle when you use the dispenser. Measurement control help you clearly know the amount of oil used for each cooking. --【𝐎𝐢𝐥 𝐒𝐩𝐫𝐚𝐲𝐞𝐫 𝐁𝐨𝐭𝐭𝐥𝐞 - 𝐒𝐚𝐟𝐞】: Handled and perfect capacity(200ML Oil Sprayer Bottle), completely BPA free and Food-grade material, fully meet your cooking needs. The pump of Oil Sprayer is a bright idea. If you press the button half way, the oil comes out in a jet and if you press it the full way down it comes out in a mist. --【𝐄𝐱𝐭𝐫𝐞𝐦𝐞 𝐕𝐚𝐥𝐮𝐞 𝐅𝐨𝐫 𝟐𝐏𝐂𝐒】: This is coming in a Set of two. You can use one for oil and another ...\n\nid: I06007\ntitle: Mud Pie Hold Utensil Crock, Gray, 5x5x7 inches\nstore: Mud Pie\nfeatures: Our hold utensil crock is the perfect addition to your kitchen! The etched concrete crock holds kitchen utensils for display. The front of the utensil crock features a spatula image and the sentiment \"hold\" on the front. This makes the perfect gift. Utensils are not included in this set.\ndescription: Etched concrete crock from Mud Pie holds kitchen utensils for display. Utensils are not included. Measures 7\" x 5.5\" diameter.\n\nid: I06800\ntitle: Bolsius Votive Candles – Set of 18 Restaurant and Relight Party Candle Holders –Votive Candles in Gold Cup – Home Décor Candles with Approx. 24 Hour Burning Time\nstore: BOLSIUS\nfeatures: ENLIGHTEN YOUR WAY: Whether you want to organize a festive event, a romantic dinner or just an elegant reunion party these Bolsius votive candles make the atmosphere warmer and delightful. The lighting of the candles is always a special moment, one which symbolizes not only intimacy but also life and continuity. QUALITY MATERIALS: This set of restaurant candle holders is made of the best wax They are wonderfully crafted so that you can enjoy a simple yet sophisticated party. Lay the table and arrange the candles in order to achieve a wonderful preparation! 24 HOURS BURN: The Bolsius product throws off the ideal amount of light and it burns very clean. You will not need to worry about duration since they last for approximately 24 hours. Just burn them in their cups and create a special ...\ndescription: When it comes to our customers’ satisfaction, we have one rule: settle for nothing but the best. That’s why we work only with premium quality products and manufacturers that are guaranteed to deliver to our high expectations. Why should you order this product? Because decorating a room with style or arranging the tables for parties should not be about huge expenses and lots of objects which do not deliver expected result. We created this product so that you can enjoy a relaxing, comfortable and ...\n\nid: I05686\ntitle: KitchenCraft Chicken Shaped Egg Basket with Chrome Plated Finish, 34 x 26 x 24 cm\nstore: Kitchen Craft\nfeatures: What You'll Get - KitchenCraft Large Metal Wire Egg Basket, perfect for storing and displaying your eggs in style. Rustic Charm - The basket's vintage design and country-style finish add a touch of rustic charm to your kitchen. Convenient and Practical - This egg basket can hold up to 16 eggs and features a sturdy wire frame for long-lasting use. Versatile Use - Use it not only for eggs but also for storing fruits, vegetables, or other small items around your kitchen. Quality Guaranteed - KitchenCraft offers a 12-month guarantee on this product, and it's easy to clean by simply wiping with a damp cloth.\ndescription: They say you shouldn't put all your eggs in one basket. But don’t listen to them. With KitchenCraft's chicken shaped egg basket, packing all your eggs into one place is a good thing! This traditional (but quirky) egg holder is the egg storage solution you never knew you needed. Pop your eggs inside – freshly collected from the farm or supermarket bought – and mother hen will keep them safe. No mishaps, no cracks and no eggs-idents.\n\nid: I14536\ntitle: Nuanchu 24 Pieces Wine Bottle Torch Wicks Kit Include 12 Pieces Brass Torch Wick Holders with Washer and 12 Pieces Fiberglass Torch Replacement Wicks for DIY Homemade Torch Indoor Outdoor Decor\nstore: Nuanchu\nfeatures: Nice combination: the package includes 12 pieces brass torch wick holder with washer and 12 pieces replacement torch wicks, sufficient quantities to meet your needs, creating an unique night for you Fit dimension: the brass torch wick holder is 1.36 inch/ 3.45 cm long, the smallest diameter is about 0.67 inch/ 1.7 cm, the wick is about 13.78 inch/ 35 cm long, and the diameter is 0.5 inches/ 1.27 cm, these beautiful wine bottle light torch kit make a wonderful addition to your outdoor decoration Quality wick: made of quality woven glass fiber material, the replacement wicks are safe, odorless, and long lasting to create flame with minimal bad air, working well in absorbing oil with nice burning effect Simple and convenient: first insert the wick through the torch wick holder until 0.25-0.5 ...\n\nid: I03679\ntitle: Plastic Stool Household Bathroom Bench Stool Anti-Skid Plastic Stool Thickened Multipurpose Chair for Living Room, Kitchen, Office, Random Color One Unit\nstore: PPeng\nfeatures: This stool is made of high quality plastic with water-spray proof surface, very easy to clean. Widely used in many places like bathroom, kitchen, living room, office etc. Strong bearing capacity, can be used by adults, very durable and practical. Hole design is perfect for taking out. Anti-slip foot can prevent slipping. Stackable design for easy store, can save much place.\ndescription: Product Features： 1,This stool is made of high quality plastic with water-spray proof surface, very easy to clean. 2,Widely used in many places like bathroom, kitchen, living room, office etc. 3,Strong bearing capacity, can be used by adults, very durable and practical. 4,Hole design is perfect for taking out. Anti-slip foot can prevent slipping. 5,Stackable design for easy store, can save much place. Specification: Material : Plastic Size: Approx. 24×24 ×20.5cm Color: Random Package List: 1 × ...\n\nid: I47254\ntitle: CPS Wood Products Bunkie Boards Bed Frame, Twin\nstore: CPS Wood Products\nfeatures: Provides Support for Bed Mattresses Eliminates the Need for a Link Spring Sturdy and strong real wood slats FSC Certified by Rainforest\ndescription: Bed slats eliminate the need for a link spring or box spring. They provide support so that you can use a regular mattress on a full size bed rather than having to use a specific bed mattress. Place them under your mattress on the bed frame and you are ready to go. The slats are 2 3/4\" wide and are spaced 2 3/4\" apart from one another. The slats are attached by 1\" wide straps. The slats are 39 Inch (give or take 1/16 inch) wide are attached to each other out to 75 Inch in length. Be sure to ...\n\nid: I47739\ntitle: Ming's Mark TA-8103 35 X 25 X 27 Two Bench Aluminum Folding Table\nstore: Ming's Mark\ndescription: Aluminum Folding Table With 2 Benches features- Capacity: 66 Lbs and Table, 308 Lbs and Bench Opened Size:35.4W x 25.6D x 26.8 H (Table) 34.5W x 9.8D x 15.75 H (Bench)Packing Size: 36.6W x 14.4 D x 4.1 H\n\nid: I08990\ntitle: Brew Fermentation Heating Belt, 1-Count\nstore: Raincol\nfeatures: Package contains 1-count of Brew belt fermentation heating belt Fits a 7-8 Gallon Plastic Fermenter or a 6 Gallon Plastic Fermenter It will maintain at a constant brewing temperature of 75-80 deg F. up to 8 days Additional heat source to maintain minimum fermentation temperatures\ndescription: Brew Fermentation Heating Belt, 1-Count\n\nid: I31852\ntitle: Portable Blender, Personal size blender Smoothie Maker Blender, Personal Smoothie Mixer, Usb Rechargeable Smoothie Blender (WHITE)\nstore: Rzvnmko\nfeatures: [Powerful Motor and 6 Blades] The portable blender is equipped with 6 durable asymmetric 304 stainless steel blades and blends on six different planes, creating a dynamic vortex for smooth, consistent results. The powerful motor inside enables the blades to spin at a blazingly fast 25,000 rpm. It takes less than 30 seconds to bring you a cup of fresh smoothie, protein shakes, fresh juices, baby food, etc. 【ULTRA SMART SAFETY PROTECTION】 adopts the most advance sensors technology for dual safety protection. With a magnetic sensing switch that won’t let the blades run if the bottle is not locked or appropriately attached. The blender embraces high-grade durable motor, safety indication LCD screen, silicone charging port protection, non-slip and shock large suction cup. Meanwhile, it made ...\n\nid: I25923\ntitle: \"16\" Round Wood and Wire Tray - Hearth and Hand with Magnolia\nstore: Hearth and Hand with Magnolia\nfeatures: This toy storage bag will help you quickly clean up children's toys, Pour the toy on the play mat,lift the drawstring on the edge of the mat,toys will slide away to the storage basket easily and quickly,Help your kids to develop a good habit of storing toys! This toy storage basket combines storage and fun，The playmat is large big enough to provide a convenient playing area forchildren.Ideal as a lego bag storage and lego playmat，providing good anti-dust service and anti-lost function Playdates and trips to Grandma's house just got easier! Our patented design is made to ensure not even the smallest Lego piece falls out while also easily expanding to fit your child's favorite selection of toys.\ndescription: Our toy storage basket is made of high-quality oxford cloth and polyester cloth, the play mat is made of soft and waterproof material to protect inside toys，measures 13 \"tall with a 11.8\" diameter.Has a stylish appearance, large storage capacity, and it can be quickly stored.The play mat is detachable, also easy to clean.waterproof inside and outside make you don’t need to worry about the toys getting damp.\n\nid: I38637\ntitle: Simplicity #SF-I3 HEPA and Charcoal Filters for Gusto, Moxie, S30, S36 and S38\nstore: Simplicity\ndescription: Designed to fit Simplicity canister vacuum models S38, S36, S30, Gusto and Moxie. Filter set made by Simplicity. Item # SF-I3 / SFI3 Simplicity S Class HEPA and Charcoal vacuum cleaner filter.\n\nid: I49710\ntitle: Camco Life is Better at The Campsite Heat Resistant Oven Mitt and Pot Holder Set-Red with White Logo Design, Excellent for RV Kitchens, Camping and More (53260)\nstore: Camco\nfeatures: Heat Resistant: Oven mitt and pot holder are heat resistant to protect your hands Great for Handling Hot Food: Perfect for handling hot food from the oven, microwave or campfire Decorative and Functional: Features a unique RV camping-themed design Material: Made of 100% cotton Color: Red oven mitt; multi-color pot holder Fit Type: Universal Fit\ndescription: Camco’s Life is Better at the Campsite Oven Mitt and Pot Holder are heat resistant to protect your hands from hot foods, making them great for handling food from the oven, microwave or campfire. Ideal for RV enthusiasts, the mitt and pot holder feature a decorative RV camping-themed design. The mitt comes in red; the pot holder in multi-color. They are made out of 100% cotton.\n\nid: I12131\ntitle: OrganiHaus Hanging Baskets for Organizing | Set of 2 Wall Basket for Decor | Wall Plant Basket | Hanging Wall Basket for Boho Bathroom Decor | Wall Baskets for Storage | Boho Wall Decor - Honey (7x6)\nstore: OrganiHaus\nfeatures: ⭐ Wall Hanging Cotton Rope Storage Basket Set – An elegant way to add indoor plants or fruit to an entryway or living room, create more organization in the kitchen, add charm to a bathroom, or decorate your bedroom, these woven wall hanging baskets do it all. ⭐ Chic and Stylish Cotton Weave – Woven with a premium-grade cotton that’s not only stronger than wicker, metal and wire mounted baskets but adds a more natural look and feel to your home or office these wall hanging storage baskets look great in every indoor setting, kitchen wall decor or gift basket. ⭐ Genuine Leather Handles – Superior to standard wicker baskets, storage organizer baskets or simple blanket basket this hanging woven wall mount basket set features real leather handles that offer a more rustic, farmhouse charm and ...\n\nid: I46668\ntitle: Philips Avance Collection Airfryer XXL, Twin TurboStar with Fat Removal Technology- Fry healthy with up to 90% less fat\nstore: Philips Kitchen Appliances\nfeatures: New and unique twin TurboStar technology is designed to remove and capture excess fat from the food Axle capacity easily handles a whole chicken, 2 bags of frozen fries, allowing you to prepare up to 6 portions worth of food for a whole world of possibilities With no preheat needed you can save time and start cooking right away Includes a Quick Clean basket with removable non-stick mesh so cleaning is fast and easy The removable nonstick Coated drawer and the food basket are dishwasher safe\ndescription: Air is the new oil and now with the Philips XXL Airfryer you can make delicious fried food with up to 90% less fat!* When it comes to frying food at home, we all love the crispy flavor – but not the extra fat! Philips Airfryer XXL uses powerful hot air to fry your favorite food with a tablespoon or less of oil. Not only can this new model fry food with less oil but it can also remove and capture excess fat thanks to its new and unique Twin TurboStar technology. The result is delicious and ...\n\nid: I37889\ntitle: KACPAUQEL 8Pack Cord Organizer for Cord Wrap, Cords Holder, Cable Organizer Stick Firmly on Kitchen Appliances Mixer, Coffee Maker, Pressure Cooker, Air Fryer and Other Appliances\nstore: KACPAUQEL\nfeatures: 【NEAT AND CLEAN】Cable winder saves you from having to worry about the messy power cords of small kitchen appliances. All your kitchen equipment wires will be in order. 【POWERFUL STICKINESS】Strong 3M adhesive to prevent falling off, stable structure design more convenient storage. 【HIGH-QUALITY MATERIALS】Each cord organizer is made of high-quality silicone. Durable and not easy to deform. It can hold the plug securely, and you can insert or remove the end of the cord easily. 【EASY TO USE】In order to ensure the perfect adhesion of the wire organizer, please wipe the surface of the electrical appliance clean first,after the surface is dry,, tear off the outer 3M tape and stick it on and press lightly. 【DESIGNED FOR MULTI-PURPOSE】Can be applied to various household appliances, such as coffee ...\n\nid: I45204\ntitle: Crystal Ball with Stand (11 Inches high 80mm Crystal Ball) Home Decor for Living Room Lounge Bedroom or as a Table Top Object Decorative Crystal Ball Coffee Table Decor\nstore: LuxLand Home\nfeatures: ◆ATTENTION TO DETAIL IN PRODUCTION◆ This decorative ball set has been produced with great attention to detail which makes it unique decoration item. ◆QUALITY MATERIAL◆ Made of Re-constituted Quartz Crystal. Flawless Quality, No lead, 100% Clear. ◆TABLETOP DECOR◆ This Classic Clear Crystal Ball Will Add a Touch of Elegance to Any Room Décor ◆CARING FOR OUR CUSTOMERS!◆ Our customers’ satisfaction is very important for us. That’s why we are ready to assist you with any issues you might have with our products, offering refunds or replacements. ◆DIMENSION◆ Width: 5.1’’, Length: 5.1\", Height: 11.8’’;\ndescription: Welcome to LuxLand Home Decor Now is the perfect time to give your home a stylish update. A set of LuxLand Home products will instantly enhance your house and any indoor area to a stunning space to live, work or entertain. LuxLand Home is one of the finest Home Decoration brand on Amazon. Why choose this product? ① Durable materia Crystal Sphere with Stand is made of iron and high quality crystal. ② Easy to assemble ③ Modern Abstract Art Crystal Ball with Gold Iron Stand Decorative Ornaments ...\n\nid: I11500\ntitle: Bia Cordon Bleu Heritage Fluted Pie Dish with Red Swirls - Stoneware\nstore: Helopssa\nfeatures: The edge of the dish has a continuous wave which further complements the hand decorated pattern A great dish to truly enhance your home made pie masterpiece and for a beautiful presentation Made from stoneware and finished with a high quality glaze for easy cleaning Designed by BIA\ndescription: Heritage Pie Dish, Red\n\nid: I11132\ntitle: 2 Pack Under Sink Organizer, 2 Tier Kitchen Under Sink Cabinet Organizers and Storage with Cups and Hooks, Black Bathroom Under Sink Shelf Organizer Basket, Multi-purpose Under Sink Storage\nstore: Y·JIANG\nfeatures: 2 Pack Under Sink Organizers: Our under sink organizers and storage contains two organizer shelves of different widths. You can place different items according to your needs and preferences. There are 8 non-slip foot pads at the bottom, so that the kitchen countertop organizer is firmly fixed in place without sliding or scratching the countertop. Also equipped with a red pressing stopper, which can reduce hand stress, prevent injury. Easy To Clean & Install: The under kitchen sink organizers and storage adopts hollow design which is easy to clean. Comes with 4 handles which won't make holes of under cabinet storage dirty, simply wipe the surface with a damp cloth to clean the storage counter shelf, the under sink shelf will immediately brighten and new. The under sink shelf can be ...\n\nid: I05754\ntitle: Funny Bathroom Decal Sticker for Toilet - Cat Goodbye Toilet Seat Wall Decal Sticker - Pack of 2\nstore: CiMi\nfeatures: Package included: 2 * funny sticker Size: 6inch*7inch, guaranteed to fit most toilets Material: PVC. Waterproof, easy to Apply, Just Peal Off and Stick. Won't leave residue, guaranteed safe for your bath, seat, or tank Sticker shown on a standard residential bathroom toilet, this will make a nice decoration\n\nid: I09729\ntitle: PHAREGE Spiralizer and Grater Set for Kitchen , Vegetable Spiralizer Handheld for Zucchini Noodles and Pasta, Grater for Cheese, Potato, Carrot\nstore: PHAREGE\nfeatures: HEALTHY LIFE: The spiralizer and grater set is perfect for making low carb and healthy zucchini noodles, vegetable pasta, sala FRIENDLY MATERIAL: The material is plastic and stainless steel, which has passed the China Food Safety and BPA Free test, without plastic smell PORTABLE DESIGN: The spiralizer and grater with a container, with compact packaging, which is very suitable for outdoor dining, traveling, camping VERSATILE SET: The zucchini spiraler set has 3 blades, and the hand grater set has 4 blades, Which has multiple options for kitchen needs PRACTICAL GIFT: The spiralizer is great for zucchini and mini cucumbers, and the grater is good for cheese, potatoes, carrots, lemon, ginger, etc\n\nid: I45995\ntitle: TIKUSAN Bamboo Sushi Rolling Mat Makisu Maki Roller Natural Color Made in Japan (11.8\"x11.8\")\nstore: TIKUSAN\nfeatures: As it is made from natural bamboo, first time users will even find that it is easy to grip and feels great on the fingers. Roll sushi into a beautiful cylindrical shape. Essential for making nori rolls, sushi, and datemaki. Each sushi rolling mat is made in Japan and handcrafted by artisans.The original natural color of the bamboo is left as is. Recommended for those who are going for a particular authentic look with their kitchen utensils. Not dishwasher safe. Dry well after washing. Made of natural bamboo Size: 11.8\" x 11.8\" (30 cm x 30 cm)\n\nid: I03453\ntitle: Mega Candles 5 pcs Unscented Multi Color Chakra Straight Taper Candle, Hand Poured Premium Wax Candles 12 Inch x 1 Inch, Cotton Wick, Promotes Positive Energy, Meditation & Relaxation\nstore: MEGA CANDLES\nfeatures: UNLOCK THE CHAKRAS: Ideal for meditation and finding your center, our beautiful rainbow candle promotes peace and positive energy! Offering color therapy, each of the 7 layers represents a different chakra, helping you maintain spiritual health. DESIGNED FOR LONGEVITY: Incredibly long lasting, our paraffin candle offers an 15 hour burn time! Not only is it great for comforting relaxation, and vibrant colors. SAFE, NON-TOXIC CANDLE: Perfect for homes with pets and children, our positive energy candles are fragrance-free and non irritating! Made with a 100% paraffin wax, it burns cleaner than most candles for safe and eco friendly burning. PREMIUM QUALITY: Made with 100% paraffin wax, these candles reflect our commitment to excellence! Every layer is poured by hand, resulting in bright, ...\ndescription: Unblock Your Chakras and Reach Deep Meditation! Maintaining a healthy lifestyle means keeping yourself physically and spiritually balanced. When the chakras are blocked, it can lead to difficulty concentrating, trouble sleeping, lack of motivation and even illness. Find your center with a Chakra Straight Taper Candle from Mega Candles! With a beautiful, layered design, our candle has a color to represent each of the 7 chakras. From root to crown, it provides incredible color therapy, making it ...\n\nid: I11039\ntitle: (Pack of 5) Fermenter Adhesive Crystal Strip Thermometer 46-82F (8-28C) Ideal for Kombucha, Beer, Wine, Brewing and Fermentation …\nstore: Box Brew Kits\nfeatures: LCD Adhesive thermometer - Pack of 5 Thermometers Responsive and easy to read Measures temperature accurately in C and F scales Water resistant Works for fermenting kombucha, lagers and ales\ndescription: (Pack of 5 Thermometers) This sleek adhesive LCD fermenter thermometer accurately measures temperatures between 46-82F, or 8-28C (both celsius and fahrenheit scales are displayed). Water resistant design adheres to curved surfaces easily. Never worry about the temperature of your fermenting beer, wine or kombucha again - this crystal strip thermometer is the only one you'll need.\n\nid: I06295\ntitle: Bathtub Stickers Ducks - Safety Decals Treads Non Slip Anti-Skid Shower Applique\nstore: Slip Doctors\nfeatures: Bathtub Sticker - Duck SlipDoctors bath tub sticker pack. Make bath time fun and safe with these non-slip stickers. Each package contains five non-slip tub stickers measuring 4-inches in diameter. Stickers offer strong adhesion on any non-textured, non-porous surface. Installation is easy. Takes less than 5 minutes to peel and stick. Available in Frog, Duck or Fish design. set of 5\ndescription: Bathtub Stickers Ducks - Safety Decals Treads Non Slip Anti-Skid Shower Applique #419\n\nid: I42068\ntitle: Bamboo Shoe Rack For Closet Entryway 3 Tier Shelf Stackable Sturdy Heavy Duty Large Free Standing Closet Shoe Organizer Multi-Function, For Bedroom Hallway Closet No Installation Required Folding\nstore: Dcswihg\nfeatures: Natural materials: We choose bamboo wood that grows in the natural environment of high mountains. The texture is hard, the structure is firm and the service life is long. After high temperature carbonization treatment, the product is waterproof, not easy to crack and deform, and the surface treatment is naturally smooth, with rounded edges, steady and better bearing performance. In addition, bamboo is a renewable resource, which is naturally environmentally friendly. Space-saving and multi-layer: The shoe rack has 3 layers and can hold about 9 to 12 pairs of adult size shoes. Great for saving space and freeing up more room. The simple and stylish design can be used not only as a shoe rack, but also as a display rack, plant rack, flower rack, etc. It can be placed anywhere in your home, ...\n\nid: I19509\ntitle: Mocha ChaDao MATCHA Traditional Tea Set |Ceramic Holder for Bamboo Matcha Chasen - Gift Box | Best Japanese Authentic Accessories For Matcha Green Tea Ceremony (Black)\nstore: Mocha ChaDao\nfeatures: Easy For Use - Keep Your Matcha Whisk Clean And Dry High Ceramic Quality - Make Your Whisk Last Longer Prevent Model - Protects The Matcha Bamboo Whisk Chasen And Shape\ndescription: Matcha lovers must have item - Matcha whisk stand-holder. It is simple ceramic stand yet functional gadget, protects your bamboo whisk to its original shape. Use of whisk stand is recommended to prolong the life of the bamboo whisk as its finely cut tines are subject to warping or splitting during drying. Matcha tea is steeped in beautiful tradition. You can make your own Matcha tea at home with the right tools – We offer sets, kits, and other essentials to help you brew the best matcha every ...\n\nid: I40880\ntitle: 3-Inch Disposable Aluminum Foil Mini Tart/Pie Pan - Freezer & Oven Safe Disposable Aluminum - For Baking, Cooking, Storage & Reheating - Pack of 50\nstore: Cangfort\nfeatures: ❶BEST VALUE: Foil Pie Pans made with sturdy foil that will perform excellent in the kitchen, 3’’ size. Durable and convenient foil pans. 50 pans, perfect for baking, cooking, fridge or freezer and transfer. Disposable take-out containers are essential supplies in almost any foodservice establishment. Dimensions/ Size: 7.5x4.3x2cm/3x1.7x0.8inch ❷BAKERY STYLE: Cute 3 inch pies and tarts! Also, crusty, hearty, and deeply flavored pies, cakes and quiche tarts. With these premium Aluminum Foil Pie Pans NOW you can create all this at home! Also, used by kitchen staff members to package up foods for individual purchase, bulk retail, or catering applications. ❸QUALITY PANS: Made from thick gauge, heavy duty, aluminum foil. Heats food evenly providing excellent performance that browns beautifully! ...\ndescription: 3” pie tins are just-the-right- size pans and are perfect for making all types of Pies, tarts, and mini cakes as well as sweet desserts to chicken and meat pies Let your imagination run wild with a full supply of baked treats like chicken pot pie, cherry tarts, or chocolate cake. You can stock up your freezer with goodies in case of surprise guests so you are all prepared without the stress and can show off your homemaking skills with ease. They are heavy duty and strong and great for cooking ...\n\nid: I12590\ntitle: NUOBESTY Double Boiler Pot Glass Melting Pot Cooking Melt Pan for Butter Chocolate Cheese Caramel Bonus\nstore: NUOBESTY\nfeatures: It is a good choice as a gift for people who like baking. Double Boiler Pot Perfect for melting butter, cheese, caramel, chocolate, etc. Double Boiler Pot Binaural design to prevent burns, convenient to use. Double Boiler Pot It can be also used as a hot pot. A perfect item for your friends party time. Double Boiler Pot Made of high quality material for durable and long time use. Double Boiler Pot\ndescription: Description Looking for Merutopan of affordable, yet professional? Are you looking for a tool that can be trusted in the rugged that can run more than one job at a time? If yes, you do not need to look for more. Our professional Merutopan must meet your needs. It is one of the best choice for you. Features - Material: High borosilicate glass- Size: 16 x 13.5 x 13.5 cm/ 6.29 x 5.31 x 5.31 inch Package Including 1 x melt 1 x metal board1 x base\n\nid: I01148\ntitle: Smart Value 3 Section Food Storage Sandwich Containers, Set of 2 Pink & Green. Great for Meal Prep and Lunch Boxes - BPA Free, Reusable., HS-101020\nstore: Generic\nfeatures: BPA-FREE - These boxes are made of bpa-free, food grade plastic materials. microwave safe, dishwasher safe, reusable, recyclable, easy to clean SMART VALUE SET - you will receive a set of 2 sandwich containers. Different colors are the perfect solution for storing your sandwiches. You can use it to sort food. The sandwich is never \"squished\" to where it is uneatable SAFE & TEMPERATURE RESISTANT - When you're ready to enjoy your food, you can put it in the microwave to heat it up. Convenient and efficient. You can also use them to pack your children's lunch. EASY TO CARRY - Sandwich containers shaped like bread. perfect for lunch, dinner, or picnics. You can also put fruit, vegetables, dessert, snacks in the bottom of the Sandwich Container. It is suitable for indoor food storage, or work, ...\ndescription: Food Storage Sandwich Containers, Set of 2. Pink, & Green. Great for Meal Prep and Lunch Boxes - BPA Free, Reusable, Dishwasher safe. These Sandwich containers have a second compartment that allows you to store some veggies or snacks with your sandwich. The compartment can also be opened by removing the divider which allows you to store very Large Sandwiches\n\nid: I03986\ntitle: Pavilion - Gold Sparkly Polka Dot Large Crackled Clear Glass Jar Candle Hurricane - Perhaps They Are Not Stars In The Sky, 8 Inch\nstore: Pavilion Gift Company\ndescription: Candle Decor by Pavilion features several different styles of candle holder glassware with different style techniques including sandblasting, decals, painting, cutting and more. This in memory collection is the perfect way to keep a little bit of your lost loved one within your house hold as a daily reminder of the life that they lived and the joy that they brought to the world.\n\nid: I40913\ntitle: COLIBROX Black Wooden Spice Seasoning Can Rack Slim Rolling Cart Space Saver Organizer Shelf Storage Kitchen Organization Fits Between Cabinets and Refrigerator\nstore: KNL Store\nfeatures: Stores plenty without taking up much space 34-1/4\" x 25-1/4\" x 3-1/2\" Wooden\ndescription: Get maximum kitchen storage in a minimum amount of space with the wooden Slim Can and Spice Rack. Over 3 feet tall, it's just 3-1/2 inches wide, so it fits in between appliances, cabinets and other narrow spaces. It's on wheels, so you can use the silver pull handle on the side to access it whenever you need it. Open shelves are made to securely hold soda cans, spice jars and other small items. Assembly required; assembly hardware included. 34-1/4\" x 25-1/4\" x 3-1/2\".\n\nid: I11807\ntitle: Paine's Medium Log Cabin Incense Burner Comes with 10 Balsam fir logs\nstore: Paine's\ndescription: LOG CABIN BURNER WITH 10 PCS OF BALSAM FIR INCENSE.SIZE IS 4\" x 3.5\" x 3.25\" tall -- Uses balsam fir incense logs (comes with 10 pcs and we sell refills in our store). Made in Maine since 1931, Paine's Balsam Fir Incense smells like the holidays—and for good reason. The company collects balsam branches from local woodsmen, then grinds, dries, and shapes those into sticks and cones that'll fill your home with the scent of evergreens, whether you have a real Christmas tree or not. And the log ...\n\nid: I00583\ntitle: Le Parfait Familia Wiss Terrine Wide Mouth French Glass Jar w/Airtight 2-Piece System Gold Lids | Ideal for Canning, Food Storage, Meal Prep, Cake Jar & DIY Crafts | 7oz Half/Pint (Pack of 6) 200ml\nstore: Le Parfait\nfeatures: HIGH-QUALITY GLASS JARS Le Parfaits 6-Packs of sturdy jars are made of quality glass to preserve foods flavor and keep the food fresh. Our 200ml jars have a wider opening than a regular mason jar. Putting food inside and taking it out is easy because of its wide opening. Get 6 pieces of premium French glass jars, each having its own 2-Piece system lids. DURABLE 2-PIECE LID SYSTEM We offer 1 sealing cap and 1 screw full lid that is USDA recommended. The inside of the screw lid has a concave curve in the middle while the sealing cap has the inverse of it. Our 2-lid system creates a uniform pressure around the outside of the rim which helps to achieve a vacuum in the canning process keeping your food secure and fresh. A better sealing system prevents you from wasting your time and money ...\n\nid: I27375\ntitle: Jetec Valentine's Day Rattan Balls Decorative, 15 PCS Wicker Balls Decorations for Valentine's Day Decor 1.8 Inch DIY Vase Bowl Filler Wedding Decoration (Red, Pink, Rose Red, White)\nstore: Jetec\nfeatures: What you get: you will receive 15 pieces rattan balls in 4 colors, namely white, pink, red and rose red, 4 pieces for pink, red and rose red color, and 3 pieces for white color, sufficient quantity for your decoration need and the collision of 4 colors can bring you a nice visual enjoyment Wicker rattan balls: these wicker balls are approx. 1.8 x 1.8 x 1.8 inches in size and 1.8 inch/ 45 mm in diameter, well coordinate with your house decoration of different style; They are simple but elegant embellishment to your house Craft project: these rattan ball vase fillers are nice DIY accessories to let you exert your creativity and painting talent, you can paint your favorite pattern on them or stick small decorative items to them, nice way to relax yourselves and display your talent Sturdy ...\ndescription: 15 Pieces decorative orbs 1.8 inch wicker rattan balls wicker ball vase filler for wedding, dating, table, banquet decoration, valentine's day accessoriesElegant decoration:These rattan balls can be applied to decorate flower arrangements, work as furnishing articles decoration, many kinds of craft DIY projects and home decorations, also nice as a smaller filler in a basket or vase, bring natural and retro scent to your life.DIY option:These rattan ball vase fillers are well polished, compact, ...\n\nid: I26080\ntitle: Polder 3-Piece Compact Dish Rack Includes Utensil Holder, Wire Rack and Rimmed Catch Tray - 100% Stainless Stel\nstore: Polder\nfeatures: STURDY CONSTRUCTION - made from rust-resistant stainless steel and includes cutlery holder, 14 plate wire rack and catch tray AMPLE CAPACITY - stainless steel rack holds up to 14 plates. Compact size takes up minimal space on the counter REMOVABLE CUTLERY HOLDER - can stand on it's own for use as a stand alone item or in combination with the dish rack CATCH TRAY - with raised edge to contain water run-off. Also makes a great buffet server\ndescription: Product Description Narrow enough to fit smaller sinks yet roomy enough to accommodate up to 14 plates, saucers, or a host of other freshly washed dishes, this compact dish rack unites style with function to expert results. The unit's 18/8-grade stainless-steel construction resists corrosion even under continually damp circumstances, which in turn protects dishes and glassware from transferred rust or discoloration. Even more, the dish rack features a two-slot mesh cutlery basket, which can be ..."
+   }
+  ]
+ },
+ "output": null,
+ "error": "APITimeoutError('Request timed out.')",
+ "response_time": "2026-12-01T21:56:12+00:00"
+}

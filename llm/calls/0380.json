@@ -1,0 +1,640 @@
+{
+ "call": 380,
+ "tag": "synth:all:v4",
+ "model": "gpt-4o-mini",
+ "params": {
+  "temperature": 1.0,
+  "seed": 42,
+  "max_completion_tokens": 16000,
+  "response_format": {
+   "type": "json_schema",
+   "json_schema": {
+    "name": "product_reviews",
+    "strict": true,
+    "schema": {
+     "type": "object",
+     "properties": {
+      "I21365": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I24953": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I05967": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I04229": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I36584": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I22837": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I15468": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I26932": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I07435": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I07527": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I15315": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I22805": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I12450": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I33996": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I24143": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I03104": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I39013": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I34999": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I48490": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I22270": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I19855": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I25346": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I05656": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I21774": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I07250": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I03916": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I47188": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I37981": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I00967": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I29570": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I38670": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I32986": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I11415": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I44404": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I02074": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I23569": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      }
+     },
+     "required": [
+      "I21365",
+      "I24953",
+      "I05967",
+      "I04229",
+      "I36584",
+      "I22837",
+      "I15468",
+      "I26932",
+      "I07435",
+      "I07527",
+      "I15315",
+      "I22805",
+      "I12450",
+      "I33996",
+      "I24143",
+      "I03104",
+      "I39013",
+      "I34999",
+      "I48490",
+      "I22270",
+      "I19855",
+      "I25346",
+      "I05656",
+      "I21774",
+      "I07250",
+      "I03916",
+      "I47188",
+      "I37981",
+      "I00967",
+      "I29570",
+      "I38670",
+      "I32986",
+      "I11415",
+      "I44404",
+      "I02074",
+      "I23569"
+     ],
+     "additionalProperties": false
+    }
+   }
+  }
+ },
+ "request_time": "2026-12-01T21:37:54+00:00",
+ "input": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You are helping build a product search engine. For every product in the user message, write five customer reviews that five different buyers could plausibly post on a shopping site after buying and using the product.\n\nHow to write the reviews:\n- Write like ordinary shoppers: first person, casual, sometimes imperfect grammar or small typos.\n- Mix lengths like real reviews: for each product, one short review of 10 to 25 words, three reviews of 35 to 60 words, and one longer review of 70 to 110 words.\n- Vary ratings and viewpoints: most buyers are satisfied, some are mixed, a few are negative.\n- Describe the experience: why they bought it, how they use it, what worked or did not, size, fit, quality, durability, ease of use, value, or how it compared with expectations, whichever fits the product. Real reviews also contain side remarks (delivery, a gift, the old one it replaced, family members using it); include some.\n- Most reviews mention a concrete detail of the product in the buyer's own words; some stay vague. Do not copy marketing text and do not repeat the product title.\n- The five reviews must differ from each other in content and wording.\n- Give every product the same care, from the first to the last.\n\nOutput a JSON object that maps every product id to {\"reviews\": [five review strings]}."
+   },
+   {
+    "role": "user",
+    "content": "Products (36):\n\nid: I21365\ntitle: Hamilton Beach Easy Reach Countertop Toaster Oven, 4-Slices, Red (31337D)\nstore: Hamilton Beach\nfeatures: Easy Access to Food and Countertop the Roll-Top Door Moves Up and Out of the Way so You Can Have Safe Easy Access to Your Food Before During and After Cooking Easy to Keep Clean Door Is up and out of the Way of Messy Spills and Drips Bake Broil & Toast 2 Rack Positions and Included Bake Pan Makes It Easy to Get Started on Cooking a Variety of Foods Fits 4 Slices of Toast or 9” Pizza Spacious Interior Gives You Room for Cooking Everything From Snacks to Side Dishes Easy-To-Use Contoured Knobs Not Only Is This New Design Easier to Maneuver but They’re Safer Too\ndescription: Say hello to easy access and goodbye to hard-to-reach toast. Small enough to fit on your counter but large enough to fit 4 slices of toast or a 9-inch pizza, the Hamilton Beach Easy-Reach 4 Slice Toaster Oven has an innovative roll-top door to increase workspace, visibility and access to the oven.\n\nid: I24953\ntitle: Shoe Boxes Shoe Containers Shoe Organizer for Closet, Shoe Storage Boxes Clear Shoe Boxes Stackable Large Shoe Storage Boxes with Hard Plastic Shoe Boxes Stackable, Clear Shoe Box As your boot & Shoe Boxes Drop Front Shoe Box 2 Pack (WAB2)\nstore: WinnerAide\nfeatures: These shoe boxes clear plastic stackable has 2 pack shoe storage boxes with clear acrylic shoe boxes stackable doors, cajas para zapatos. These clear plastic shoe boxes are clear boxes for shoes, They are very large shoe storage boxes that could be used for the shoe display case, and shoe display box. If you are looking for clear stackable shoe boxes or a jo dan shoe box, these 2 pack shoe storage boxes will be your best choice as a shoe box organizer, shoe boxs. Our shoe bins storage stackable are nice shoe box storage, sneakers storage box, large shoe storage boxes can hold up to size US 13 in each shoe case or shoe boxes. Those shoe cases, shoe clear storage box, shoe container are very easy to assemble. The shoe organizer box is heavy-duty & durable. Ths shoes box can be a shoe rack ...\n\nid: I05967\ntitle: Oster CKSTDF102-SS Style Compact Stainless Deep Fryer, Steel (Renewed)\nstore: Amazon Renewed\nfeatures: 1.5 liter (6 cup) capacity 900 watts of cooking power Adjustable temperature control easily adjusts frying temperatures for cooking a variety of foods to perfection Includes fry basket with handle to easily lower, lift and drain foods Large viewing window in lid lets you easily monitor your food while frying Hinged lid with integrated filter helps reduce oil splatter\ndescription: This pre-owned or refurbished product has been professionally inspected and tested to work and look like new. How a product becomes part of Amazon Renewed, your destination for pre-owned, refurbished products: A customer buys a new product and returns it or trades it in for a newer or different model. That product is inspected and tested to work and look like new by Amazon-qualified suppliers. Then, the product is sold as an Amazon Renewed product on Amazon. If not satisfied with the purchase, ...\n\nid: I04229\ntitle: Ice Cream Bar Holders Ice Cream Bar Neoprene Insulator Sleeves Freezer Ice Cream Bar Holders Bags (5.71 x 1.57 Inch)\nstore: Tatuo\nfeatures: 10 bright colors: each package include 10 bright colors, red, rose red, orange, yellow, light green, pink, light blue, dark blue, purple, grey,children will love all it very much Insulation sleeves: the ice cream bar holders keep fingers warm and clean while keeping the ice cream bar cool, giving you a longer lasting treat with less melt or with no more freezing fingers, suitable for both adult and kids Many uses: the ice cream bar sleeve is good for kids, parties, backyard barbecues, concerts and tailgating, or just for everyday use, makes you enjoy your ice cream bar and other foods Well made: made of quality neoprene fabric, can be applied many times; They fit most freezer ice cream bars, yogurt sticks, and ice candy sticks Package: each package comes with 50 pieces sleeves in 10 ...\ndescription: Insulation tool: They are nice accessories for most ice cream bars, yogurt sticks, and ice candy sticks; They can keep your finger warm and clean while keeping ice cream bar cool, a kind of necessary tool for your kids in summer. Quality: These sleeves are made of neoprene fabric, so you can use them for many times, and they can be washed by machine. Small and convenient: Pop sleeve size is about 14.5 x 4 cm/ 5.71 x 1.57 inch, small size for convenient storage, and they won't take much space. ...\n\nid: I36584\ntitle: Marcato Atlas Pasta Drying Rack, Tacapasta, Made in Italy, Collapsible, Red, 18.5 x 2.75-Inches\nstore: MARCATO\nfeatures: Marcato Atlas pasta drying Rack offers ample space for drying up to 4.4-Pounds of all types of long noodles and homemade pastas Made in Italy; sturdy and durable; 16 rods (8-inches Each) fan out for quick access and close up for easy compact storage Multipurpose wand picks up freshly cut pasta and transports it to the drying rack or cooking pot and stores neatly in the central column Easily dry all long noodles, like spaghetti and fettuccine noodles, Angel hair, fettuccini, fusilli, lasagna, even yellow mien noodles, and more Measures 18.5 x 2.75-Inches; wipe clean with a Dry brush or cloth; Available exclusively from HIC Harold Import Co; 10-year manufacturer's warranty\ndescription: Marcato’s Atlas pasta drying Rack offers ample space for drying up to 4.Pounds of all types of long noodles and homemade pastas. Nothing tastes better than homemade pasta. Fresh pasta made in advance can be dried and stored for later use, or hang it to keep it from sticking until the cooking pot is at a rolling boil. Marcato’s tacapasta pasta drying Rack features 16 rods (Each measuring inches long) that quickly fan out for fast access to drying space. A multipurpose wand picks up freshly cut ...\n\nid: I22837\ntitle: Ceramic Casserole Dish with Lid Covered Rectangular Casserole Dish Set Lasagna Pans with Lid for Cooking Baking dish With Lid for Dinner 14.2 x 8.3 Inches\nstore: HHUAMM\nfeatures: SAFETY UNDER HIGH TEMPERATURE: This casserole is made of durable, high temperature stoneware, oven safe to 500°F. It can be used in the oven, microwave, refrigerator and dishwasher. NOTE: No direct fire and induction cooker. LONG LASTING COLOR AND SCRATCH RESISTANT: High quality, extremely hard and Eco-friendly reactive glaze does not scratch and durable for everyday use, ideal in the kitchen for making delicious meals and desserts. MEET ALL BAKING NEEDS: rectangular casserole dish set with lid measures approximately 14.2\"L x 8.3\"W x 3.9\"H, suitable for spaghetti, lasagna, roasting, chicken, beef, vegetable and etc. This ovenware collection is as beautiful as it is functional. A reactive glaze finish gives each item a unique finish that will look great moving from countertop to oven, from ...\n\nid: I15468\ntitle: inhand Glow in The Dark Blanket for Boys, Gifts for 1 2 3 4 5 6 7 8 9 10 Year Old Boys Birthday Gifts Glowing Star Blanket Gifts for Adults Kids, Soft Warm Fuzzy Kids Throw Blanket (50''x60'' Grey)\nstore: inhand\nfeatures: ⭐GLOW IN THE DARK STAR BLANKET⭐: Can you imagine a toddler blanket with fancy patterns that can glow at night? This is what we have. There are beautiful star patterns on the surface of the blanket, and these patterns can glow for more than 6 hours with just 15 minutes of exposure to the strong light or sunlight during the day. With our personalized boys fleece blanket, your child will not be afraid to sleep alone and spend every good night with improved sleep quality. 🌞STAR GIFTS for KIDS🌞: It is a wonderful choice to surprise your child with this star throw blanket on birthdays, Easter, Christmas or other special days. No one can refuse such a great gift that is both attractive and practical. This fuzzy blanket for girls can not only keep your child warm, but also give a lot of fun with ...\n\nid: I26932\ntitle: CVHOMEDECO. Primitives Rustic Rosewood Rectangle Display Stand Vase Pot Base Fishbowl Pedestal Stand. (8-1/2 Inch)\nstore: CVHOMEDECO.\nfeatures: Measures is 8-1/2\"L X 5-1/2\"W X 2-1/8\"H Rosewood base only, display items is not included Made of rosewood handicraft and smooth finished, no rough edges Use it to jar, pot, rock, collection display stand. Also suitable for vase base, planter base, fishbowl stand and more Stylish decorative accent for home, office, garden, or any place where you might like to keep it\ndescription: CVHOMEDECO. is a home and garden crafts supplier. Measures of the display stand is 8-1/2\"L X 5-1/2\"W X 2-1/8\"H. Rosewood base only, display items is not included. Made of rosewood handicraft and smooth finished, no rough edges. Use it to jar, pot, rock, collection display stand. Also suitable for vase base, planter base, fishbowl stand and more. Stylish decorative accent for home, office, garden, or any place where you might like to keep it.\n\nid: I07435\ntitle: Zentron Crystal Collection: Natural Rough Rhodonite Stones - Large 1\" Pieces (1 Pound)\nstore: Zentron\nfeatures: Individual stones within the Zentron Crystals package are unique and will all differ slightly. These pieces are between 1\" to 1.5\" in size. Keep in mind the differences in size and shape will vary the amount of stones you will receive Part of the Zentron Crystal Collection a top quality assortment of hundreds of beautiful gemstones and crystals found throughout the globe Our 1/2 Pound and 1 Pound lots come in a protective velvet bag for extra protection as well as easy storage and handling Uses of our gemstones are infinite in possiblities. Some of these uses include: cabbing, tumbling, lapidary, healing, jewelry, cutting, decoration, reiki or metaphysical This for 1 Pound lot of stones (.44 Kilograms, 2266 carats, 16 ounces)\n\nid: I07527\ntitle: Instant Pot Vortex Plus 10 Quart 7-in-1 Multi-Use Air Fryer, Rotisserie, Roast, Broil, Bake, Reheat & Dehydrate (Renewed)\nstore: Amazon Renewed\nfeatures: Air fryers give you all the flavor of deep-fried cooking, without the oil and mess. Get crispy on the outside, tender on the inside perfection Every time Air fryer with 7 built-in smart programs, including: bake, roast, toast, broil, dehydrate and rotisserie One-step even-crisp TechnologyTM allows you to achieve a crispy outside and tender inside. Whether you tumble-fry in the rotating basket or roast meat rotisserie style, deliciousness is guaranteed Get deep-fried flavor with little to no oil for healthy and tasty versions of your favorites. Air fry, bake and roast multiple meals at once The instant vortex plus air fryer oven circulates super-hot air around your food so it cooks evenly and locks in moisture — giving you the crispy, golden texture and delicious taste of deep-fried, ...\ndescription: This pre-owned or refurbished product has been professionally inspected and tested to work and look like new. How a product becomes part of Amazon Renewed, your destination for pre-owned, refurbished products: A customer buys a new product and returns it or trades it in for a newer or different model. That product is inspected and tested to work and look like new by Amazon-qualified suppliers. Then, the product is sold as an Amazon Renewed product on Amazon. If not satisfied with the purchase, ...\n\nid: I15315\ntitle: INTBUYING 5L Black Garlic Fermenter Full Automatic Intelligent Control Garlics Maker Multi Clove Garlic DIY Cooker Black Garlic Fermentation Machine\nstore: INTBUYING\nfeatures: ✅ New generation black garlic fermenter: The smart home with automatic black garlic fermenter, a new generation of improved products, a substantial increase in functionality, production better. ✅3D three-dimensional heating: This product adopts the three-dimensional heating method of upper, middle and lower, with uniform internal temperature, lower heat loss and lower energy consumption. ✅Fermentation time could be adjust: Black garlic fermentation machine uses a unique smart solo garlic, garlic choose the fermentation function, you can choose the fermentation time: 9-13 days (216-312 hours) can be adjusted to meet different taste effects, different time needs of choice, good practicality. ✅With Dry Function: Special design, our black garlic fermenter with dry function. It could be ...\n\nid: I22805\ntitle: 5lbs Weighted Blanket for Kids with Purple Dotted Minky Luxurious Cover and 100% Cotton Light Grey Inner | 2.0 Heavy Kids Blanket 5lbs with Glass Beads, Gift for Kids\nstore: Celius\nfeatures: Cotton ✅ 2-IN-1 BLANKET FOR TODDLER - Super soft removable minky cover and 100% COTTON advanced distributed weighted blanket help your baby get enough sleep and feel safe and protected. It's also great solution for your toddler to develop body awareness. ✅ HEAVY BLANKET FOR KIDS - Size 36x48 inches, weight 5-6 pounds. This blanket is engineer to be 8% to 12% of your kid body weigh from 40 to 60 lbs make your kids fall asleep naturally with deep touch pressure stimulation, which is what weighted blankets offer, has been shown to produce a calming, soothing effect. ✅ PREMIUM QUALITY - Weighted inner has many layers with non-toxic washable glass beads and made of 100% COTTON with 5” pocket for better distribution. Updated version pocket of inner is rhomboid lattice, more beautiful than ...\ndescription: What is the magic behind weighted blanket? The weighted blanket uses its own weight to create a feeling of being hugged and hug, which helps to improve mood and sleep quality. This increases serotonin and melatonin levels and decreases cortisol levels - improving your mood and promoting restful sleep at the same time. Package included: 1x Kids 36\"x48\" Weighted Blanket 1x Kids 36\"x48\" Weighted Blanket 1x Removable Duvet Cover 1x Removable Duvet Cover NOTICE: It is not recommended for children ...\n\nid: I12450\ntitle: Lyman Turbo Tumbler 2200 Auto-Flo (115-Volt)\nstore: Lyman\nfeatures: Package length: 33.02 cm Package width: 32.512 cm Package height: 42.164 cm Product Type: DRINKING CUP\ndescription: The ultimate in case cleaning convenience, Lyman's Auto-Flo Enhanced Tumblers automatically separate clean cases from media using the unit's normal vibrating motion. When cases are clean, the user simply pulls the drain plug and the media drains from the exit port into the media drain pan (included). The 2200 features a high strength \"Ultra-Thick\" Roto Molded bowl which will last as long as you own your tumbler. The 1.5 gallon capacity is ideal for the large volume user and can clean 750 38 ...\n\nid: I33996\ntitle: Ebros Ancient Fossil Unicorn Skull Statue Rare Mythical Creature Skeleton Model Great Decor For Archaeologists Excavation Adventurers And Collectors\nstore: Gifts & Decors\nfeatures: This Fossil Unicorn Skull statue measures 10.75\" tall, 8.5\" wide and 4.75\" deep approximately. This Fossil Unicorn Skull statue is made of high quality designer resin, individually handpainted and polished. Because each piece is partially hand crafted, color tone may vary from pictures. The horn of the unicorn skull is screwed onto the skull for safe shipping and handling. Brace yourself with this fossil skull phantom of a unicorn stallion. Display him at your desks, shelves or what have you and he will be a star at any hosting events! This unicorn skull will be a great conversation starter as well as an excellent ice breaker for you and your guests. Some of them will think unicorn did exist!\ndescription: This Fossil Unicorn Skull statue measures 10.75\" tall, 8.5\" wide and 4.75\" deep approximately. This Fossil Unicorn Skull statue is made of high quality designer resin, individually handpainted and polished. Because each piece is partially hand crafted, color tone may vary from pictures.\n\nid: I24143\ntitle: Treaton Easy Wood Box Spring/Foundation with Simple Assembly, Full, Beige\nstore: Treaton\nfeatures: Fabric EASY TO SETUP : Easy to assemble instant foundation is a low cost solution that provides perfect support for all mattress types The STRONG AND STURDY : Foundation supports heavier mattresses including Memory Foam and Latex and actually increases the mattress's longevity by preventing sagging All MATTRESS TYPE : High profile foundation is durable, noise free, and supports all mattress types (mattress, frame, and headboard sold separately) EASY TO DELIVERY : Package delivers to your doorstep and fits easily through tight hallways or narrow stairwells EASY TO ASSEMBLE : Tools and instructions are included\ndescription: We are a proud manufacturer of the finest quality mattresses and box Springs, with the highest standards in durability, quality, comfort, and beauty. All of our products are to ensure that you get only the best! This item is part of our Hollywood collection, it has the following features: this box spring is uniquely designed to give you the kind of undisturbed sleep nature intended. Wood foundation, Mayton box meets federal standards 1632 and 1633 fire code. Ready for the room Includes box ...\n\nid: I03104\ntitle: PaWuKi Silicone Donut Pan, Non-Stick Mold, Donut Mold for 6 Full-Size Baking Perfect Shaped Doughnuts - Cake Biscuit Bagels, Blue\nstore: PaWuKi\nfeatures: 🍩 Size Information: Length 10.7inch, Width 6.8inch, Height 0.8inch. Each donut ring can hold 2.5 ounces or so, they are about 2.8 inch diameter. 🍩 Safe Material: 100% FOOD GRADE SILICONE is the modern material of choice for culinary equipment and supplies. This donut mold contains no toxins, harsh chemicals, or hazardous impurities. It's BPA free. 🍩 Easy to Clean: The flexible silicone makes the donuts easy to remove as you can just pop the bottom of the mold up and slide the donut off the extended center. 🍩 Easy to Use: Our Brightly colored Donut pan will fit perfectly in your oven; Simply place the pan on a cookie sheet, fill and bake following your recipe instructions. 🍩 Multiple Uses: These silicone molds can be used for so many different desserts. Place them on a cookie or baking ...\ndescription: Welcome to PaWuKi Store➤➤➤ PaWuKi is a store devoted to providing best kitchen products for many years. This silicone donut mold will be a best choice for you to make donuts, cakes and so on. Features Heat-resistant, stain-resistant,easy to clean up, reusable, 100% food grade silicone.Non-sticky at all, premium silicone mold makes it easier to pop out and time saving for morning baking.Clean the surface with warm soapy water before your first use, then brush a thin layer of oil on the surface ...\n\nid: I39013\ntitle: Calypso Basics Melamine Sandwich/Tidbit Tray, White, Lemon, Green, Small (6419)\nstore: Reston Lloyd\nfeatures: made of 100% durable melamine; bpa free use for soup/sandwich tray, vanity tray, and more measures; 14.75l x 6.5\"l x .75\"deep - serving area 5.5\"l x 12.5\"w\" dishwasher safe or hand wash\ndescription: This little tray is great for a variety of jobs and tasks. This small tray can pack a punch of color as a food platter for a party, and also makes a great soup and sandwich tray as well. Calypso Basics is pleased of offer this 100% melamine (no fillers) tray which can do a variety of tasks in our well known bright colors. Each tray measures 16”L x 6.5”W x 1.5”D and has two small side handles. They work great for inside or outside use and are food safe for direct food contact. Each tray is ...\n\nid: I34999\ntitle: SanThree Titanium Toothpick EDC Tool, Portable Reusable Metal Toothpicks Gifts for Women Men Girlfriend Boyfriend, Multicolor\nstore: SanThree\nfeatures: 【REAL TITANIUM】Colorful Titanium Toothpick holder made of high standard pure titanium, toothpick needles made from TC4 titanium alloy, Weight: 0.2oz.( 5.9g ). The ice crystal multicolor is fired at high temperature, NO plated. 【MULTI-FUNCTION】This high hardness titanium toothpick can be used as EDC Tool, camping fruit sign, clean gap slit, open phone tray and more. 【PORTABLE】This detachable metal toothpick come with key ring, mini size, easy to carry everywhere. 【REUSABLE】Unlimited usage titanium metal toothpick save more source, you will enjoy to use it. 【GIFTS CASE】Comes with SanThree metal protective case, warm gifts to the ones you care.\n\nid: I48490\ntitle: TYRON 4Pcs Slim Spring Tension Rod 18 to 28 Inches, 3/8 in. Diameter, Adjustable Skinny Thin Tension Curtain Rod No Drilling, Window Sash Tension Rods (White)\nstore: TYRON TYRON\nfeatures: 【Size Details】Rod diameter 3/8 in. (9mm), end cap diameter 1/2 in. (13mm), available length from 18 to 28 inches 【Slim Diameter】Slimmer rod diameter make it easier to get through the head of pocket curtains, and takes up less spaces. Suitable for light weight curtains or sheer curtains. Max. load 3 pounds 【Quality Material】The material of rods are seamless steel pipes, more durable and rust-proof, have longer service life 【Slanted Available】The transparent stopper end can be turned, counter clockwise rotation will gain full flexibility, allowing the rod to suitable for slightly slanted surfaces 【Special Application】Particularly suitable for thin-edge windows/door frames, and slightly slanted window sash, also can be used as partition bar, cabinet divider, book holder\n\nid: I22270\ntitle: Hemoton Sausage Stuffer Manual Sausage Maker Meat Stuffer Filler Hand Salami Maker Sausage Filling Tool Funnel Hand Tools 12.97X8.25X2.59 Inch\nstore: Hemoton\nfeatures: Meat Stuffer Filler Enjoy the delicious sausage while not worrying about cleaning. Sausage Stuffer is Durable and safe for you to use, will not break or deform easily. Hand sausage machine is Suitable for any kitchen, nice helper for people who love making sausage. Manual meat stuffer is Not only more cleaner than hand push, but also more save effort than traditional way. You can also apply the Sausage Stuffer to fill meat bags with ground beef, venison, pork, turkey, etc.\ndescription: Features - Color: Assorted Color..- Material: Stainless Steel, PP..- Size: About 33.00X21.00X6.60cm/12.97X8.25X2.59inch.. Package Including 1 x set of sausage stuffer\n\nid: I19855\ntitle: Koyal Wholesale 4.5-Inch Burnt Gold Glass Compote Bowl Pedestal Flower Bowl Centerpiece\nstore: Koyal Wholesale\nfeatures: Vintage Mercury Compote Bowl is made of high quality mercury glass with oxidized, burnt gold finish Measures: 4.5\" tall x 4.5\" opening. Mix and match sizes for an assorted look! Elegant vintage design and distressed gold finish will compliment any décor The compote bowl design is versatile and pairs well with; vintage décor, tea party décor, boho chic décor, hollywood glam décor, woodland party décor and more! Not food safe. Decoration purpose only\ndescription: SIZE: 4.5 inch Tall x 4.5 inch Diameter. The depth works well with floral foams for longer lasting centerpieces. STABLE BASE: The base is adorned with a lovely teardrop jewel edge. Create your floral centerpiece with confidence. Our glass pedestal vase securely holds an average sized floral arrangement. SHINY INNER LINING: Each Koyal Wholesale compote bowl vase features an oxidized, distressed finish. Our high quality foil liner is resistant to peeling. Works well with water. Hand wash with ...\n\nid: I25346\ntitle: Wilton Race Car Pretzel Mold\nstore: Wilton\nfeatures: Set includes 2 designs, 6 cavities Mold instructions included on package Made for melting chocolate or Wilton candy melts Mold is constructed of a flexible and reusable plastic Create great tasting treats for special occasion\ndescription: Easy to mold: position pretzel rod, add your favorite melted Candy Melts and refrigerate to set. 2 designs, 6 cavities. Mold instructions included on package.\n\nid: I05656\ntitle: Floating TV Stand Wall Mounted Entertainment Center, Modern TV Shelf Media Console Storage TV Cabinet Hutch Under TV Desk for TVUp to 65\", 55\"Entertainment Storage Shelf for Living Room (Walnut)\nstore: HOMBCK\nfeatures: 【Floating TV Shelf Fit A TV up to 65”】: The 55\" wall mounted entertainment center fits a TV up to 65”, personalized product design. This entertainment center easily complements any style of room or other furniture because of its simple modern design. The wall mounted entertainment center will add a touch of classiness and vitality to your bedroom, living room, media room, office, etc. This wall shelf is a functional as well as a decorative piece, essential for a home or office! 【70LBS Weight Capacity Media Console】: The media console storage has a weight capacity of 70lbs and also maintains a fashionable appearance with no lack of design sense. This floating entertainment center is constructed of eco-friendly MDF laminate, non-toxic. Constructed of E1 grade particle board, this floating ...\ndescription: Description: The wall mount floating shelf design doesn’t take much space, equipped with cable holes designed for hiding messy cables. The open space allows you to storage router, set-top box, DVD player, CDs, remote, projector, knickknack, cable box, game console, TV component and decorations. Keep your stuff neatly organized. Feature: - Floating design and freely set altitude - Unique modern personalized design entertainment center - Perfect to storage router, set-top box, DVD player, CDs, ...\n\nid: I21774\ntitle: Topadorn Christmas Ceramic Mug Travel Coffee Cup with Gift Box Ceramic Mugs With Lid 17oz. Red\nstore: Topadorn\nfeatures: Made from high-fired ceramic. Holds up to 17 ounces Easy to use and clean. Dishwasher safe. ceramic coffee mug for Mother's Day gift It is not only suitable for own use buy also a perfect gift for him or her Designed to be a multi-purpose container for hot coffee / tea or cold beverages Comes packaged in a drop resistance box. No questions asked and hassle free returns\ndescription: Product Name: 17oz Tall Ceramic Travel Mug with Sealed Lid and Handle Specifications: Dimension(W*D*H): Each Approx. 5.2*3.2*6.2 inch OverallCapacity:17ozMaterial: Ceramic Package Contents: -1 travel mug with Gift BoxThe unique designis Ceramic Coffee Cup Water Mug perfect for your home and kitchen.Made from high quality double heat-resistant ceramic.Keep your drink stylish with these unique coffee mugs. Dishwasher and microwave safe. Attention: Before first use, wash all parts with warm water. ...\n\nid: I07250\ntitle: SameTech Easy Kitchen Tool Stainless Steel Fruit Pineapple Peeler Corer Slicer Cutter\nstore: SameTech\nfeatures: Fast, high efficiency to peel, core and slice fresh pineapple in seconds. With unique detachable wedger and make ready-to-eat chunks of pineapple. Makes perfectly-shaped rings; preserves shell intact to use as a bowl. Ideal a tools for your pineapple. Create one slice at a time or cut up the whole fruit at once, keep fresh of the pineapple, retained the juice of the fruit. Made from durable, stylish stainless steel and plastic handle, easy to Clean, Dishwasher Safe.\n\nid: I03916\ntitle: Trudeau Stainless Steel Fondue Forks, Set of 6\nstore: Trudeau\nfeatures: Stainless-steel fork set Set includes 6 stainless-steel forks with stainless steel handles; a bright array of color adorn both ends of the handles Extended length 6 pieces total Gift box\ndescription: Hats off to a marvelous dinner. Trudeau does home entertaining right … right, with fondue. As the perfect party dish, fondue lets guests be their own personal chefs; it is delicious, healthy and fun any time of year. Meat, cheese or chocolate; party, dinner or holiday celebration—turn ordinary into extraordinary! Trudeau is known throughout the world for its high quality products and the Fondue Forks are no exception. This six piece set includes six stainless-steel forks with handles; a bit of ...\n\nid: I47188\ntitle: Glow in The Dark Throw Blanket for Kids, Soft Fleece Blanket for Couch Bed, Outdoor Fuzzy Blanket with Galaxy Planet Pattern, Birthday Gifts for Girls Boys and Toddler Blue 50x60 Inch\nstore: CAtoto\nfeatures: Design: glow in the dark throw blanket for kids all seasons, outdoor cozy flannel blankets, unique Galaxy star moon planet pattern blanket, soft plush throw blanket is a perfect gift for Christmas, Thanksgiving, New Year's, Birthdays, Valentine's Day. This kids throw blanket plush polyester and provides extra soft comfort for all toddlers, children, and adults. You can take the gamer blanket for living room when lying on the sofa, bed, couch or camping travel. It will be your kids favorite bed blankets to reach for on cozy nights or chilly mornings. This truly unique microfiber blanket has an amazing glow in the dark design that makes it perfect for the evening. The luminous blanket will illuminate in the dark and create a beautiful atmosphere in your bedroom. The cute throw blanket with ...\n\nid: I37981\ntitle: 13 Inch Wooden Spaghetti Spoon Pasta Serving Spoon Spaghetti Server Teak Wood Pasta Fork Ladle Spaghetti Spatula\nstore: Ayiaren\nfeatures: Food Grade Teak Material: Spaghetti Spoon with long polished wooden handle made of food grade teak that is BPA free. Scratch-Free, Non-Stick pasta spoon: Its very gentle on your pots and pans when cooking, so don't worry about scratching anything! Its lightweight and durable, and most importantly, won't impart or absorb flavours. Multifunction: This serves spaghetti and angel hair very well. The wide bowl shape allows you to use it as a slotted spoon in a pinch and would also work with other pasta shapes such as shells or macaroni. Comfortable Handle: It has an ergonomically designed handle and the tines are spread just the right amount apart to gather up your pasta. The 13\" long handle keeps you away from hot soup. 100% Customer Satisfactory Warranty: If you don' t absolutely love this ...\n\nid: I00967\ntitle: Professional Oval Silicone Roast Rack made of Food-Grade Silicone Roasting Rack, Nonstick Silicone Rack for Health food cooking, Pressure Cooker, Meat Roasting Rack Set of 2 pack\nstore: ZFJ\nfeatures: <p><strong>Material:</strong> Our Silicone Roasting rack is made of 100% safe Food-Grade silicone, BPA-free, Non-Toxic, Reusable, Odorless and Eco-friendly. Flexible and bendable helps easy cooking. Our silicone roasting rack does not rust or retain odors after cooking.</p> <p><strong>Uses:</strong> These Food-Grade Silicone works with literally any stainless-steel pan, ceramic baking dish, crockpot, cast iron, oven, and all kinds of bakeware for cooking food, bacon cooker, chicken, vegetable, roasting meat, fish, sausages, and lots more!</p> <p><strong>Advantages of Using Silicone Roasting Rack:</strong> Our Silicone Cooking Rack helps to elevate food above fat and liquid for healthier cooking, drains grease far into the pan away from food with open design allows air to circulate around ...\ndescription: Make Healthy Delicious Foods with Less Fat. Our Food grade silicone rack has revolutionized the way home chefs everywhere cook. With simplicity, smarts, and speed. Our top-selling premium pressure cooker helps you to cook incredibly delicious, highly nutritious meals and treats on your table, quickly and easily. Perfect for Cooking, Steaming, Cooling, Canning, Grilling. Works with: ✔Cast Iron Pot✔Air Fryer✔Toaster Oven✔Slow Cooker✔Pressure Cooker✔Canner ✔Ceramic Dish Use in Pressure Cooker: ...\n\nid: I29570\ntitle: Riyidecor Kids Baby Woodland Boho Shower Curtain for Bathroom Accessories 60Wx72H Inch Cartoon Cute Funny Forest Animals Colorful Flowers Rainbow Children Fabric Bathroom Decor 12 Pack Plastic Hooks\nstore: Riyidecor\nfeatures: 100% Polyester 【Material and Size】: Polyester waterproof fabric, 72 inches long x 60 inches wide. 【Design】: Cartoon woodland animals Theme , funny pattern, colorful. Cute and unique. 【What' s Included】: One shower curtain and 12-Pack plastic Shower Hooks. 【Function】: Waterproof, Eco-Friendly. 【Maintenance】: Machine washable in cold water, low tumble dry.\ndescription: Suitable for most modern bathroom. This durable waterproof shower curtain could bright up your room quickly. FEATURES: Material: 100% waterproof polyester Available size: 60Wx72H inches Gross weight: about 0.74lbs Colour: Colorful Packing information: 1 shower curtain, 12 plastic hooks Easy to install and care Waterproof and durable Washing Tips: 1.Machine washable 2.Wash cold by gentle cycle 3.Mild detergent needs to be used 4.Do not bleach 5.Can be cleaned with a quick rinse or wipe after a ...\n\nid: I38670\ntitle: J&B Goods Professional Automatic BBQ Meat Marinade Injector Gun Kit with Case, 2 oz Large Capacity Barrel and 4 Commercial Grade Marinade Needles.\nstore: J&B Goods\nfeatures: ✔︎ SUPERIOR QUALITY & TOUGHNESS- Quality construction materials and dishwasher safe. ✔︎ 5 FLOW SETTINGS - Deliver accurate and precise amounts of marinade every time by changing the knob setting. ✔︎ FLAVOR ENRICHMENT - Includes 4 stainless Steel Commercial Grade twist lock Needle Syringes. (1) 6 inch needle with 12 small holes for liquids (1) 6 inch needle with a large hole for injecting marinades with herbs, spices, garlic, ginger, etc. (1) 4 inch needle with 2 small holes for precision applications (1) 3 inch needle with 2 larger holes. ✔︎ MANEUVERABILITY & EFFECTIVENESS - Competition Hand held pistol grip and gun design allows easier use than traditional injectors. Regulates the flow of marinade or seasoning mix. ✔︎ ROBUST CARRYING CASE – For protecting and organizing all your injector ...\ndescription: Making flavorful, juicy and tender cuts of meat while gaining assurance, eliminating any guessing game, ensuring consistent results while enjoying the cooking process. Competition Style - Remarkable hand held pistol grip design allows for easier control. The 5 flow settings give you the ability to inject precise and defined amounts of marinade with every pull of the grip. Clear Cylinder - Performance tool allows visual aid with measurement markings injecting marinade, brine and broth producing ...\n\nid: I32986\ntitle: Efavormart Set of 60 Gold Mini Floating Rose Candle Ideal for Aromatherapy Weddings Party Favors Home Decoration Supplies\nstore: Efavormart.com\nfeatures: Candles measures 1\" diameter. Burn approx 1-2 hours. (varies depending on altitude, climate) Each order is for 60 candles. HIGH QUALITY: These floating candles are made from high-quality premium material. To make things swankier, we have designed it on the master of luster. Strong and sturdy, this elegantly shimmering piece comprises shiny material crafted with the utmost perfection. CAPTURES ATTENTION: These floating candles will add imperial shimmer and surreal sophistication to your events. Inspire your guests and invitees with these beautiful floating candles. The glimmering design will make them appear more tempting and delightful. CLASS AND ELEGANCE: Nothing can beat the unmatchable class and elegance exuded by these stunningly beautiful floating candles. With shiny clear premium ...\ndescription: Create a romantic ambience at your reception with rose floating candles. Use a clear glass bowl and add some of our petals for a romantic centerpiece. Candles measures 1\" diameter. Burn approx 1-2 hours. (varies depending on altitude, climate) Each order is for 60 candles. NOTE: Weather may affect conditions of the candles if left in extreme heat or when shipping to a hot state; please understand and take these factors into consideration when making your purchase decision.\n\nid: I11415\ntitle: I'll Feed All You Fckers Cutting Board, Bamboo Engraved Funny BBQ Birthday Wedding Holiday Gifts for Men Husbands Dads Grilling Gifts\nstore: Howogee\nfeatures: Funny BBQ cutting board: A funny cutting board to service the delicious ingredients when holding an outdoor BBQ activity in summer. The funny saying will make your grilling master friends laugh. Suitable cutting size: This wood cutting board measures 13¾'' length, 9'' width and 0.6'' thickness. Thick and heavy enough for steak cutting. Besides, there is a round circle for easy hanging. Premium material: Grilling board is cut from bamboo wood, then polished for a smooth surface and engraved with a funny saying. In addition to this, it's not stained or dyed. Grilling master gift: Engraved design of a spade and a fork, also saying of ' I'll feed all you fckers', the perfect gift for father's day, wedding, birthday, housewarming, Christmas to those grilling masters and BBQ lovers. Hope this ...\ndescription: funny cutting board\n\nid: I44404\ntitle: Indio 7 Day Glass Candle Uncrossing Protection from Evil - White\nstore: INDIO\ndescription: Embarking on a spiritual candle ritual requires clarity of intention and a desired outcome. Reflect on your goals, whether it's love, healing, abundance, or spiritual guidance. Write down clear intentions using positive and affirmative language, aligning your conscious and subconscious mind. Selecting the right ritual candle is vital, as each color symbolizes specific energies. White signifies purification and spiritual enlightenment, green represents abundance and growth, while red embodies ...\n\nid: I02074\ntitle: Disney Nightmare Before Christmas Meant To Be 2-Pack Reversible Pillowcase\nstore: Disney\nfeatures: Includes (2) Reversible Pillowcases Standard Pillowcase measures 20\" x 30\" Super soft microfiber makes sleeping comfy and fun Standard pillow case features unique front and reverse designs Easy care, machine washable polyester\n\nid: I23569\ntitle: Stainless Steel Bento Box Lunch Containers For Adults Leakproof 3 Compartment Metal Bento Lunch Box Food Container For Over 5 Years Old Kids (1400ml/47oz)\nstore: KYY\nfeatures: LEAK PROOF - With both the locking clip and removable silicone seal ring, the lid can completely prevent leakage, while the internal part isn’t totally leakproof. With this bento lunch box, if you put this food container on the backpack, or even accidentally drop it, the lid will not open and it will keep the food perfectly inside the lunch box. Safe, And Eco-Friendly Bento Lunch Box For Over 5 Years Old Kids.-Made with the highest quality 18/8 stainless steel and 100% food grade stainless steel. They are non-toxic and non-leaching , BPA-free, phthalates-free, PVC-free, vinyl-free and lead-free. You never need to worry about the quality of the product. Large Capacity Lunch Box-8.46 x 6.51 x 2.36 inches, 47oz/1400ml. This bento lunch box contains a big compartment and 2 smaller sections. ..."
+   }
+  ]
+ },
+ "output": {
+  "model": "gpt-4o-mini-2024-07-18",
+  "finish_reason": "stop",
+  "content": "{\"I21365\":{\"reviews\":[\"Love this toaster oven! It's super easy to use and the roll-top door is a game changer!\",\"I got this for my small kitchen, and it's perfect for toasting and baking. The door makes access easy and I love the style!\",\"Great little oven! Bakes pizza perfectly, fits 9-inch pies. My only issue is that it takes a bit longer than expected to heat up.\",\"I've had it for a few weeks now. The roll-top door is so convenient; I can see everything while it bakes. Makes great toast and reheats pizza well. Just wish it had better heat control. Overall, a solid buy!\",\"This is my new favorite kitchen gadget! I was skeptical about the roll-top door, but it actually makes all the difference. I can bake, broil, or toast without worrying about burning my fingers. It heats evenly and is easy to clean. Fits 4 slices perfectly. Highly recommend!\"]},\"I24953\":{\"reviews\":[\"Awesome storage boxes! They fit all my sneakers perfectly and stack easily.\",\"I love these shoe boxes! They are a great way to keep my closet organized and I can see all my shoes at a glance.\",\"These boxes are huge! I fit my size 13 sneakers without any issues. They stack nicely and look great too.\",\"These boxes are lightweight but sturdy. Perfect for organizing my shoe collection. Only thing is the doors can be a bit tricky to open after stacking. Still, they do the job well!\",\"I bought these to declutter my closet and I'm very happy with them! They hold my larger shoes with ease and are super clear so I can see all my favorites right away. The drop-front design is convenient for quick access. Great value for money, highly recommend!\"]},\"I05967\":{\"reviews\":[\"Great fryer for the price! I’ve fried chicken and fries without trouble.\",\"Got this as a renewed product and was surprised at its quality! Heats quickly, and the basket is easy to use.\",\"It’s compact, but holds enough for my family of four. Perfect for making quick nachos or wings. The viewing window is nice for checking on progress.\",\"I was a bit hesitant buying a renewed fryer, but this one is fantastic. Cooks evenly and the filter really cuts down on splatter. I’ve made chicken wings, fried veggies and they all taste great! Just make sure to monitor the temperature. Really pleased with the purchase!\",\"This fryer is a must-have if you love fried foods! I have used it for multiple recipes and the results have been consistent and tasty. The capacity is just right for small families, making it easy to prepare meals without too much hassle. The automating cleaning is great, but try to give it a thorough wash after use to keep it running smoothly!\"]},\"I04229\":{\"reviews\":[\"Very handy for ice cream bars! Kids love them.\",\"The sleeves fit perfectly and make eating ice cream mess-free. A lifesaver for my kids!\",\"These are great for summer parties. Keeps fingers clean and everyone loves the bright colors!\",\"I use these for more than just ice cream bars. They work well for popsicles too! They won't melt as fast and the kids can hold them easily. Come in a fun assortment of colors; they totally jazz up our summer snacks. Glad I bought them!\",\"These sleeves are awesome! I bought them for my kids during the summer and they’re a game changer. No more sticky fingers or melted mess everywhere. Plus they come in such cute colors! They've held up well, even after multiple washes. Definitely worth the buy, especially for birthday parties!\"]},\"I36584\":{\"reviews\":[\"This drying rack is a lifesaver for pasta lovers! Holds so much!\",\"Beautifully made! It’s sturdy and collapses for easy storage. Perfect for my fresh pasta.\",\"I’m so glad I bought this! During pasta nights, it becomes a kitchen centerpiece. It dries everything evenly, and it's easy to use with the wand included.\",\"I never thought I’d need a pasta drying rack until now. The multiple rods make drying long noodles a breeze, and it doesn’t take up much space in my kitchen! It’s stylish too, so it stays out on the counter. Love that it collapses for easy storage when I’m not using it. Highly recommend for any pasta enthusiast!\",\"Fantastic drying rack! This has made all the difference in my pasta-making. It allows ample space for drying and the rods fan out nicely. It's a sturdy construction, made from quality materials, and doesn’t wobble at all. I love how it enhances my cooking process and makes things so much easier. Plus, it looks really nice on my countertop!\"]},\"I22837\":{\"reviews\":[\"Perfect size for lasagna! Love this dish!\",\"I bought this for family dinners, and it’s been great! The lid fits well and doesn't warp in the oven.\",\"This casserole dish is awesome! It retains heat well and cleans easily too. I've used it for casseroles, roasts, and they're all cooked evenly.\",\"This is one of my favorite cookware pieces! The size is just perfect for a family-sized lasagna, and the lid is a nice touch. I’ve baked it in the oven multiple times with no staining or scratching, and it looks gorgeous enough to serve straight to the table. Highly recommend for anyone who loves cooking!\",\"I really love this casserole dish! It's not only beautiful but also highly functional; I’ve baked lasagna and roasted veggies in it and it performs excellently every time. The high-quality stoneware stands up to high temperatures and the lid ensures everything stays nice and moist. Easy to clean, and I love it goes from oven to table effortlessly. A real winner in my kitchen!\"]},\"I15468\":{\"reviews\":[\"Amazing glow-in-the-dark feature, my son loves it!\",\"The quality is better than expected! Great gift for birthdays.\",\"This blanket is super soft and my kids love how it glows at night!\",\"OMG, my son is obsessed with this blanket! The design is fun, and it really glows in the dark! I've washed it quite a few times now, and it’s held up great. It’s the perfect thickness for year-round use and keeps him cozy. I will definitely purchase more for gifts!\",\"This blanket is everything! I bought it for my young son who wasn't sleeping well in his own room, and the glow feature has made a huge difference. He now thinks the stars are watching over him and has been sleeping through the night! It’s a good quality blanket that is soft and comfy too. Highly recommend for any little ones—definitely a bedtime game changer!\"]},\"I26932\":{\"reviews\":[\"Perfect base for my indoor plants! Looks great!\",\"Nice and sturdy! I love how it elevates my flower pots!\",\"This stand is just what I needed for my collection of jars. It’s beautifully made from rosewood and has a smooth finish. Displays really well and fits nicely in my living room!\",\"A great addition to my decor! It's stylish, well-crafted, and fits various size pots. Love the rich color of the rosewood! I use it for a small plant and it looks gorgeous! It does not wobble and holds the weight perfectly. A must-have for anyone wanting to display their plants more elegantly!\",\"Really beautiful piece! The craftsmanship is evident, smooth edges and solid construction makes it ideal for my favorite plants. I love how it adds character to my shelf. The rosewood finish complements my decor superbly. I can see it working seamlessly in various settings; a beautiful way to display my special pots. Highly recommend!\"]},\"I07435\":{\"reviews\":[\"Great crystals! Just what I needed for my collection!\",\"These stones are beautiful! Love the natural look and feel.\",\"Remarkable quality! I use them for jewelry making and they are absolutely stunning. A true must-have for crystal lovers!\",\"I’m really happy with this purchase! Each stone has a unique character and they all look fantastic in my display. They’re a great weight and the color is vibrant and natural. I’ve collected a few from this brand and they never disappoint. Perfect for crafts or just keep them around for good vibes!\",\"Wonderful assortment of unique stones! I love their natural imperfections and the size is perfect for what I need. I display them on my desk and they truly enhance the aesthetics of my workspace. The velvet bag they come in is a nice touch too. Overall, fantastic purchase and highly recommend for anyone into crystals or home decor!\"]},\"I07527\":{\"reviews\":[\"Fried chicken comes out perfect every time! Love this air fryer!\",\"I got a renewed model and it works like brand new. So easy to use!\",\"I was impressed with this fryer. It cooks multiple meals evenly and is easy to clean.\",\"I cook everything in this! From rotisserie chicken to crispy fries, all have turned out excellent. The unit is spacious enough for family meals. The only drawback is that the manual is a bit unclear, but it’s easy to get the hang of. Very happy with my purchase!\",\"This air fryer has changed my cooking game! Not only does it save time, but the results are better than I expected—crispy, tasty meals with less oil. I adore the multiple cooking functions too, making it versatile. The size fits well on my countertop without taking up too much space, and it’s easy to clean post-cooking. Overall, a fantastic investment!\"]},\"I15315\":{\"reviews\":[\"Great product! Makes delicious black garlic!\",\"Easy to use and works as advertised. Would recommend to anyone!\",\"I've made black garlic a few times now, and the flavor is incredible! Just keep an eye on your timing.\",\"This machine has simplified the process for making black garlic at home. It’s easy to set up and clean, and the results are delicious. I did find that the times are a bit tricky; the taste varies depending on how long I let it ferment. But overall, my family loves the black garlic!\",\"I'm thoroughly impressed with this fermenter. The uniform heat throughout the cooking process ensures perfect results every time. With adjustable timing, I can tailor each batch to my liking. Plus, clean-up is a breeze with its smart design. I can't believe I was making black garlic without this handy tool before. Highly recommended for anyone who loves unique flavors in their cooking!\"]},\"I22805\":{\"reviews\":[\"Great blanket for kids! Super soft!\",\"Perfect for my 5-year-old! She loves using it at bedtime!\",\"The design is adorable and my daughter loves the weight; she sleeps so much better with it!\",\"My child has always been a restless sleeper, but since using this blanket, he's sleeping more soundly. The weight is just right and it's incredibly soft! I'm so happy with this purchase and it's also machine washable. Definitely a great investment in his sleep!\",\"This weighted blanket has been a dream come true for bedtime in our home. My son snuggles under it every night and it seems to help him fall asleep faster. The fabric is high-quality and the weight distribution is perfect. The minky fabric on one side is luxuriously soft. It’s also stylish, so we don’t mind having it out in our living room. Highly recommend!\"]},\"I12450\":{\"reviews\":[\"Simple to use and does the job! Very happy with the outcome!\",\"This tumbler makes case cleaning easy and quick!\",\"I was skeptical about a tumbler, but this one really works!\",\"I've used this tumbler for cleaning my brass cases and it performs amazing. The separation feature is genius; I no longer have to deal with messy media cleanup. It cleans efficiently and saves me a ton of time! Overall, a must-have for reloaders!\",\"Absolutely love this tumbler! It has streamlined my case cleaning process significantly. The auto-flo feature does an excellent job of separating the cases from the media. It's compact enough to store but has a decent capacity for my needs. I have noticed my cases come out cleaner than ever. Highly recommend for gun enthusiasts looking to save time and hassle!\"]},\"I33996\":{\"reviews\":[\"This unicorn skull looks fantastic on my shelf! Great conversation starter.\",\"It's a unique decor piece! I love it, but it was smaller than expected.\",\"High-quality design! It's a great addition to my collection!\",\"What an amazing piece! I was surprised at the detail and quality of this unicorn skull. It looks stunning displayed in my living room; everyone who sees it comments on its beauty. It’s a bit heavier than I expected, but that adds to its quality. A must-have for collectors or anyone who enjoys unique decor!\",\"This unicorn skull statue is beautifully crafted and a perfect addition to my collection. The craftsmanship is absolutely stunning, and it serves as a great conversation starter at gatherings! The finish is polished and the dimensions are just right for showcasing on my bookshelf. I was amazed by the detail in the design. I highly recommend it for anyone looking for unique decor!\"]},\"I24143\":{\"reviews\":[\"Easy to assemble, sturdy and affordable!\",\"Perfect support for my mattress!\",\"This foundation has made my mattress feel so much better! Comfortable!\",\"I bought this to replace an old foundation, and it has exceeded my expectations. Relatively easy to assemble even alone, and it provides great support for my mattress. No noise at all! I’m really pleased with the quality. Definitely a good investment for upgrading bedding!\",\"This foundation is fantastic! Easy to set up, fits well in my bedroom, and supports my memory foam mattress perfectly. It's strong and sturdy, no creaks or wobbles! I’ve also noticed my mattress feels more comfortable since switching it. Highly recommend this foundation for anyone looking for support without sacrificing style!\"]},\"I03104\":{\"reviews\":[\"This donut mold is fun and easy to clean!\",\"Awesome pan! Donuts come out perfect!\",\"Perfect for weekend baking! Love how easy it is to use!\",\"I used this pan for making homemade donuts and I have to say, it’s fantastic! It’s non-stick and the design is easy to work with. Cleanup was a breeze! I would highly recommend this to anyone who enjoys baking and wants to try their hand at crafting donuts without hassle!\",\"Simply amazing! This silicone donut mold has opened up a world of possibilities for our Sunday baking sessions. The donuts pop out without any sticking, and it cleans up so easily! The size is perfect for a family treat, and I love getting creative with flavors and toppings. It’s great quality—must-have for every baking enthusiast!\"]},\"I39013\":{\"reviews\":[\"Cute tray, perfect for snacks! Love the colors!\",\"Great for serving at parties!\",\"I use mine for organizing small items too!\",\"This little tray is such a great addition to my kitchen. I initially bought it for serving snacks, but now I use it for everything! The design is nice and it's just the right size for holding various items. It's held up well after several washes, too! Definitely recommend it for anyone looking for versatile kitchen ware!\",\"This melamine tray is fantastic! It serves as a perfect snack or meal tray for parties. I really like the colors and how durable it is! It’s easy to clean, dishwasher safe, and it’s lightweight yet sturdy. Perfect for both indoor and outdoor use! I’m very pleased with the quality and price!\"]},\"I34999\":{\"reviews\":[\"Cool little toothpick! Very handy!\",\"I got one for my keyring, really useful!\",\"Perfect for camping trips! It’s lightweight and easy to carry.\",\"I bought this titanium toothpick for everyday use, and it’s been amazing! The craftsmanship is solid and it fits perfectly on my keychain. I've used it for a number of different things, from food to cleaning gaps in my tech. I’m really impressed with how durable it feels!\",\"This titanium toothpick is a fantastic EDC tool! Lightweight yet strong, it’s versatile enough for various uses. It’s great for keeping my teeth clean on the go, and the fact that it's reusable is a big plus. I gifted one to my friend and they loved it too! Great purchase all around!\"]},\"I48490\":{\"reviews\":[\"These tension rods are exactly what I needed!\",\"They hold my curtains up nicely! Very pleased!\",\"Easy to install, works just as described.\",\"Great quality rods! I used them for my kitchen curtains and they fit perfectly. The adjustable feature is convenient, and I love that they don't require drilling. They support the lightweight curtains well and look nice. I recommend these to anyone looking for a hassle-free solution!\",\"These tension rods exceeded my expectations! They are sturdy enough to hold up my curtains without sagging. The installation was a breeze, and they look sleek in my windows. I appreciate the flexibility in sizing, making them great for any window. I might buy another set for my bedroom!\"]},\"I22270\":{\"reviews\":[\"This sausage stuffer is so efficient!\",\"Easy to clean, does its job well!\",\"Perfect size for home use! Makes sausage-making fun!\",\"I’ve used this stuffer a couple of times now, and I’m impressed! It makes the process so much easier than I expected. It's made of solid materials and holds up well while stuffing. The handle turns smoothly, and it’s very easy to clean afterward, making the whole experience enjoyable!\",\"This has been a game changer for my homemade sausage! The construction is solid, and it works efficiently. I love that it requires minimal cleaning afterward. It has become a regular tool in my kitchen and I can't recommend it enough for anyone looking to make sausage at home. Durable and user-friendly!\"]},\"I19855\":{\"reviews\":[\"I love this compote bowl! It’s gorgeous!\",\"Perfect for home decor! Love it!\",\"Beautiful color and good quality!\",\"I bought this bowl for my flower arrangements, and it adds just the right touch! The quality is great, and the vintage look fits perfectly with my decor. I’ve received so many compliments! Just be aware it’s not for food use; perfect as a decorative piece nonetheless!\",\"Absolutely love this burnt gold glass bowl! It's beautifully designed and adds an elegant touch to my decorations. I use it as a centerpiece and it stands out perfectly. Just make sure you handle it with care, as glass can be a bit delicate. It’s truly stunning and a worthy investment for home decor enthusiasts!\"]},\"I25346\":{\"reviews\":[\"Really cute mold! Kids love it!\",\"Great quality for the price, my kids have so much fun!\",\"Easy to use and clean. Would buy again!\",\"I picked up this mold for a bake sale, and it was a hit! The design is super cute and easy to work with. I love that the plastic is flexible, making it easy to pop the pretzels out once set. Cleanup is a breeze too. My kids want to make more treats now! Highly recommend for anyone looking to make fun, themed snacks!\",\"Such a fun addition to our baking collection! This mold is easy to use; the pretzels came out perfectly shaped every time. The instructions on the packaging are clear, and the kids enjoy making unique treats for parties. Definitely worth the price and always gets smiles at gatherings!\"]},\"I05656\":{\"reviews\":[\"Great TV stand! It fits everything I need!\",\"Beautiful design and easy to install! Love it!\",\"Perfect for my small space! Looks great! And functional!\",\"This floating shelf is exactly what I needed for my apartment! It gives my living space a modern look and is sturdy enough to support my TV. I love the cable management holes—keeps everything looking neat and tidy! It's easy to mount and can hold all my media devices. I'd definitely recommend this to anyone!\",\"Wonderful TV stand! It frees up my living space and adds a modern touch to my decor. The design is sleek and the white color complements my furniture perfectly. It’s very sturdy and holds my TV and gaming consoles beautifully. Plus, I love that it helps hide away cables! Definitely a great purchase for my living room makeover!\"]},\"I21774\":{\"reviews\":[\"Super cute mug! I love the design!\",\"Perfect size for my coffee! Great gift!\",\"Love that it comes in a gift box!\",\"Absolutely adorable travel mug that I've been using for my coffee! It keeps my beverages warm and is just the right size for daily use. The gift box it comes with makes it perfect for giving! I’ve washed it several times and it still looks brand new. Very happy with this purchase, highly recommend for anyone!\",\"This mug is beautiful! I use it every day for my coffee or tea on my way to work, and it maintains the temperature well. The design is eye-catching and it's very practical! Having a lid is a big plus. Plus, it was a nice surprise that it came in a gift-ready box. Would make a lovely gift for anyone!\"]},\"I07250\":{\"reviews\":[\"Really easy to use! Pineapple slices are perfect!\",\"Such a neat tool! Makes pineapple prep a breeze!\",\"Perfect kitchen gadget! Love it!\",\"I'm so happy I bought this tool! It's made cutting pineapple a breeze. I can get perfectly shaped slices without a mess. The quality feels good, and it’s easy to clean up after use. It’s also comfortable to hold, making the whole process nice and easy. Definitely a must-have for pineapple lovers!\",\"This pineapple peeler has transformed how I prepare pineapples! It's quick and efficient, producing beautiful rings while keeping the pineapple intact. I've used others before, but this one is by far the easiest to use. Cleaning it is simple too! If you love pineapples, you need this in your kitchen!\"]},\"I03916\":{\"reviews\":[\"These fondue forks are nice! Colorful and sturdy!\",\"Great addition to my fondue set—easy to use!\",\"Good quality. The length is perfect!\",\"I love these fondue forks! They are just the right length, making it easy to use at parties. The colorful handles add a fun touch, adding to the overall experience. They are sturdy and have held up well during multiple fondue nights without any breakage. I don’t think I could go back to regular forks after using these!\",\"These forks are perfect for fondue nights! They are a good length and durable. The colors make it fun, especially when entertaining guests. I appreciate that they come in a set of six; we never have to fight over a fork! Cleaning is easy too. Highly recommend if you're into fondue!\"]},\"I47188\":{\"reviews\":[\"Love this blanket! It's super soft and warm!\",\"I got this for my niece. She loves it!\",\"Perfect for bedtime! The glow feature is awesome!\",\"This glow-in-the-dark blanket is absolutely wonderful! My child is obsessed with it. Not only is it soft and cozy, but the stars really do glow brightly, making bedtime a lot less scary for him. He asks for the blanket every night! It’s also easy to wash and maintain. Highly recommend for kids!\",\"This blanket is amazing! It's soft, keeps kids warm, and the glowing stars are a real hit! My son loves falling asleep under it. It’s a great size and washes well. It’s become his favorite blanket for both bedtime and movie nights. I’m so glad I decided to purchase this, and I might get one for my daughter too!\"]},\"I37981\":{\"reviews\":[\"Very nice pasta spoon! Works great!\",\"It's sturdy and easy to use!\",\"Perfect size for cooking! Love this utensil!\",\"I’m really impressed with this wooden spaghetti spoon! It’s lightweight and makes serving pasta a breeze. The design fits well in my hand, allowing for easy maneuvering. It doesn’t scratch up my pots either, which is a huge plus. I’ve used it multiple times, and it seems very durable. Definitely my go-to for pasta nights!\",\"This spaghetti fork is fantastic! It serves pasta perfectly without scratching my non-stick pans. The teak wood has a lovely finish, and it feels great in your hand. I've used it for various types of pasta and it works wonderfully every time. Clean-up is easy and it’s holding up beautifully. A great kitchen tool!\"]},\"I00967\":{\"reviews\":[\"Great product! Very useful for roasting!\",\"Easy to use and clean!\",\"Works well with my pressure cooker!\",\"I really love these silicone roasting racks! They elevate my food and allow for healthier cooking, and they fit nicely in my baking dishes. The cleanup is easy, and I appreciate that they are BPA-free! I’ve roasted vegetables and even chicken, and they come out great every time! Highly recommend for anyone looking to cook healthier!\",\"Fantastic roasting racks! They're easy to store and can be used with different cookware. They allow for air circulation around the food, which is perfect for roasting. I’ve used them multiple times now, and I don’t see any signs of wear and tear. They also do not hold smells after use. Big thumbs up!\"]},\"I29570\":{\"reviews\":[\"Super cute shower curtain!\",\"Great design for kids! Really brightens up the bathroom!\",\"Durable and easy to clean fabric!\",\"I absolutely love this shower curtain! The cartoon woodland animals are adorable, and it's perfect for my child’s bathroom. It's made from durable material and wipes clean easily. It came with hooks which made installation a breeze. Plus, the colors are vibrant and inviting! Definitely worth the price!\",\"This shower curtain is such a fun addition to my kids' bathroom! The design is colorful and cheerful, bringing their favorite forest animals to life. It’s nice to see a product that is durable and waterproof. The bonus of included hooks was a great touch and made hanging it super easy. I’d highly recommend it for families!\"]},\"I38670\":{\"reviews\":[\"Awesome marinade injector! Works perfectly!\",\"Great for cooking, very durable!\",\"Makes injecting meat so much easier!\",\"This marinade injector has been a fantastic tool for me! It’s solidly built and the flow settings are very convenient. I can inject marinades and keep the flavor locked in for my meats effortlessly. Cleanup is simple because it comes apart for easy washing. Definitely a game-changer for backyard barbecues or holiday feasts!\",\"I’m thoroughly impressed by this marinade injector kit! The multiple needle options provide versatility, and the grip is comfortable for extended use. I was able to evenly distribute the marinade into a whole chicken, and it was the juiciest one I’ve ever cooked. The included case is also great for storing everything together neatly. Highly recommend for cooking enthusiasts!\"]},\"I32986\":{\"reviews\":[\"Cute candles for parties!\",\"Love the floating design! They look amazing!\",\"Perfect for creating ambience!\",\"These floating candles are the perfect addition to any occasion. I used them for my daughter's birthday party and they added a lovely touch to the decor. Their burn time is decent, and the quality looks great. Plus, they look stunning floating in water with flowers! I can’t wait to use them at my next gathering!\",\"Wow, what great little candles! They burn beautifully and create such a romantic atmosphere. I used these for a dinner party, and everyone commented on how lovely they looked. They really offer a beautiful flair to any table setting. I'm thrilled with this purchase and will order more for future events!\"]},\"I11415\":{\"reviews\":[\"Very funny cutting board! Love it!\",\"Perfect for BBQs, great gift!\",\"High-quality and durable!\",\"This cutting board is hilarious! I bought it as a gag gift for a friend and he loved it! The quality of the bamboo is impressive, and it has held up well during use. I’ve even used it for cutting; it’s sturdy and attractive enough to leave out on the counter. Definitely a fun gift for any BBQ lover!\",\"This is not only a funny cutting board, but it's also practical. The design is etched and it's made from quality bamboo! I’ve used it multiple times, and it has no stains or scratches. It's the perfect size and looks great in my kitchen. Highly recommend as a fun gift or personal item!\"]},\"I44404\":{\"reviews\":[\"I feel protected with this candle! Soothing!\",\"Great for spiritual rituals!\",\"High quality and effective!\",\"The uncrossing candle has been a part of my spiritual practices for a while now. I really appreciate the intention behind each candle, it feels meaningful. The quality is really nice, it burns evenly and gives off a calming atmosphere, perfect for rituals. I find that it helps to focus my energies, creating a peaceful setting. Definitely a staple in my home now!\",\"I’m really impressed with the Uncrossing candle! When I use it, I feel a sense of clarity and lightness in my space. It burns beautifully and the fragrance is nice—not overpowering, just calming. I recommend it to anyone looking for deeper spiritual work or quiet contemplation. A solid addition to my altar!\"]},\"I02074\":{\"reviews\":[\"Super soft pillowcases, love them!\",\"The perfect touch for my bedroom!\",\"Fun designs, kids love them!\",\"I’m really pleased with these pillowcases! They fit my pillows perfectly and I adore how soft they are. The designs are fun and my kids love them too! They wash well without fading, which is a huge plus. I might purchase more for the guest room!\",\"These pillowcases are fantastic! They’re soft and silky feeling, which is great for a good night’s sleep. Plus, the designs are perfect for fans of the movie! I’ve already ordered a second set because they look amazing, even after multiple washes. Highly recommend!\"]},\"I23569\":{\"reviews\":[\"Great bento box! Keeps food fresh!\",\"Happy with this lunch container!\",\"Perfect for school kids!\",\"I’m really satisfied with this bento box! It’s sturdy and leak-proof, exactly what I needed for meal prep. I love how it separates foods, so nothing gets soggy. I’ve packed everything from salads to sandwiches, and it maintains freshness beautifully. It’s also very easy to clean, which is a big plus. Highly recommend for lunches!\",\"This lunch box is exactly what I needed! It keeps my lunches organized and fresh, and the leak-proof design gives me peace of mind. The size is perfect for packing a balanced meal, fitting nicely in my bag. I’ve used it daily, and after weeks of use, it's held up beautifully. I’m planning to buy another one to gift!\"]}}",
+  "usage": {
+   "completion_tokens": 6292,
+   "prompt_tokens": 9740,
+   "total_tokens": 16032,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": 0,
+    "audio_tokens": 0,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": 0,
+    "text_tokens": null
+   },
+   "prompt_tokens_details": {
+    "audio_tokens": 0,
+    "cache_write_tokens": null,
+    "cached_tokens": 0,
+    "image_tokens": null,
+    "text_tokens": null
+   }
+  }
+ },
+ "error": null,
+ "response_time": "2026-12-01T21:39:22+00:00"
+}

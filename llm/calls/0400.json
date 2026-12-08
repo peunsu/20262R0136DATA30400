@@ -1,0 +1,640 @@
+{
+ "call": 400,
+ "tag": "synth:all:v4",
+ "model": "gpt-4o-mini",
+ "params": {
+  "temperature": 1.0,
+  "seed": 42,
+  "max_completion_tokens": 16000,
+  "response_format": {
+   "type": "json_schema",
+   "json_schema": {
+    "name": "product_reviews",
+    "strict": true,
+    "schema": {
+     "type": "object",
+     "properties": {
+      "I18934": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I44514": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I19215": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I30555": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I21470": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I15149": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I15426": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I40422": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I11220": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I16985": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I14601": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I03265": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I11364": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I47657": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I43625": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I04424": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I40881": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I36427": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I08346": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I07985": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I22944": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I19315": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I09354": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I46346": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I22542": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I16049": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I40874": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I46583": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I32311": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I01771": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I08477": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I05897": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I42521": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I32237": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I09831": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I08650": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      }
+     },
+     "required": [
+      "I18934",
+      "I44514",
+      "I19215",
+      "I30555",
+      "I21470",
+      "I15149",
+      "I15426",
+      "I40422",
+      "I11220",
+      "I16985",
+      "I14601",
+      "I03265",
+      "I11364",
+      "I47657",
+      "I43625",
+      "I04424",
+      "I40881",
+      "I36427",
+      "I08346",
+      "I07985",
+      "I22944",
+      "I19315",
+      "I09354",
+      "I46346",
+      "I22542",
+      "I16049",
+      "I40874",
+      "I46583",
+      "I32311",
+      "I01771",
+      "I08477",
+      "I05897",
+      "I42521",
+      "I32237",
+      "I09831",
+      "I08650"
+     ],
+     "additionalProperties": false
+    }
+   }
+  }
+ },
+ "request_time": "2026-12-01T21:45:00+00:00",
+ "input": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You are helping build a product search engine. For every product in the user message, write five customer reviews that five different buyers could plausibly post on a shopping site after buying and using the product.\n\nHow to write the reviews:\n- Write like ordinary shoppers: first person, casual, sometimes imperfect grammar or small typos.\n- Mix lengths like real reviews: for each product, one short review of 10 to 25 words, three reviews of 35 to 60 words, and one longer review of 70 to 110 words.\n- Vary ratings and viewpoints: most buyers are satisfied, some are mixed, a few are negative.\n- Describe the experience: why they bought it, how they use it, what worked or did not, size, fit, quality, durability, ease of use, value, or how it compared with expectations, whichever fits the product. Real reviews also contain side remarks (delivery, a gift, the old one it replaced, family members using it); include some.\n- Most reviews mention a concrete detail of the product in the buyer's own words; some stay vague. Do not copy marketing text and do not repeat the product title.\n- The five reviews must differ from each other in content and wording.\n- Give every product the same care, from the first to the last.\n\nOutput a JSON object that maps every product id to {\"reviews\": [five review strings]}."
+   },
+   {
+    "role": "user",
+    "content": "Products (36):\n\nid: I18934\ntitle: Amazon Brand – Pinzon Signature Cotton Heavyweight Velvet Flannel Sheet Set - California King, Cream\nstore: Pinzon\nfeatures: 100% Cotton Imported Made in Portugal; California King set includes flat sheet, fitted sheet, and 2 king-size pillowcases Velvet flannel provides luxurious softness in a breathable weave Double-napped finish on both sides has an ultra velvety feel; 190 gram flannel weight Designed with a 4-inch hem on flat sheet and pillowcases; machine washable and dryable Fitted sheet measures 72 x 84 inches and fits mattresses up to 17 inches thick, flat sheet measures 105 x 105 inches, and pillowcases measure 20 x 41 inches Made in OEKO-TEX Standard 100 factory, an independent certification system that ensures textiles meet high safety and environmental standards.\ndescription: An Amazon Brand.\n\nid: I44514\ntitle: Luxspire Bathroom Decor Box, 1 Pack Farmhouse Wooden Toilet Paper Tissue Holder Storage Tray with Funny Sayings, Toilet Tank Topper Organizer, Rustic Bathroom Signs Decorer - White\nstore: Luxspire\nfeatures: Solid Wood PREMIUM QUALITY - Made of strong and thick solid wood, with farmhouse style and durable to use. Due to the craftsmanship, the textures or knot holes of the box you bought may be different from the picture, each box is unique. EXQUISITE DECOR BOX - This wooden bathroom decor box can hold toilet paper, perfume, handkerchief and some decoration. This perfectly designed bathroom box can decorate your bathroom while playing a storage role. FITS ALL STANDARD TOILETS - The Bathroom Decor Box size is: 13.78\" x 6.3\" x 3.94\" , just the right size to fit on most standard toilet tanks. You can place multiple rolls of paper and other items. Use this vintage organizer box to avoid clutter and keep your home tidy and beauty. MULTI-PURPOSE USE - The Storage box is suitable for bathroom, ...\n\nid: I19215\ntitle: Vintage Cookie Jars – Vintage Cookie Tins for Cookie Counter – White Design – Cookies Holder with Funny Quote – Cookie Jars for Kitchen Counter Set – 2 pieces Cookie Jar Set\nstore: Dellar\nfeatures: PRACTICAL KITCHEN ACCESSORY: Maintain the freshness and flavor of your sweet cookies with our vintage cookie tins! This amazing set allows you to store freshly baked cookies to keep their flavor and taste, so everyone in your family can enjoy their sweetness. VINTAGE DESIGN: Our pair of cookie jars has a beautiful, vintage design that will blend perfectly in your home décor! The design will send you directly to the childhood memories when your grandma used to make those delicious cookies that smelled from blocks away. EASY TO OPEN: The cookies holder set can be easily opened just by lifting the lid. In this way you can grab a cookie anytime you crave something sweet. The lid maintains good protection for the cookies, keeping them fresh and flavorful. DURABLE CONSTRUCTION: The vintage ...\ndescription: When it comes to our customer’s satisfaction, there’s no room for compromise. That’s why we work only with top quality materials, verified suppliers, and reliable partners, which are guaranteed to deliver to our high expectations. If for some reason you’re not entirely pleased with your purchase, our customer care department has got you covered! Why is this product for you? Our beautiful set of cookie jars is the ideal accessory for every kitchen! Our practical set allows you to keep your ...\n\nid: I30555\ntitle: Vacuum Belt Sanitaire by Eureka\nstore: EUREKA\nfeatures: Replacement belt for all Eureka upright Victory series of vacuums\ndescription: Replacement belt for all Eureka upright Victory series of vacuums\n\nid: I21470\ntitle: BAMFOX 2-Tier Shoe Rack,Bamboo Stackable Shoe Storage Organizer Unit ,27.2\"x11\"x13.2\" in Natural Color\nstore: BAMFOX\nfeatures: HIGH QUALITY MATERIAL:This shoe rack is made of high quality bamboo materials，easy to install and clean and it can be used indoor as well as outdoor on the balcony. Please avoid intensive solar radiation and prevent it from rain. DIY SHOE RACK ORGANIZER :DIY to meet diverstifying demand-Order 1 to Install a 2-tier shoe rack,or buy two sets to STACK a 4-tier shoe rack. 1 set of 2-tier shoe rack can easy split into small part and carry to anywhere. QUALITY ASSURANCE:Through the quality inspection of our factory, each slat is very fixedly connected, completely strong, and the movable slats are also very suitable for its groove, ensuring the stability during installation. IDEAL ORGANIZATIN : This rack uses any limited space for your needs, from shoes,books, photo frames and DVDs, to vases, ...\ndescription: BAMFOX Shoe Rack The stylish and decorative shoe rack with two-tier from BAMFOX has flexibility and stability which can be used as well to put on shoes. The measurement of the shoe rack is 27.2 x11 x13.2inch and is a space-saving alternative to shoe cupboards. The rack provides enough space for shoes and it can be used indoor as well as outdoor on the balcony. Please avoid intensive solar radiation and prevent it from rain. Features -SPACE SAVING SHOE ORGANIZER- This home-complete Shoe Rack ...\n\nid: I15149\ntitle: Xeternity-Made High Speed 700g Electric Grain Mill Grinder Powder Machine Spice Herb Grinder 2500W 70-300 Mesh 36000RPM Stainless Steel Commercial Grade for Kitchen Herb Spice Pepper Coffee (700g)\nstore: Xeternity-Made\nfeatures: The grain grinder made of food-grade stainless steel, tough and durable,Metal motor blade: wear resistance, ensure the stability and safety of the motor for a long time Mill Powder Machine is buckle structure, good sealing, high security,High power and high grinding speed, let the machine more efficient than the traditional motor models; Electric grain grinder motor speed:36000(r/min).Capacity: 700g,Motor Power:2500W,Operation time：5mins.Interval time：10mins Do not clean the machine with water, you can clean the machine by cloth or brush.During using, do not open the upper cover or put your hands. The machine adopts ultra high-speed motor, can quickly smash all kinds of dehydrated food, rice, corn, sesame, soybean, fish feed, pepper, medicine (such as ganoderma, licorice, tianqi, pearl ...\ndescription: Specification: Voltage: 110V Rated Power:2500W Frequency: 60Hz Rotary speed of motor: 36000 r/min Working time: 5 minutes Interval time: 10 minutes Capacity: 700g(1.54lbs) Crushed Level:superfine mill Application: The grinder can deal with wide-range different sorts of materials, such as grains?Hide gelatin ? milk vetch? E-gelation, olibanum, root of membranous milk vetch? pseudo-ginseng?sea horse?seed of Chinese dodder?glossy ganoderma?licorice, peral and ect. Advantage : Stainless steel one ...\n\nid: I15426\ntitle: Zwilling J.A. Henckels 26-Slot Bamboo Swivel Knife Block\nstore: ZWILLING\nfeatures: Swivel block allows position and use from all angles Solid Wood Construction is durable and provides appropriate \"give\" on contact with knife edge Compact size for ease of storage Embedded TWIN logo is the sign of quality for all kitchen products Smooth surface\ndescription: 26 slots including space for eight steak knives, shears, and a steel. Swivel base for easy access.\n\nid: I40422\ntitle: 3-00-06644- Replacement HARMAN Fireplace Flame Guide Advance, Absolute 63, Allure 50\nstore: Harman\nfeatures: Fits Models: ~ Absolute 63 ~ Allure 50 ~ Advance – All Years Part Numbers: 3-00-06644 Genuine Harman OEM Replacement Part Designed specifically for the Harman Advance Model – Fits all years of manufacturer\ndescription: HARMAN FLAME GUIDE Fits Models: ~ ADVANCE (All Years) Part Numbers: ~ 3-00-06644 Specs: ~ Burn Pot / Fire Pot Top Flame Guide ~ Genuine Harman OEM Replacement Part ~ Highest Quality Cast Iron Designed specifically for the Harman Advance Model – Fits all years of manufacturer\n\nid: I11220\ntitle: Hemmed Cheesecloth Grade 90, 96 SQ Feet(10 Sq. Yard), 4 pieces 59 x 59 Inch Unbleached Pure Cotton Cheese Cloth, Perfect for Straining, Filtering, Canning, Covering, Polishing and Decoration\nstore: Dynta\nfeatures: Perfect Size: Our large size cheesecloth allows you to use it freely. You can cut it and use it as a filter or just or use the whole cheese cloth as a Halloween decoration! Believe me, with the large size, you will get its biggest value Perfect Quality: Our cheese cloth is made from Grade 90 unbleached pure cotton, the silk threads are much tighter than Grade 50, it has 44 x 36 thread/ inch, which can filter out tiny particles. Excellent quality laid the foundation for its working greatly Versatility: You can use our cheese cloth to make a variety of foods, such as straining milk, juice, jelly, or filtering brewing coffee, honey and bees wax. It can also be used to canning, squeezing, decoration and polishing! Not Shed Lint: Our cheesecloth has hemmed design, and we will never use ...\ndescription: Size : 59 Inch x 59 Inch Total Size :96 SQ Feet Quantity : 4 pieces Density : 44 x 36 thread/ inch Little Tips : Since our high quality cheesecloth is unbleached, there may be some black spots on it. Please don't worry, that’s cotton shell rather than dirt. Please boil the cloth with water in a pot before using it\n\nid: I16985\ntitle: Enajucy K Cup Coffee Pod Basket - Wire Mug Shape Coffee Pods Holder - Capsule Pod, Fruit, Snacks Storage Organizer for Counter Coffee Table Bar Black (Cup shape)\nstore: Enajucy\nfeatures: Made of high-quality heavy duty sturdy steel, hard to be deformed, rust-resistant and durable. e coffee pods up properly. Size: 15.5\"W x 15.5\"D x 5.5\"H; Space Saving Cup Shape Holder for Counter - The bottom of pod holder is flat and smooth that can protect the surface of the counter. Fun Design - It's a fun way to store your favorite brews and access them easily. Easy to see all varieties and easy to fill. The fashion design is good on any counter. Multi-Purpose Pod Holder - This coffee k cups holder can also storage creamers, sweeteners, tea, fruit, snacks, kitchen utensils, or even mails.\n\nid: I14601\ntitle: 2 Pcs Air Fryer Silicone Liners, Foldable & Reusable Non-stick Air Fryer Basket for Cooking with Insulating Gloves, 3 to 5 Qt Basket (7.5 Inches)\nstore: FXXKSWOS\nfeatures: 【Reusable & Recyclable】Air fryer silicone liners is the best substitute for air fryer parchment paper liners. It is made of food grade silica gel, non sticky, non-toxic, and BPA free. The air fryer liners silicone will not be damaged or deformed after hundreds of times of use. 【Multiple Applications】This foldable air fryer liners suitable for 3-5 quarts air fryer, it also can be used in microwave ovens, ovens, air fryers, etc.. It is a great for home baking, summer party, camping, BBQ. 【Upgraded Design】In order to ensure a best cooking effect, we added many wavy convex lines on the silicone pad for air fryer, so that food can be cooked in a shorter time. Thicker design for more durability. Foldable design makes it more space-saving. 【Good Temperature Resistance】The temperature resistance ...\n\nid: I03265\ntitle: Crystaline Cordless Electric Kettle, 1.5 L\nstore: Crystaline\nfeatures: Cordless stainless steel brushed finish Automatic overheat shut-off Electric - 1.5 L capacity (50 oz) Boils water super fast and keeps water warm Cordless kettle sepates easily from base\ndescription: CRYSTALINE HW008 1.5 Liter Portable Stainless Steel Cordless Hot Water Tea Pot Coffee Kettle, Brand new 1.5 L stainless steel Cordless electric kettle. prepare you hot coffee, instant soup, chocolate etc. fast and easy. Great for home or office. This cord-free kettle from Crystalline provides boiling water in a matter of minutes. The 1.5 liter capacity is ideal for hot tea, soups, instant coffees and more. The beautiful polished stainless steel finish looks great whether serving or simply ...\n\nid: I11364\ntitle: Cavatelli Maker Machine w Easy to Clean Rollers - Makes Authentic Gnocchi, Pasta Seashells and More - Recipes Included, Homemade Pasta Maker Set is Great for Homemade Italian Cooking or Holiday Gift\nstore: CucinaPro\nfeatures: Cavatelli Maker - Makes traditional Italian pasta sea shells Cavatelli Machine- Includes Easy Clean Rollers Original design includes delicious recipes. To use the cavatelli maker, clamp it to a table or dough board. It is important to flour your strips of rolled dough before placing it into the maker and simply turn the handle with one hand while guiding the strip through the maker with your other. If you have any questions about the unit, please contact customer service Easy to clean and easy to use. Makes for a great gift! Making authentic homemade Italian food is a breeze. Never immerse the maker in water, it should be cleaned with a brush or cloth and then air dried.\ndescription: Our easy to use Cavatelli Maker will let you make traditional Italian pasta sea shells, and large or small gnocchi in the comfort of your own home. Original design, easy directions and recipes included.\n\nid: I47657\ntitle: iPormis Queen Bed Frame with Wingback, Modern Upholstered Bed Frame with 8'' Under-Bed Storage, Wood Slats Support, Fabric Headboard, No Box Spring Needed, Noise-Free, Easy Assembly, Light Gray\nstore: iPormis\nfeatures: Heavy Duty Bed Frame: Made of a sturdy metal frame, 12 evenly-spaced solid wood slats and center support legs provide support of 800 lbs. Naughty children and pets can play freely on it without worries Minimalist & Sleek: The sleek and elegant wingback headboard gives this bed a chic look. Perfect for blending into any style of room. The widen top allows you to keep small items handy. It will be a focal point in your room 8\" Under-Bed Storage: The 8\" space under the bed provides plenty of space for storing extra odds and ends, enough to meet your daily storage needs. Even a small room can always be kept spacious and tidy Noise Free: Soundproof velcro and EVA strips between the metal frame and slats plus anti-slip and plastic footpads, can eliminate the friction noise. Provide you and your ...\n\nid: I43625\ntitle: Adelais Best Birthday Gifts For Wife Birthday Gifts From Husband,Wife Valentines Day Gifts,Best Mothers Day Gifts, Christmas Photo Picture Frame Couples Gifts i Love You Most\nstore: Adelais\nfeatures: 💝【A Meaningful Best Anniversary Gifts For Wife Birthday】A romantic photo frame gifts can be kept forever, Leave good memories for this anniversary. Different from other womens birthday gifts, this beautiful picture frames gifts is a unique fun couples gifts. You can add photos of special moments in the romantic photo frame in advance to make the gift beside the frame more meaningful. By moment, the picture frame is the perfect gift. 💝【Romantic And Elegant Words To Express Love】Words on the gift photo frame:”I Love You Most the End I Win”Affectionate interpretation of your love. At this moment incisively and vividly express Love you more than i can say. The sturdiness and long-lasting preservation of the wooden picture frame make this photo frame gift unique and precious. Best sweet and ...\ndescription: 💝 Photo Frames With Different Message To Show Your Love You can choose portrayal different-verbal picture frame gifts form Adelais, as holiday gifts at the right moment. Such as wife birthday gifts from husband, valentines day gifts for him/heranniversary gift for her, couples anniversary gifts, and weddinganniversary gifts for her Christmas gifts, best mothers day giftsfor wife, birthday gifts for girlfriend or boyfriend. 💝 A Variety Of Home Decoration Methods By Photo Frame Gifts Wooden ...\n\nid: I04424\ntitle: Pour Over Coffee Maker Set,Coffee Brewer with Glass Coffee Drip Server and stainless steel Scoop,High Heat Resistance,Paper Filters are Not included. Ver 2.0 Protection upgrade\nstore: Henghao\nfeatures: Protection upgrade Version 2.0 : the use of pearl cotton instead of bubble bags to provide a full range of protection for this glass pour over coffee maker. Hot & Cold Resistant : This coffee pour over set are Made of Heat Proof borosilicate glass and The capacity of Coffee Server is 600 ml which suitable for sharing by 1-2 people. Simple and elegant design： it is a stunning coffee drip no matter in the kitchen, living room or study. #1 Filter are recommended,you will make a perfect coffee, Easy to Use and easy to Clean, Microwave safe. What includes: pour over coffee pot and coffee dripper, stainless steel scoop.(Paper Filters are not included )\ndescription: About the pour over coffee set: This Pour Over Coffee set is the perfect gift for you or your coffee-loving friend. Start your journey to delicious coffee. You'll look forward to waking up each day! If you want to start brewing with coffee, or know someone who wants to start brewing coffee by hand , then this starter kit is for you. What Perfect coffee requires: Perfect coffee requires precision - coffee to water ratio must be carefully balanced to ensure that subtle aromas and flavors are ...\n\nid: I40881\ntitle: Cuisinart Convection, Stainless Steel Steam & Convection Oven, 20x15\nstore: Cuisinart\nfeatures: 1800 Watt Rating 120 minutes of steady, uninterrupted steam , UC LWH: 22.05\" x 17.32\" x 13.27\" ; MC LWH: 23.15\" x 18.03\" x 14.49\". Specialized bread proofing technology, Bakes & proofs bread better and faster. Increases moisture retention Accommodates a whole 4.5 lb. chicken or a 12\" pizza.UC Cubic feet-2.93 Steam clean technology. Cooks up to 40% quicker than conventional ovens\ndescription: The CSO-300N Steam Oven is truly a unique oven that incorporates all the functions of a professional steam oven in a countertop footprint. It's a countertop convection oven with full steaming capability. Steam heat cuts cooking time by as much as 40%! Choose from 9 single and combination functions. Steam or poach any type of vegetable, fish, poultry or rice. or use steam in combination with both Broil or Bake functions to create roasts that are beautifully browned on the outside, yet moist and ...\n\nid: I36427\ntitle: Couch Cup Holder Sturdy Couch Arm Tray Non-Slip Sofa Cup Holder Spill Proof Couch Cup Holder Tray Silicone Cup Holder for Couch Portable Couch Caddy with Cup Holder Lightweight Couch Drink Holder\nstore: DSSWEN\nfeatures: Perfect Matching Sofa: Compared with the previous plastic and solid wood arm rest cup holder for couch, the biggest change of this couch arm cup holder is that it has a beautiful design and a simple structure, which can be perfectly matched with your sofa. This armrest cup holder is available in a variety of colors, and no matter what color your sofa is, we are able to provide you with a armrest cup holder couch that is a perfect match. Focus on anti-slip and anti-overflow: This drink holder for couch focuses on anti-slip function, You will never complain about the problem of the sofa cup holder sliding down. We installed four metal counterweights on the bottom of this couch coaster, and the back adopts a grid-like design, which can be attached to any sofa surface without slipping off. ...\n\nid: I08346\ntitle: Victorinox Fibrox Pro Fillet Knife, 8\",6\", Black\nstore: Victorinox\nfeatures: The knife is ideal for separating meat, poultry, or fish from the bone with precise control High carbon stainless-steel blade provides maximum sharpness and edge retention; conical ground through length and depth for a wider break point; ice tempered to sustain sharpness longer Blade stamped from cold-rolled steel; bolsterless edge for use of entire blade and ease of sharpening Patented Fibrox handles are textured, slip resistant, and ergonomically designed for balance and comfort; NSF approved Hand washing recommended; lifetime warranty against manufacturer defects; expertly made in Switzerland\ndescription: Victorinox Swiss Army Cutlery Who is Victorinox? Although Victorinox is known the world over as the creator of the Original Swiss Army Knife, the company started out in 1884 as a cutlery workshop. By the time company creator Karl Elsener delivered his first pocket knife to the Swiss Army, his cutlery business was already booming. Over the next century, Victorinox cutlery became a top-rated choice among professionals worldwide, with over 300 blades to offer. Victorinox knives have regularly ...\n\nid: I07985\ntitle: VIVOHOME 50 x 29 Inch Large 3 Panel Fireplace Screen with Leaves Design Wrought Iron Metal Decorative Mesh Baby Safe Proof Fence Fire Spark Guard Cover Fireplace Barrier Panels Black\nstore: VIVOHOME\nfeatures: PREMIUM MATERIAL - Made of high-quality 0.7mm steel mesh coated with black spray paint, the VIVOHOME Steel Mesh Fireplace Screen can resist high temperatures, wind, and rust; The long-lasting, sturdy hinges between each panel do not break easily and enable frequent usage TIMELESS AESTHETICS - Designed with smooth, curved tops and carved patterns in the shape of maple leaves; This fireplace screen has a lingering charm that will match any hearth, fireplace, piece of furniture, or decoration in your home FOLDABLE PANELS & STABLE STRUCTURE - The 2 collapsible side panels enable the user to adjust the shape of this fireplace screen to fit fireplaces of different sizes; The trapezoid structure provides better stability than flat screens; Rest assured that the screen can be safely placed in ...\n\nid: I22944\ntitle: Home Office Kneeling Chair Ergonomic Rolling Knee Desk Chair Adjustable Stool, Angled Seat Improve Posture, Blue\nstore: Modern-Depo\nfeatures: Ergonomic Kneeling Chair: Knee chair can help to correct your sitting posture and relieve back pain Comfortable Chair: Thick padded seat pad and knee pad provide excellent support, very comfortable Adjustable Desk Chair: Adjustable seat and knee pad height make the chair highly customizable to find the most proper position Rolling Knee Stool: Four gliding casters make the kneeling stool easy and smooth to move around Knee Chair Details: 18.5(L) x 25.2-27.1(W) x 20.9-25.2(H) inches; High density foam padded; Powder coating steel frame; 265 lbs max. load capacity\n\nid: I19315\ntitle: KW-G52A Height Adjustment Ergonomic Series Racing Style Gaming Office Chair with Headrest Lumbar Pillows Swivel Rocker Recliner E-Sports Chair Gaming Chair\nstore: AKRacing\ndescription: Chair color: Black Chair size:M Weight capacity:<136kg Height limit:<1.8m Footrest:N/A Foam type:High density molding foam Frame type:Metal Adjustable armrests:Yes, up & down function Adjustable backrest:Yes, 90° – 180° Mechanism type:Butterfly mechanism Rocking mechanism:Yes, 3° – 18° Rocking mechanism lock:No Gas lift class & height:Level 3, max. 80mm Base size & type:350mm metal base Caster size & material:55mm PU caster Caster brake:No Cover material:PU Overall dimension (W x D x H):W67 x ...\n\nid: I09354\ntitle: Mimi Pack 24 Pack Tins 2 oz Shallow Round Tins with Solid Slip Lids Empty Tin Containers Cosmetics Tins Party Favors Tins and Food Storage Containers (Rose Gold)\nstore: mimipack\nfeatures: ★ HIGH QUALITY - Mimi Pack Premium Shallow Round Tins with Solid Slip Lids 2 oz Tin Cans are made from premium steel tin plates. These high quality small tins are made to be strong and durable have no sharp edges and are reusable making them eco friendly. Our metal tin plates make these tins sturdier than aluminum tins. ★ MULTIPURPOSE - These high quality metal tins with lids are great for a variety of uses and projects. Use them as storage for handmade lotions, beard balms, mini candle tins, creams, salve tins, balms, lip scrubs, sample packs, nail art, lipgloss, lip balm containers or any other cosmetics. Food grade makes them handy for altoid tins, favors tins, tea containers, herbs and spices. Use them as packaging for your gifts. ★ FULLY ASSEMBLED - Each package comes with 24 metal ...\ndescription: MULTIPURPOSE - These high quality metal tins with lids are great for a variety of uses and projects. Use them as storage for handmade lotions, beard balms, mini candle tins, creams, salve tins, balms, lip scrubs, sample packs, nail art, lipgloss, lip balm containers or any other cosmetics. Food grade makes them handy for altoid tins, favors tins, herbs and spices. Use them as packaging for your gifts. Add a magnet to the bottom or use them for your different creative craft projects. These will ...\n\nid: I46346\ntitle: 2 Pieces Canning Jar Lifter Tongs Stainless Steel Jar Lifter with Grip Handle for Safe and Secure Grip (Red & Black)\nstore: ABILITH\nfeatures: Heat Changing Coffee Mug: With a C-shaped steady handle and 11oz capacity. The funny coffee mug is perfectly suitable for drinking of coffee, tea and cocoa. Magic Design: This is a Magic Mug, the image will be appear when you put hot liquid inside. Add hot water, tea or coffee and reveal the funny slogan underneath. Material: Made from good ceramic, durable for daily use. The high quality ceramic mug is perfect for all hot & cold beverages. Use for microwave and dishwasher are safe. Package That You Get: The ceramic coffee mug is packed in a durable box to ensure that it reaches you safely. Perfect Novelty Gag Gift: Do you want to put a smile on your friends face every time he takes a sip of his drink? The coffee mug is the ideal gift that allows you to show your humor to your friends, ...\ndescription: BRAND NEW - COLLECTABLE - UNIQUE DESIGN - EXCELLENT GIFT - Magic Coffee & Tea Mug !! Do you want to put a smile on your friends face every time he takes a sip of his drink? Are you looking for a house warming gift for your new friends’ house? Everybody uses and loves receiving a nice mug! This is a Magic Mug, the image will be appear when you put hot liquid inside!Add hot water, tea or coffee and reveal the funny slogan underneath Important: you will receive the mug with the same design as ...\n\nid: I22542\ntitle: DecoVibe Acacia Salt Box with Magnetic Swivel - Wooden Spice Cellar with 1 Compartment - Elegant Wood Storage Keeper for Condiments, Seasoning, Pepper Flakes - Attached Spoon on Lid - 3.9x3.9x2.5\nstore: DecoVibe\nfeatures: 🥄 STYLISH & FUNCTIONAL - Our acacia wood salt box looks great on your table and is extremely functional in the kitchen. Keep this seasoning container close at hand to add flavor to all your dishes. 🥄 CLOSES FIRMLY - The swivel lid with magnet lock is easy to twist and close. Operate with one hand for quick access to spices while cooking. The lid also keeps your salts, peppers, or bonito flakes clean. 🥄 ADD SPICES IN AN INSTANT - The built-in serving spoon in the cover allows you to quickly scoop up spices. It comes with its own tiny chamber, so you can just put the spoon back after using it. 🥄 CONVENIENT SIZE - Our salt container is compact so you can easily store it where it’s needed. It also has space to store more than enough spices, salts, flakes, or herbs, or seasonings. 🥄 EASY TO ...\ndescription: Looking for a better and more stylish way to store your spices? If you spend a lot of the time cooking, you know how important it is to keep salt and your favorite spices always within arm’s reach. But sometimes, it can be a hassle to locate or dispense them from their big and clunky shakers or containers. Having a compact and easily accessible seasoning cellar is the answer! Make your kitchen life a lot more practical simply by moving your spices to a container with a more ergonomic design. ...\n\nid: I16049\ntitle: MASTER FENG Sausage Stuffer, Stainless Steel Homemade Sausage Maker Vertical Meat Filling Kitchen Machine, Packed 8 Stuffing Tubes (2.5LBS VERTICAL)\nstore: MASTER FENG\nfeatures: 【STAINLESS STEEL BODY】 ---- The machine body is all built stainless steel, which it‘s dureable. This sausage stuffer can be operated easily by one person and takes very little time to finish. It can be used for many times. 【INCLUDING 8 FILLING NOZZLES】 ---- Sausage stuffer comes with 4 stainless steel tubes and free bonus 4 plastic tubes. And the diameters are 14mm, 18mm, 21mm and 25mm, which will allow you can make fresh and different size sausages easily at home. 【2.5 LBS VERTICAL STYLE & MUTI-FUCTINOAL】 ---- The machine with 2.5 LBS capacity which could make much more sausages with one time. And it is not just for sausage, but also perfect for making hot dogs, bratwurst and so on. 【ERGONOMICS DESIGN】 ---- There is an air-release silicone piston in the cylinder. The valve allows the air ...\n\nid: I40874\ntitle: Oklahoma Joe's Trigger Marinade Injector\nstore: Oklahoma Joe's\ndescription: Oklahoma Joe's Trigger Marinade Injector\n\nid: I46583\ntitle: Sophia & William 50\" Electric Fireplace Recessed Wall Mounted and Free Standing, Noiseless Electric Heater with Remote Control, Logs, and Backlights for 2 x 6 Stud, Flame Color & Intensity Adjustable\nstore: Sophia & William\nfeatures: Flame/Carbon Bed/Backlights Color & Intensity: 3 flame colors available: Orange, Orange & Blue, Blue. 6 light intensities available-high to low 6,5,4,3,2,1. By default, the flame color is Orange. 10 carbon bed colors available: yellow, blue, green, red and six different combinations of mixed colors, 6 light intensities available-high to low 6,5,4,3,2,1. 10 backlights available: yellow, blue, red, green and 6 multi-color 3 Ways to Place It: Recessed,wall mounted and free standing. For built-in wall placing, the detailed wall opening size please see the intructions. It is only for 2 x6 Stud, please confirm the wall size before you buy it. But either way, it's important to remove the front cover glass before installing in order to avoid any unnecessary damage Operating: 2 ways to contol it: ...\n\nid: I32311\ntitle: Replacement Distribution / Convection / Room Air Blower for Winslow (PS40) Free-Standing Pellet Stoves, H5884\nstore: New\nfeatures: Convection Blower Room Air for Country Winslow Pellet Stove PS40 & PI40. Replaces Either Part# H5884 and H5888. The Winslow Series Of Pellet Stoves And Inserts By Country, Lennox Or IHP Uses Two Different Blowers For The Stove And Insert Models As They Are Mounted On Opposite Sides. The Only Difference Is How The Screws For Mounting Are Tack Welded To The Mounting Flange. This Replacement Blower Includes Mounting Hardware That Allows For Either Application. Includes Gasket Easy Installation\ndescription: Convection Blower Room Air for Country Winslow Pellet Stove PS40 & PI40. Replaces Either Part# H5884 and H5888. The Winslow Series of pellet stoves and inserts by Country, Lennox or IHP uses two different blowers for the stove and insert models as they are mounted on opposite sides. The only difference is how the screws for mounting are tack welded to the mounting flange. This replacement blower includes mounting hardware that allows for either application. Technical Specs: Volts 115 Cycles ...\n\nid: I01771\ntitle: Space Saving Pants Hangers, 6 Layers Stainless Steel Rack Hanger, Non-Slip 6 in 1 Multifunctional Trouser Rack (White)\nstore: OUEEGER\nfeatures: 【Premium Materials】Our pants hanger is made of high quality PP plastic and stainless steel, strong and durable, which can even withstand heavy jeans. 【Space Saving】The hook of the trouser rack can be rotated 360° for easy hanging. The double hook design can be used horizontally or vertically, and can save 80% of the space in the closet when used vertically. 【Retractable Design】The stainless steel hanging rod of this jeans hanger can be stretched. When looking for pants, you only need to pull out the corresponding clothes rod, which will not mess up other clothes. 【Multifunctional Pants Rack】Perfect for pants, casual pants, trousers, jeans, towels, scarves, etc. 【Closet Storage】The 6 in 1 trouser rack is not only practical but also a good choice for family storage. It can make your ...\n\nid: I08477\ntitle: Bulk White 15 Hour Unscented Votives, 2\" x 1.5\" (36 Pack)\nstore: MONTGOMERY INDUSTRIES\nfeatures: Bulk pack, 15 hour burn time, clean wick & made in the USA!\ndescription: These white unscented votives come bulk packed a box of 36 and will burn for about 15 hours in a votive holder that is slightly wider than the candle. If a wider holder is used the liquid wax will run too far from the flame These are great for restaurants, weddings, parties, hotels and any place setting on a dinner table.\n\nid: I05897\ntitle: Crafty Critters Non-Slip Bathtub Stickers Pack of 10 Under The Sea Creature Decal Treads. Best Adhesive Safety Anti-Slip Appliques for Bath Tub and Shower Surfaces for Kids Or Babies\nstore: Crafty Critters\nfeatures: SUPERIOR QUALITY MAKES BATH TIME FUN AND SAFE FOR THE WHOLE FAMILY: These non-slip bath stickers are the perfect combination of fun and safety creating a worry-free bathroom environment. Strong non-toxic anti slip adhesive stickers ensure a safe bath tub experience. CUTE MARINE THEME DESIGN: Includes 10 non-slip floor stickers with five different sea animal designs; starfish, blowfish, seahorse, whale, and jellyfish. Kids love the theme of these decals sticker pack. LOTS OF BATH TUB COVERAGE: With 10 bathtub stickers included, more of your tubs surface will be covered than with a boring non slip bath tub mat. Bathtub grips, shower stickers, bathtub grips non slip stickers, grip stickers, kids bath mat, shower grip stickers, bathtub anti slip stickers, tub grips non slip stickers, tubs ...\ndescription: EASY TO APPLY + KEEP CLEAN: Before installing, The surface must be cleaned from any dust, oil or any other residue. Any household cleaner may be used. Rinse the surface thoroughly. Allow the surface to completely dry. Peel off back and place the stickers evenly on the tub surface. Firmly press down on the entire tread, for best results use the included plastic scraper to remove all air bubbles from beneath sticker. Make sure all outer edges are firmly attached to the surface. Allow the treads ...\n\nid: I42521\ntitle: Elarov Canning Kit | 7-Piece Canner Set includes Canning Tools: Stainless steel steaming rack, Canning Funnel, Jar Lifter, Bubble Remover, Kitchen Tongs, Jar Wrench, Magnetic lid lifter (Green)\nstore: Elarov\nfeatures: [BEST VALUE 7 set Canning Kit] Canning Kit for Beginners comes with Easy Storage Canning Rack, Wide Mouth Canning Funnel, Jar Lifter, Jar wrench, Bubble Popper, Magnetic Lid Lifter, and Canning Tong [Healthy Homemade Jams and Preserved Pickled Food] Seal and Preserve food to enjoy ALL year. Safe and Delicious [Stainless Steel Foldable Canning Rack] Stainless steel Canning Rack prevents jars from rattling against pot bottom and breaking. Dishwasher safe and rust proof. [Durable Jar Lifter with Rubber Grips and Handles] Stainless steel Jar Lifter with rubber grips and handles is perfect for lifting jars in and out of boiling water, preventing slipping and burns while doing so. [Lid Lifter] Magnetic Lid Lifter is designed to help you safely lift EXTREMELY hot jar lids out of BOILING water ...\n\nid: I32237\ntitle: Fruit Vegetable Basket for Kitchen,Metal Wire Basket with Wheels and Cover, Multi Layer Stackable Rolling Utility Fruit Basket for Kitchen, Living Room, Bedroom and Bathroom (3-Layer)\nstore: JoyRain\nfeatures: Reliable quality: These baskets are made of thick iron in dip process. It's anti-rust. Even with heavy weight loaded, it stays solid and won't get deformed Large storage capacity: With a dimension of L15.75'' x W10.36'' x H9.06'', each basket offers large storage space. And there is a cover on top to give extra space to place items Multi-use: This wire basket could be used in kitchen as fruit basket. In living room and bathroom, you can use it for clothes storage, toy storage, and towel storage. It is a perfect storage solution for your home Easy installation: Just lock the baskets from the rear side, then lock the side hooks. Repeat above steps several times, the installation is finished Flexible combination: Combine the baskets as per your needs, and put them wherever needed\ndescription: With the rolling wheels, this metal wire basket can be used as a fruit basket as well as a utility cart in kitchen. You can also use it for desk organization if you take one off other layers. It's functional, multi-use and flexible. Item inside package: Basket x 3 pcs Rolling wheels x4 pcs (2 pcs with brake, 2 pcs without brake) Cover for top basket x 1 pc Key features: Strong: Made of iron Anti-rust: Made through dip process, keep air away from iron Modern look: Neat and beautiful, a very good ...\n\nid: I09831\ntitle: Consine Aries Crystal Zodiac, Astrology Gifts for Women, Zodiac Signs Healing Crystal Birthstone, 6pcs Aries Crystal Gift Set, Gemstone Crystals Astrology, Horoscope Stone Box Set\nstore: Consine\nfeatures: ♈【CAREFULLY SELECTED】: Every zodiac has a range of natural stones, so we carefully selected six kinds of healing crystals which are based on the characteristics of each zodiac sign. Each of stones has unique positive effect and we hope this horoscope stone box set can bring the best energy, fortune and vibes to you ♈【DETAILED INTRODUCTION】: In the box, we provided a card with detailed introduction to help the beginners get started. The card not only shows the name of each crystal, the effects for Aries, but also present how to clean the crystal ♈【COMPANION STONES】: Specially selected healing stones Include Red Jasper, Citrine, amazonite, White Crystal, Labradorite, Obsidian. These companion stones bring recovery, confidence, and willpower to Aries, also assist birthstones in giving great ...\n\nid: I08650\ntitle: Smart Linen Kids Comforter Bedding Set/Bed in A Bag with Sheets for Kids Teens Girls Multicolor Fun Design Dinosaurs Foot Steps Dinosaur Land Cloud Pink Turquoise Purple New (Full)\nstore: Smart Linen\nfeatures: Linen 7 PCS Full Comforter Set Set Includes: 1 Comforter, 2 Pillow Shams, 1 Flat Sheet, 1 Fitted Sheet, 2 Pillow Cases Machine Washable: Cold Wash, Tumble Dry Low 100% Microfiber\ndescription: This beautiful comforter set is the perfect bedding for your kids room. The design is not only very cute ,but it also comes with the sheets. They are made of microfiber giving them a very soft feeling and great quality. This is the perfect comforter set for girls."
+   }
+  ]
+ },
+ "output": {
+  "model": "gpt-4o-mini-2024-07-18",
+  "finish_reason": "stop",
+  "content": "{\n  \"I18934\": {\n    \"reviews\": [\n      \"These sheets are incredibly soft and warm! Perfect for winter nights.\",\n      \"I recently put these flannel sheets on my California King bed and I love them! They're so cozy and fit perfectly. Worth the buy!\",\n      \"Honestly, I was a little skeptical about flannel sheets but these changed my mind. The cream color is beautiful and they hug my mattress perfectly. Plus, they washed well without any pilling which was a pleasant surprise. My bed feels like a cloud!\",\n      \"I purchased these sheets on a whim since I wanted something cozy for the colder months. I couldn't be happier! Not only do they feel luxurious, but they fit my California King perfectly. The heavy weight is just right, not too bulky, yet they keep me warm without making me too hot. Plus, the cream color is elegant and matches my bedroom decor seamlessly. Will definitely buy more in different colors.\",\n      \"I’ve tried many flannel sheets before but these are the best! The double-napped finish makes them unbelievably soft and they hold up great after several washes. I was concerned about the price at first, but you truly get what you pay for. My husband and I noticed we sleep better now that we've made the switch. Highly recommend!\"\n    ]\n  },\n  \"I44514\": {\n    \"reviews\": [\n      \"Cute little box for my bathroom. Perfect size for toilet paper.\",\n      \"I got this for my rustic bathroom and it fits right in. It's sturdy and I love how it looks on top of the toilet. Great buy!\",\n      \"This box has been a great addition to my bathroom! It's sturdy and fits multiple rolls of toilet paper. The sayings on it are funny and add character. I’ve received many compliments from guests. Definitely a nice decorative piece, although I wish it was a little bigger.\",\n      \"I bought this as a gift for my sister because she just remodeled her bathroom. She absolutely loved it! It's a lovely farmhouse style and holds everything from toilet paper to lotions on the tank. Only downside is the wood texture looks a bit rough in places but I think it adds to its charm. Thinking of getting one for myself too!\",\n      \"So, I'm a bit torn on this one. It’s a great idea and looks rustic which I love, but the craftsmanship could be better. The box is a bit smaller than I expected and while it fits a few rolls, I wish it had more room for other bathroom essentials. It's not a dealbreaker but just some food for thought.\"\n    ]\n  },\n  \"I19215\": {\n    \"reviews\": [\n      \"These cookie jars are super cute! Love the vintage design.\",\n      \"I really like these cookie jars! They’re perfect for storing my homemade cookies. The design is charming and they keep my treats fresh. Very happy with my purchase!\",\n      \"These jars are a fun addition to my kitchen! I love the vintage feel, and they do a good job of keeping cookies fresh. They’re easy to open and fit nicely on my counter. Plus, they make my kitchen look extra nice. Would recommend to anyone who loves baking!\",\n      \"I bought this set for my new kitchen and they are just adorable! The funny quote adds a nice touch and they hold a good amount of cookies. I bake a lot, so between these jars and my other storage, I’m set. My only wish is they came in different sizes for more variety. But all in all, they’ve made my cookie organization a lot cuter.\",\n      \"After searching for the right cookie jars forever, I stumbled upon these. They might just be the best purchase of the year! They’re stylish and the lids fit tightly, which keeps my cookies fresher for longer, unlike my old jars which were flimsy. Plus, I love how they evoke memories of grandma's kitchen. The only issue I faced was one jar arrived with a tiny chip, but customer service handled it well. Would buy again!\"\n    ]\n  },\n  \"I30555\": {\n    \"reviews\": [\n      \"This belt worked great for my vacuum. No issues!\",\n      \"I needed a replacement belt for my Eureka vacuum and this one fit perfectly. Easy to install, too!\",\n      \"So glad I found this replacement belt! My vacuum works like new again. Installation was a bit tricky at first, but I figured it out. Definitely recommend for Eureka owners!\",\n      \"I had to replace my vacuum belt, and this does the job. However, it wasn't as durable as I expected; I had to replace it sooner than I hoped. Installation was straightforward but not as intuitive. Would I buy it again? Maybe, but I’d consider looking at other options too.\",\n      \"I’m a bit confused about this product. My vacuum is a Eureka and it fits, but it just feels a bit loose sometimes. It was easy to put on, but I’m worried it’ll wear out quickly. We’ll see how it holds up, but I’m not completely sold on it yet.\"\n    ]\n  },\n  \"I21470\": {\n    \"reviews\": [\n      \"This shoe rack saved my closet! Love it.\",\n      \"I really like this bamboo shoe rack! It's sturdy and looks nice in my entryway. Perfect for organizing my shoes.\",\n      \"Absolutely love my new shoe rack! Super easy to assemble and fits perfectly in my small space. The bamboo adds a lovely touch to my decor and it's surprisingly sturdy. I was able to fit my sneakers, flats, and even a few pairs of boots on it. Highly recommend!\",\n      \"I bought this for my apartment where space is limited. It’s great as a shoe rack, but I’ve also used it for displaying some potted plants and books. Very versatile! The only downside is that the wood could be a bit thicker for more durability. Overall, it’s quite stylish and functional.\",\n      \"I was looking for a shoe rack that wouldn’t take up too much space and this one is perfect! It’s more attractive than traditional racks and fits in my hallway nicely. However, I do wish it could hold more weight; when I put heavier shoes on it, it seems to be bending slightly. Still, I think it’s a smart buy.\"\n    ]\n  },\n  \"I15149\": {\n    \"reviews\": [\n      \"Works great! I grind my spices quickly.\",\n      \"This grinder is a beast! It’s efficient and super easy to use. I can grind coffee and spices without any issues.\",\n      \"Wow, this grain mill is powerful! I use it for spices and it grinds them finely in seconds. Just be careful because you can’t clean it with water, but that’s a minor trade-off for the efficiency you get. Overall, I really feel like it’s worth the money.\",\n      \"I was excited to get this grinder for my herbs and spices but it started off rough. It took me a few tries to get used to its power. Once I got a hang of it though, it does a fantastic job. Be aware that it’s not the quietest machine, but it’s strong! Just wish it came with a better instruction guide.\",\n      \"This grain grinder is a game changer! I’ve used it for everything from herbs to nuts and it delivers a fine powder every time. The 700g capacity is great for meal prepping. I did have some concerns about the noise and it's a bit harder to clean than my old grinder. However, it’s so efficient, I always come back to using it!\"\n    ]\n  },\n  \"I15426\": {\n    \"reviews\": [\n      \"Great knife block! Very convenient for my kitchen.\",\n      \"I love this knife block! It keeps my knives organized and it looks great on my countertop.\",\n      \"This knife block is fantastic! The swivel feature makes it easy to access any knife I need. The wood finish is sleek and fits my kitchen decor perfectly. I appreciate that it holds a good variety of knives, including shears. Great quality overall.\",\n      \"I was looking for a new knife block and this one caught my eye due to its unique design. The swivel action is truly a game-changer; it makes reaching for knives so much easier. It feels sturdy and fits most of my knives, minus a few larger ones. Only problem is, it does get dirty quickly and requires regular cleaning to stay attractive.\",\n      \"I cannot express how much I love this knife block! It not only keeps my kitchen organized but the ability to swivel makes it so user-friendly. I also love the quality of the wood. It’s durable and doesn’t wobble at all. Just be careful with the spaced slots - I accidentally dropped my chef knife once but thankfully, it survived intact! Worth every penny.\"\n    ]\n  },\n  \"I40422\": {\n    \"reviews\": [\n      \"Easy replacement part. Fit my fireplace perfectly.\",\n      \"It was time to replace the flame guide in my Harman stove, and this part was just what I needed! Installation was straightforward.\",\n      \"After searching high and low for a replacement flame guide for my Harman fireplace, I found this one. It arrived promptly and fit just as expected. My only concern is the longevity, as I have had issues with other parts in the past. But so far, so good!\",\n      \"I recently purchased this replacement for my Harman fireplace and have to say it was a hassle-free experience. It fit well and I was able to install it quickly. However, I hope it proves to be more durable than some of the previous parts I’ve replaced. Keeping my fingers crossed!\",\n      \"I had to replace my Harman fireplace flame guide and I was worried about getting the right part. This one fit perfectly! The instructions weren't super clear, but I managed to figure it out after a bit of tinkering. It fixed my flickering flames, so I'm currently satisfied, though I'm always hesitant about how long these parts last.\"\n    ]\n  },\n  \"I11220\": {\n    \"reviews\": [\n      \"This cheesecloth is really good quality! Perfect for my canning.\",\n      \"Great product! This cheesecloth has been a game changer for my kitchen tasks. It’s thick and holds up well when straining.\",\n      \"I ordered this cheesecloth for some canning projects, and it did not disappoint! The size is perfect for multiple uses and what I love is that it hardly sheds compared to others I've used. Washing is easy too, just rinse and hang. Definitely a solid purchase!\",\n      \"I’m super pleased with this cheesecloth! I love how it's versatile enough for straining, cooking, and even crafts! It’s nice and sturdy, and the hemmed edges have made it much easier to work with. I do recommend pre-boiling it as it had a slight cotton smell when I first opened the package, but that did go away. Highly recommend for anyone needing a quality cheesecloth.\",\n      \"I'm really satisfied with this cheesecloth. The quality is superb and the bigger size allows for lots of use. I've made yogurt and strained sauces without any issue. The best part is, it withstands multiple washings without falling apart! Just be sure to follow the cleaning instructions as I noticed some black spots from the cotton shell, but that’s just a normal part of the product. Overall, I'm a fan!\"\n    ]\n  },\n  \"I16985\": {\n    \"reviews\": [\n      \"Love this coffee pod holder! Looks great on my counter.\",\n      \"This holder is perfect for organizing my coffee pods! It's stylish and very functional.\",\n      \"What a fun way to store my coffee pods! The wire design is sturdy and easily fits all my favorite pods without looking cluttered. It fits perfectly in my coffee corner and even holds some stacked mugs too. A great buy for the coffee lover in need of space!\",\n      \"I bought this pod holder to replace an older, bulkier one and I’m in love! The design is compact yet holds a good amount of coffee pods. It even looks good on my countertop. Plus, I love that it can double as a fruit bowl or snack holder. It's versatile but does tend to wobble if loaded unevenly which is the only downside I’ve found so far.\",\n      \"This coffee pod basket is exceptional! It’s sturdy and holds a good number of pods while keeping them all visible and accessible. I also appreciate the edge design that keeps everything secure. My only complaint is that there should be a little more weight at the bottom to prevent it from tipping too easily. Nonetheless, it's cute and practical. Highly recommended for any coffee enthusiast!\"\n    ]\n  },\n  \"I14601\": {\n    \"reviews\": [\n      \"These air fryer liners are a must-have! Great quality.\",\n      \"I love these silicone liners! They fit perfectly in my air fryer and make clean-up so much easier.\",\n      \"What a fantastic purchase! These are perfect for air frying. The quality is remarkable; they hold their shape and are super easy to clean. I’ve used them multiple times without any signs of damage and the food doesn’t stick at all. I even use them in my oven sometimes!\",\n      \"I'm really happy with these reusable liners! They fit effortlessly in my air fryer and the convenience they provide in easy clean-up is phenomenal. I love that they are non-stick and withstand high temperatures. The only downside is that they take up a little more space in my cabinet, but that's a fair trade-off compared to using disposable liners. Well worth the investment!\",\n      \"These silicone liners are truly a game-changer! They fit great in my air fryer and allow me to bake and cook without worrying about messes. I've used them for anything from fries to baked goods and they handle it all. Super easy to wash; I just rinse and lay them out to dry. My one concern is that they sometimes fade in color, but it doesn't affect function. Highly recommend if you're an air fryer fan!\"\n    ]\n  },\n  \"I03265\": {\n    \"reviews\": [\n      \"Boils water quickly! Love this electric kettle.\",\n      \"This kettle is perfect for my needs! It heats up water super fast and the stainless steel finish looks nice in my kitchen.\",\n      \"Great electric kettle! It’s super easy to use. I love the cordless design, makes it easy to serve tea or hot cocoa. Great capacity for my family!\",\n      \"I got this kettle to help with my tea brewing and it’s been amazing. It boils water faster than my old kettle which saves me time in the mornings. The sleek design looks modern and fits well on my countertop. I appreciate that it has an automatic shut-off feature too, so I never worry about it boiling dry. I can’t think of any negatives beside it can be a bit loud while boiling. Overall, it's a fantastic purchase!\",\n      \"This kettle has been a great addition to my kitchen appliances! It heats up 1.5 liters of water in minutes—perfect for my tea and instant soups. I really enjoy the cordless feature; it allows for effortless serving. The quality is impressive as it feels sturdy and heats evenly. One downside is that I wish it came with a temperature controller for different types of teas, but it still gets the job done. Highly recommended for any tea lover!\"\n    ]\n  },\n  \"I11364\": {\n    \"reviews\": [\n      \"This cavatelli maker is super easy to use! Love it.\",\n      \"I've made my own pasta with this cavatelli maker! It's fun and gives me a taste of home cooking. Easy to clean too!\",\n      \"I really enjoy using this pasta maker! It’s pretty simple to set up and I love the authentic touch it brings to my meals. Cleaning is slightly tedious as it’s not dishwasher safe, but a brush does the job. I would definitely recommend this for anyone who loves homemade pasta.\",\n      \"This machine has transformed my weekend cooking! Making cavatelli and gnocchi is easier than I thought. The instructions are clear, and after a few tries, I was a pro. I do wish the handle was a bit more durable, but with care, it should last. I love that it brings back memories of my family’s kitchen. All in all, a great product for pasta lovers!\",\n      \"I’ve been wanting to make my own pasta for ages and finally purchased this cavatelli maker. What a rewarding experience! It takes a little finesse, but that’s part of the fun. The texture it gives the dough is perfect, and it makes a fabulous cavatelli. I also appreciate that it includes simple recipes to try out. The only con is that it requires a bit of time and practice to get the hang of it, but it is worth the effort for fresh pasta.\"\n    ]\n  },\n  \"I47657\": {\n    \"reviews\": [\n      \"Sturdy bed frame! Fit my California King very well.\",\n      \"I love this bed frame! It looks great and is super easy to set up. Plus, it feels solid every time I get in bed.\",\n      \"This bed frame has transformed my bedroom. The wingback design is so stylish and adds a touch of elegance. I also love the under-bed storage—it helps me keep my space organized! Installation was simple and it feels sturdy. However, I would recommend trying to avoid jumping on it since it creaks a little. Still a great purchase overall!\",\n      \"I needed a new bed frame and took a chance on this one. It was easy to assemble and it feels very sturdy, supporting both my partner and me without any squeaks. The design is lovely with the fabric headboard and the 8-inch under-bed storage is perfect for keeping our extra bedding tucked away. My only issue would be that it requires a thicker mattress, as our thin mattress feels a little too low with this frame. Overall, I’m impressed!\",\n      \"This bed frame is exactly what I was searching for! I adore the elegant wingback design, and it fits my California King mattress perfectly. The quality is impressive; it’s hefty and well-constructed. Assembly was a breeze, and the 8-inch storage space is a wonderful addition for my blankets and pillows. I did have to get used to the height, as my old frame was lower. Overall, an excellent purchase and I’d highly recommend it for anyone looking to upgrade their bedroom!\"\n    ]\n  },\n  \"I43625\": {\n    \"reviews\": [\n      \"This photo frame is beautiful! Perfect for my wife.\",\n      \"I got this as a gift for my wife, and she absolutely loved it! Such a sweet message.\",\n      \"I really liked this frame as a birthday gift for my wife. The message is heartfelt, and it looks lovely on our dresser. The only thing I wish is that it came in more sizes, but otherwise, no complaints here!\",\n      \"This picture frame was a hit when I gave it to my wife for our anniversary. The design is beautiful and the quote captures our relationship perfectly. I added a picture of us from our wedding, and it looks stunning displayed in our home. It’s quite sturdy and feels like quality craftsmanship, but I’d love to see different color options available in the future. Overall, it’s a thoughtful gift that made her day!\",\n      \"I purchased this frame for my wife's birthday, and she was overjoyed. The words inscribed on the frame really resonate with our love. It looks very elegant in our living room and has sparked many endearing conversations. It’s a great quality product, but I just wish the glass was a little thicker to prevent scratches. Nonetheless, I highly recommend it to anyone looking for something that says 'I love you' in a unique way!\"\n    ]\n  },\n  \"I04424\": {\n    \"reviews\": [\n      \"This pour over set is fantastic! Great for coffee lovers.\",\n      \"I love this coffee pour over maker! It’s super easy to use and looks nice on my counter.\",\n      \"This set has made my coffee brewing experience so much more enjoyable! The design is sleek and the manual method really brings out the flavor in my beans. I appreciate that it’s well-made, but the only thing I would change is to include filters or recommendations for which ones to buy.\",\n      \"I bought this pour-over coffee maker as a gift for my boyfriend and we both love it. The design is really elegant and it makes brewing coffee a ritual rather than just a chore. I was pleasantly surprised at the quality of the glass – it feels robust and the heat resistance is top-notch. We have yet to have any issues with spills which is a big plus! Just be careful with the glass parts as they can break easily. Overall, it's an excellent addition to our morning routine.\",\n      \"What a lovely coffee set! I've used it daily since it arrived. It brews a great cup of coffee and is visually appealing on my kitchen counters. While I appreciate the heat-proof feature, I’d recommend getting a filter holder as it didn’t come with paper filters. It's user-friendly, and overall I’m delighted with the purchase. Kudos for a well-thought-out design that enhances my coffee experience!\"\n    ]\n  },\n  \"I40881\": {\n    \"reviews\": [\n      \"This convection oven is a game changer! Love it.\",\n      \"So glad I got this steam oven! It cooks food quickly while keeping it moist. Would definitely recommend!\",\n      \"I’m really impressed with this convection oven! It cooks in half the time compared to my old oven. The steam feature is a bonus, especially for baking, as it keeps my bread crusty outside but soft inside. It's easy to clean and fits well on my counter. However, the size is a bit compact if you are cooking for a bigger family. But overall, solid performance!\",\n      \"This steam oven is exceptional! It heats up quickly and the steaming capability makes cooking healthier meals so much easier. I’ve tried baking bread and it turns out perfectly every time! The controls are easy to understand and it offers a range of cooking options, which I appreciate. The only downside is it can be a little noisy when in operation, but that’s minor compared to how well it performs.\",\n      \"After a lot of research, I settled on this convection oven, and I’m glad I did! It’s versatile and does everything from steaming vegetables to baking meats. I love how it retains the moisture in my meals—everything comes out delicious. It fits comfortably on my countertop, but I do wish it had more cooking presets. Cleaning is pretty straightforward too, which is a major plus. Overall, I’d highly recommend it to anyone looking for a reliable countertop oven.\"\n    ]\n  },\n  \"I36427\": {\n    \"reviews\": [\n      \"This couch cup holder is very practical! Love it!\",\n      \"Really like this cup holder for the couch! It fits snugly and keeps my drinks secure.\",\n      \"This couch cup holder is fantastic! It fits perfectly on my sofa arm and the non-slip design works well. I've spilled drinks before on other holders, but never with this one. My only issue is the color options; I wish there were more to choose from. Good value for money, though!\",\n      \"I was looking for a cup holder that wouldn't take up much space and this one does the job perfectly. It fits great on my couch arm and feels sturdy. I appreciate its non-slip feature because it really stays in place even with larger drinks. My only concern is that it's a little tricky to clean if something spills, but it’s manageable. Overall, I recommend it for anyone who likes to enjoy a beverage while relaxing on their couch!\",\n      \"This is such a handy product! I bought it for my movie nights and it works like a charm. It’s lightweight but holds my drinks without tipping over. The different colors offer a nice aesthetic too; I got one to match my couch. I just wish it had a bit more depth for bigger cups because I have to be careful with my larger mugs. No major complaint though, it makes lounging on the couch much easier!\"\n    ]\n  },\n  \"I08346\": {\n    \"reviews\": [\n      \"Great knife for filleting! Sharp and easy to handle.\",\n      \"This fillet knife is amazing! It cuts through fish like butter. Excellent quality.\",\n      \"I’m really impressed with this knife! The blade's sharpness makes filleting fish so much easier. I also appreciate the textured handle—it gives me a solid grip even when my hands are wet. My only wish is that it came with a sheath or cover for safety.\",\n      \"I've used many fillet knives, but this one really stands out! It's sharp enough to make clean cuts and the handle grips nicely in my hand. I appreciate how easy it is to sharpen as well. Although it feels lightweight, it has a sturdy build that gives me confidence while using it. Great for anyone who enjoys fishing and cooking! Just make sure to keep it out of reach from kids.\",\n      \"This is by far the best fillet knife I've owned! It cuts with precision, making it effortless to fillet various fish. The high-carbon stainless steel blade holds its edge better than others I’ve tried. I love the comfortable grip handle; I can fillet for long without discomfort. It does require hand washing, which is a bit of a hassle, but it's worth it for the performance. It’s become essential in my kitchen for seafood prep!\"\n    ]\n  },\n  \"I07985\": {\n    \"reviews\": [\n      \"This fireplace screen is beautiful! Highly recommend.\",\n      \"Sturdy and well-designed. Fits perfectly in my living room.\",\n      \"I really like this fireplace screen! It adds a nice touch to my decor and keeps my pets safe from the fire. The design is elegant, but I've noticed that the panels could be a bit sturdier to withstand some knocking. Otherwise, it functions as expected.\",\n      \"I was looking for a reliable screen for my fireplace and I’m quite happy with this purchase. The design is lovely and fits in perfectly with my decor. Not only does it look good, but also keeps sparks at bay. It’s pretty lightweight too, which makes it easy to move around. My only concern is that if not positioned properly, it can easily tip over. Overall, I’d recommend it for a stylish look and decent function.\",\n      \"This screen is fabulous! First off, it looks great with the maple leaf designed wrought iron. It's sturdy and provides excellent protection from flames and sparks. The folding panels make it easy to customize to my firebox's size. I especially appreciate the lightweight structure, which makes adjustments easy. Just a heads-up, though—children and pets need supervision since it could tip if bumped hard. But overall, I’m really satisfied with the product!\"\n    ]\n  },\n  \"I22944\": {\n    \"reviews\": [\n      \"This kneeling chair is a lifesaver! Very comfortable.\",\n      \"I bought this kneeling chair to improve my posture while working from home and it does the job wonderfully. It’s supportive and adjustable, love it!\",\n      \"I’ve been using this chair for a few weeks now and it’s made a big difference in my back pain. It’s surprisingly comfortable and easy to maneuver due to the wheels. The only downside is that it took a bit to get used to kneeling, but now I can’t work without it!\",\n      \"After a lot of searching, I decided on this kneeling chair and I’m glad I did! It was easy to assemble and feels very sturdy. I love the adjustable features that allow me to find the right height for my desk. The padding is comfortable and helps alleviate my backaches from sitting too long. The wheeled design also allows easy movement. My only small issue is it can feel a bit awkward at first, but it's definitely worth the investment.\",\n      \"I'm thrilled with my new kneeling chair! It's been a fantastic addition to my home office setup. Right off the bat, I felt improvement in my posture. The cushions are padded well and provide great support for prolonged use. The wheels make it easy to move around my desk and access different workstations. The only thing I wish is for slightly more height adjustment available. Overall, very pleased and highly recommend for anyone with back problems!\"\n    ]\n  },\n  \"I19315\": {\n    \"reviews\": [\n      \"This gaming chair is super comfortable! Really pleased.\",\n      \"I absolutely love this chair! The adjustable features fit me perfectly, and it’s perfect for both gaming and working.\",\n      \"I was looking for a gaming chair and found this one. It’s a great size for my room and really supports my back during long sessions. The lumbar support is a nice touch. I also love the reclining feature! However, it's a bit heavy, which makes it difficult to move around.\",\n      \"This chair is everything I wanted! It has great height adjustability and the extra cushioning is comfortable for any long hours of gaming. I appreciate the flexibility of the reclining backrest. It would’ve been nice to have a footrest, but the design makes it easy to kick back. The only issue I had was a slight odor from the fabric at first, but that dissipated after a few days. Overall, I’d recommend it wholeheartedly!\",\n      \"I can't say enough about this gaming chair! I bought it for long gaming sessions and my back has never felt better. The adjustable arms are a great addition, and it fits my height perfectly. The seat cushion is very comfortable for prolonged use, and I love the sleek, modern look it adds to my gaming room. My only drawback is that the assembly took longer than expected—some parts were tricky to align. Nonetheless, it’s made a significant difference while I game.\"\n    ]\n  },\n  \"I09354\": {\n    \"reviews\": [\n      \"These tins are perfect for my crafts! Great quality.\",\n      \"I use these tins for my handmade balms. They’re the perfect size and feel durable!\",\n      \"These small tins are exceptionally convenient! They’ve been great for organizing my homemade scrubs and balms. The lids fit tightly, ensuring my products stay fresh. I’ve loved their sturdiness and unique rose gold design. My only complaint is they could use some additional sizing options, but still a fantastic buy overall.\",\n      \"I purchased this pack to organize my crafting supplies and they’re just what I needed! The quality is impressive, especially for the price. They’re easy to label and stack, which helps with my limited storage. Just be careful as they can scratch easily, but for the most part, I’m very happy with my purchase!\",\n      \"These tins are perfect for all my crafting and storage needs! I love using them for lotions and lip balms; the size is just right and they're incredibly durable. They have a sleek appearance and are easy to stack and label. I did have a slight issue with a few lids being a bit stiff, but overall, a quality product. Highly recommend for crafters!\"\n    ]\n  },\n  \"I46346\": {\n    \"reviews\": [\n      \"Good quality jar lifters! They work great for canning.\",\n      \"Easy to use and they lift jars perfectly! Highly recommend.\",\n      \"These jar lifters are a must-have for canning! They’re sturdy and the grips are comfortable, making it easy to lift hot jars without fear. I’ve already used them multiple times and they’ve held up well. My only minor point is that they can be a bit tough to squeeze closed initially, but with a little use, they work flawlessly.\",\n      \"I bought these jar lifters for my canning projects and they do the job perfectly! The rubber grips make it super easy to lift jars out of boiling water without burns. I love how durable they feel. My only suggestion would be to consider a slightly wider grip for larger jars; it took some getting used to. Still, I’m satisfied with the purchase overall!\",\n      \"These are fantastic tools for anyone who cans! The handles are easy to grip, and I appreciate that they won't slip out while lifting hot jars. I've used them for various sizes and they handle everything well. One thing to note though, keeping them clean can be a bit tricky as any residue can make them slippery. Just wash them well. Overall highly recommended!\"\n    ]\n  },\n  \"I22542\": {\n    \"reviews\": [\n      \"This salt box is stylish and functional! Love it.\",\n      \"I bought this to organize my spices, and it looks great on my kitchen counter. Very handy!\",\n      \"This salt box is a lovely decorative piece! I use it for salt and pepper and it looks beautiful next to my stove. The built-in spoon is a nice touch and keeps everything neat. Just wish it had more compartments for my various seasonings, but overall, it’s perfect.\",\n      \"I really love this salt box! The design is sleek and it keeps my spices accessible while cooking. The magnetic lid is easy to operate with one hand, and the spoon is attached securely to prevent losing it. My only concern is that it’s not as airtight as I hoped—it lets a bit of moisture in if left open too long. But still a great value!\",\n      \"I just adore this salt cellar! It not only looks fantastic but serves its purpose perfectly. I love the built-in spoon; it makes seasoning while cooking much more efficient. The seal is good enough for everyday use although I wouldn't store anything that needs to be kept completely airtight. Overall, an excellent addition to my kitchen, and it gives a nice rustic touch to my countertop!\"\n    ]\n  },\n  \"I16049\": {\n    \"reviews\": [\n      \"This sausage stuffer is easy to use and works great!\",\n      \"I tried making sausages for the first time with this machine! It was super easy, and cleanup was a breeze.\",\n      \"I’m impressed with the quality of this sausage stuffer! It’s very easy to operate; I made several types of sausage in no time. The included nozzles are helpful for making different sizes. The only downside I noticed is that it's a bit heavy, so storing it can be cumbersome.\",\n      \"This sausage maker has been a game changer for me. It’s straightforward to use, and with practice, I'm creating delicious homemade sausage! The sturdy stainless-steel frame means it can handle lots of use, and I appreciate that it comes with multiple nozzles. The only hurdle I faced was getting the right meat mixture—but that’s part of the fun of experimentation! Overall, I highly recommend this for anyone getting into sausage-making.\",\n      \"I can’t believe how easy this sausage stuffer has made my life! I was intimidated at first, but after my first batch, I was hooked. It’s well designed and seems to be built to last. The different nozzles give me options for various sausage sizes, and the air-release feature is fantastic. My only concern is that I wish it was a bit lighter, but I’m extremely happy with this purchase overall.\"\n    ]\n  },\n  \"I40874\": {\n    \"reviews\": [\n      \"This marinade injector is simple and effective! Love it!\",\n      \"I used this injector for a BBQ last weekend and it worked like a charm. The marinated chicken was delicious!\",\n      \"This is an essential tool for grilling in my opinion. The injector is sturdy and very easy to use. I loved being able to inject flavors into my meats. My only minor complaint is that it’s a bit tricky to clean properly, but it’s worth it for the tasty results.\",\n      \"I’m really pleased with this injector! It has made seasoning meats so much easier. I used it for a big family BBQ and everyone loved the flavor. It’s well-built and definitely feels like it will last. Just make sure to soak it in warm soapy water immediately after use for easier cleaning. Highly recommend for anyone who loves to cook!\",\n      \"This marinade injector has changed how I grill! I never realized how much flavor I was missing out on until I started using it. It’s easy to use and the design feels solid in my hand. Cleanup is a little tedious, but it’s manageable. I wish it came with some recipe ideas for marinades, but overall I’m very happy with this purchase!\"\n    ]\n  },\n  \"I46583\": {\n    \"reviews\": [\n      \"Love this electric fireplace! Keeps my room warm and cozy.\",\n      \"I got this fireplace for my living room and it looks fantastic. The adjustable flames are a nice touch!\",\n      \"This electric fireplace is a statement piece! I love how I can control the warmth and ambiance. It was easy to install and looks beautiful in my space. The only downside is it doesn’t throw heat as well as my old fireplace, but that’s expected since it’s more decorative than functional. Still a great buy!\",\n      \"I couldn’t be happier with this electric fireplace! It adds warmth and beauty to my living room. The color options make it easy to match my mood or decor style. It’s also nice that it can be both recessed and freestanding. One thing I suggest is reading the instructions carefully before installation since it’s a bit tricky but definitely worth the effort. Highly recommend it for cozy settings!\",\n      \"This fireplace has exceeded my expectations! Not only is it a stunning focal point, but it also gives off substantial heat. The remote control is super handy for changing flame intensity while relaxing on the couch! I truly love the various color options and intensity settings; it brings a lovely atmosphere to the room. The installation does require a little patience, but once done, it's effortless to operate. Overall, I’m thrilled and would recommend it to anyone looking for style and function!\"\n    ]\n  },\n  \"I32311\": {\n    \"reviews\": [\n      \"This blower works perfectly! Great replacement for my stove.\",\n      \"I installed this blower easily and it’s working like a charm. I'm happy with my purchase.\",\n      \"This replacement blower was just what my pellet stove needed. The installation went smoothly with the included hardware, and it runs much quieter than the previous one. I do wish it had a bit more power during intense use, but overall, it gets the job done!\",\n      \"I’ve installed this blower on my pellet stove, and it’s performing well. It’s quite compact compared to the original, but does not compromise on efficiency. The directions were straightforward and I appreciate that all mounting hardware was included. My only small issue was that it took a little longer to arrive than expected. Overall, I would definitely recommend this product!\",\n      \"I’m really happy with this air blower! It fit my existing setup perfectly and runs quietly while circulating air throughout the room. The installation was hassle-free, thanks to clear instructions. I do wish that it provided a bit more airflow, especially during colder nights, but it does a commendable job overall. A solid replacement part for any Winslow stove owner!\"\n    ]\n  },\n  \"I01771\": {\n    \"reviews\": [\n      \"These hangers are great for saving space! Love them.\",\n      \"This pants hanger is fantastic! It holds multiple pairs without bending.\",\n      \"I can’t get over how much space I'm saving with these hangers! They are sturdy and hold my denim and slacks perfectly. The flexibility of rotating the hook is a game changer too. My closet looks more organized already!\",\n      \"I’ve been struggling with closet space for years, and these hangers are a dream! I love the 6 layers allowing me to store my pants vertically. They feel premium and are easy to work with. I even hang my scarves on them sometimes. My only suggestion is for thicker fabrics like heavy denim; one hanger can twist slightly under the weight, but nothing major. Highly recommend!\",\n      \"I’m thrilled with this purchase! Using these hangers really freed up a lot of space in my closet. The retractable design means I can customize how I want to hang things. They're very sturdy too; I was surprised that they easily hold my heaviest jeans without bending. Cleaning them is also a breeze. Overall, I couldn’t ask for a better solution!\"\n    ]\n  },\n  \"I08477\": {\n    \"reviews\": [\n      \"These votives are perfect for my wedding! Great burn time.\",\n      \"Love these candles! They burn well and lasted as promised.\",\n      \"I bought these votive candles for a party and they worked excellently. The burn time is impressive – they lasted longer than I anticipated. They are unscented which is ideal, as I wanted them for decor and not fragrance. Great quality overall for the price!\",\n      \"These votives are exactly what I wanted for my event! They burn evenly and for the full 15 hours like advertised. The bulk set means I'm stocked up for multiple gatherings. My only advice is to use slightly wider holders for optimal burning; otherwise, they run the risk of melting too quickly. I’d definitely buy them again!\",\n      \"I’m so pleased with this pack of votive candles! They burn beautifully and really set the mood for my dinner party. I appreciate that they're unscented since I didn’t want to override the food aromas. They’re also well made, as I didn’t have any wax drips or anything messy. Overall, it’s a fantastic purchase for anyone needing reliable candles in bulk!\"\n    ]\n  },\n  \"I05897\": {\n    \"reviews\": [\n      \"These bath stickers are adorable! My kids love them.\",\n      \"Great quality safety stickers! They stick well and look cute in my shower.\",\n      \"I purchased these for my kids' bath time, and they love them! The designs are adorable and they do provide a good non-slip surface. I’ve noticed they hold well too, which is fantastic. My only concern is the need for proper cleaning to avoid soap residue making them slippery over time.\",\n      \"These stickers are a great addition to my bathroom! My kids love the ocean creatures and they help prevent slipping. They’re easy to apply, just remember to prep the tub surface well. I am a bit worried about how they’ll hold up after use, but for now, they look good and work just as needed. I would recommend for families with little ones!\",\n      \"I’m really happy with these non-slip stickers! They add a fun element for my kids while making bath time safer. The adhesion is strong and they haven’t peeled or worn after several uses yet. Just be sure to clean the tub thoroughly beforehand to ensure they stick well. Overall, a smart buy for bath safety!\"\n    ]\n  },\n  \"I42521\": {\n    \"reviews\": [\n      \"This canning kit is fantastic! Love all the tools.\",\n      \"Great set for beginners! The tools make canning so much easier.\",\n      \"This canning kit has everything I needed to start canning! The stainless steel rack is durable, and the jar lifter is a lifesaver. I love how all the tools are neatly packed. Just wish it came with a beginner's recipe book or more guides, but overall a very satisfying purchase.\",\n      \"I’m excited about my new canning set! It arrived quickly and has all the essential tools for my home canning projects. I have enjoyed using the funnel and jar lifter, they’ve made the process smooth and efficient. The only thing I wish is that the instructions were slightly more detailed for beginners. But I am loving every moment of my canning journey so far!\",\n      \"This is a must-have for anyone interested in canning! Each tool feels sturdy, and I appreciate the thoughtfulness in the design of the jar lifter—no more worries about burns. It makes filling jars much easier than previous kits I’ve used. I do recommend practicing a few times, as canning has its learning curve, but this set provides a fantastic foundation. Overall, I’m thrilled to have it in my kitchen!\"\n    ]\n  },\n  \"I32237\": {\n    \"reviews\": [\n      \"These baskets are great for organizing! Love the wheels.\",\n      \"I bought this for my kitchen and it’s very functional. Great quality!\",\n      \"This wire basket is perfect for my kitchen! The wheels make it easy to move around, and it holds fruits and vegetables perfectly. I love how it’s stackable, which saves space. The only downside is that I wish the baskets were deeper to avoid items falling out, but it’s a minor issue.\",\n      \"I'm really pleased with this fruit basket! It’s sleek and the mobility is a huge plus. I have used it for storing different fruits and snacks, and it has added some rustic charm to my kitchen. While it’s great for organization, I’d suggest ensuring heavier items are on the bottom layer as it wobbles slightly. Nonetheless, a great investment for organization!\",\n      \"This basket set is everything I needed for my kitchen! The design is not only practical but it adds an aesthetic appeal. I’ve used it for fruit, snacks, and even kitchen towels, and it fits perfectly in the space I had. The rolling feature is awesome for moving it around my kitchen without any hassle. I did notice the capacity could be better, especially once everything is stacked, but overall, it’s a solid buy!\"\n    ]\n  },\n  \"I09831\": {\n    \"reviews\": [\n      \"These crystals are beautiful! A great gift for an Aries.\",\n      \"I love this crystal set! The energy is great and they are lovely to look at.\",\n      \"This zodiac crystal set is perfect for anyone who loves astrology! The stones are beautiful and I can feel the positive energy. The box is well-designed for storage as well. The only wish I have is for more detailed info on how to use the stones for rituals.\",\n      \"I ordered this set for my daughter who’s really into astrology. She was over the moon when she opened it! The crystals are gorgeous and come nicely packaged with a detailed card about each stone, which is incredibly helpful. I appreciate the thoughtfulness that went into this product. Just a heads up, some of the pieces feel slightly smaller than I expected. Nonetheless, it’s a great gift and she’s getting great use out of them!\",\n      \"I’m very happy with my Aries crystal gift set! It’s lovely and well-crafted, making it a perfect birthday gift. The selection of stones is impressive, and each one is beautiful. I’ve noticed a difference in my focus and energy since I started using them. One minor issue is that the box felt slightly flimsy upon opening it, but it does serve its purpose. Highly recommend for anyone interested in astrology or just needing some good vibes!\"\n    ]\n  },\n  \"I08650\": {\n    \"reviews\": [\n      \"This kids bedding set is adorable! My daughter loves it.\",\n      \"So happy with this comforter! It’s soft and the dinosaur design is super cute.\",\n      \"I bought this for my son’s room and it’s just perfect! The design is bright and fun—he absolutely loves his dinosaur set. The material is so soft and machine washable, which is a huge plus for messes. The only thing I noticed is that it could use a bit more filling in the comforter.\",\n      \"I am in love with this comforter set! It’s vibrant and fits my daughter’s personality perfectly. She loves the dinosaur theme! The sheets are equally soft and feel great against the skin. Plus, it’s easy to wash and holds up well in the dryer. My only minor issue is the comforter isn’t as thick as I’d like but it’s perfect for warmer climates. Highly recommend for kids’ rooms!\",\n      \"What a fantastic comforter set! The dinosaurs add a fun touch to my son’s room and the quality is impressive. It arrives as described and feels soft, like it’s made for snuggling. It's easy to care for, which is critical with kids. The comforter could be a touch thicker, but it keeps him cozy. Overall, I couldn’t be happier with this purchase—definitely worth the money!\"\n    ]\n  }\n}",
+  "usage": {
+   "completion_tokens": 9885,
+   "prompt_tokens": 9775,
+   "total_tokens": 19660,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": 0,
+    "audio_tokens": 0,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": 0,
+    "text_tokens": null
+   },
+   "prompt_tokens_details": {
+    "audio_tokens": 0,
+    "cache_write_tokens": null,
+    "cached_tokens": 0,
+    "image_tokens": null,
+    "text_tokens": null
+   }
+  }
+ },
+ "error": null,
+ "response_time": "2026-12-01T21:47:25+00:00"
+}

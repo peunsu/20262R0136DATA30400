@@ -1,0 +1,640 @@
+{
+ "call": 53,
+ "tag": "synth:all:v4",
+ "model": "gpt-4o-mini",
+ "params": {
+  "temperature": 1.0,
+  "seed": 42,
+  "max_completion_tokens": 16000,
+  "response_format": {
+   "type": "json_schema",
+   "json_schema": {
+    "name": "product_reviews",
+    "strict": true,
+    "schema": {
+     "type": "object",
+     "properties": {
+      "I08362": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I07631": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I19906": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I06169": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I23754": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I33657": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I00228": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I46224": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I19095": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I43543": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I35087": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I46851": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I08781": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I09493": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I43150": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I24562": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I24594": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I35579": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I33572": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I35592": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I15991": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I18625": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I42065": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I48458": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I39604": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I09262": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I22148": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I11615": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I30014": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I19838": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I07446": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I33348": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I30199": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I48254": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I17470": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I03353": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      }
+     },
+     "required": [
+      "I08362",
+      "I07631",
+      "I19906",
+      "I06169",
+      "I23754",
+      "I33657",
+      "I00228",
+      "I46224",
+      "I19095",
+      "I43543",
+      "I35087",
+      "I46851",
+      "I08781",
+      "I09493",
+      "I43150",
+      "I24562",
+      "I24594",
+      "I35579",
+      "I33572",
+      "I35592",
+      "I15991",
+      "I18625",
+      "I42065",
+      "I48458",
+      "I39604",
+      "I09262",
+      "I22148",
+      "I11615",
+      "I30014",
+      "I19838",
+      "I07446",
+      "I33348",
+      "I30199",
+      "I48254",
+      "I17470",
+      "I03353"
+     ],
+     "additionalProperties": false
+    }
+   }
+  }
+ },
+ "request_time": "2026-12-01T19:38:12+00:00",
+ "input": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You are helping build a product search engine. For every product in the user message, write five customer reviews that five different buyers could plausibly post on a shopping site after buying and using the product.\n\nHow to write the reviews:\n- Write like ordinary shoppers: first person, casual, sometimes imperfect grammar or small typos.\n- Mix lengths like real reviews: for each product, one short review of 10 to 25 words, three reviews of 35 to 60 words, and one longer review of 70 to 110 words.\n- Vary ratings and viewpoints: most buyers are satisfied, some are mixed, a few are negative.\n- Describe the experience: why they bought it, how they use it, what worked or did not, size, fit, quality, durability, ease of use, value, or how it compared with expectations, whichever fits the product. Real reviews also contain side remarks (delivery, a gift, the old one it replaced, family members using it); include some.\n- Most reviews mention a concrete detail of the product in the buyer's own words; some stay vague. Do not copy marketing text and do not repeat the product title.\n- The five reviews must differ from each other in content and wording.\n- Give every product the same care, from the first to the last.\n\nOutput a JSON object that maps every product id to {\"reviews\": [five review strings]}."
+   },
+   {
+    "role": "user",
+    "content": "Products (36):\n\nid: I08362\ntitle: Beckon Ware Oven Safe Silicone Splatter Screen for Frying Pan, Black, 11 in\nstore: Beckon Ware\nfeatures: 🥓 Nonstick and multifunctional, you can use it as a steamer for cooking, pan cover for frying, grease screen, cooling mat, drain board, or food tray 🔥 Avoid painful hot splashes when frying and cooking with a food-grade silicone cover that has a heat resistance of up to 445 degrees, it can be used in the oven or stove top 🍳 This splatter shield comes with a non-melt durable stainless steel handle wrapped in a slip-proof cover for a more solid experience 🍗Uniquely designed, the little holes allow ventilation that normal pot cover does not 💰 It also has 4 raised feet that will keep your counter clean while cooking\n\nid: I07631\ntitle: Funerom Metal Flower with Wood Frame Wall Art Decor for Bathroom Livingroom Indoor Wall Sculptures(11.8×15.8 inchs)\nstore: Funerom\nfeatures: Metal Flower with Wood Frame Wall Art Decor for Bathroom Livingroom Indoor Wall Sculptures The size of the solid wood frame：11.8×15.8 inchs Materials: Wall decoration with Light green petals made of lightweight iron metal Can be hung in the living room, bedroom,babyroom or garden,and can use for wedding Hook on the back for more convenient hanging\n\nid: I19906\ntitle: iRobot Roomba Authentic Replacement Parts - Roomba 800 and 900 Series High-Efficiency Filters (3-Pack)\nstore: iRobot\nfeatures: 3-pack of replacement AeroForce High-Efficiency Filters Filter captures 99% of cat and dog dander allergens. Compatible with all Roomba 800 and 900 Series Robots Replace filters every 2-3 months to keep Roomba running at peak performance iRobot does not certify the quality or authenticity of products purchased from non-authorized resellers, & will not cover claims, provide service or offer replacements for products purchased from these sellers.\ndescription: Everything you need to perform regular maintenance on your Roomba 800 or 900 Series Robot. Kit includes three AeroForce® High-Efficiency Filters, two side brushes and one set of replacement AeroForce® Extractors.\n\nid: I06169\ntitle: 4 Pcs Multifunctional Cleaning Brush - 3 in 1 Multifunctional Bottle Cleaning Brushes, Mini Multipurpose Bottle Brush for Bottle Cover Home Kitchen Cleaning, (2Pcs Green 2Pcs Grey)\nstore: mayace\nfeatures: 3 in 1 Cleaning Brush: The package included 4 packs of 3-in-1 cleaning brushes, and a brush for three uses. 2 x Green multifunctional cleaning brushes, and 2 x grey multifunctional cleaning brushes. Multifunctional Cleaning Brush: Our cupping brush head can rotate 360 degrees in one direction (counterclockwise rotation only), with a U-shaped silicone cupping brush, stranded slit brush, stiff bristle corner brush three different functions of the brush head. Which is suitable for cleaning different cups, bottles, ice grids, molds, peelers, etc. High-Quality Material: These mini bottle brushes are made of high-quality materials, strong and durable. Ergonomic handle design, comfortable grip, strong bristles, and dirt removal ability, easy to use. Easy to Clean & Use: The cup brush with its ...\ndescription: 3 in 1 Multifunctional Cleaning Brush Mini Multipurpose Bottle Brush for Bottle Cover Home Kitchen Cleaning Package Included: 2 x Green multifunctional cleaning brush 2 x Grey multifunctional cleaning brush Size: 4.5 x 1.4 x 0.8 inches/L x W x H 3 in 1 Multifunctional Cleaning Brush: The multipurpose cleaning brush head can rotate 360 degrees in one direction (counterclockwise rotation only), with a U-shaped silicone cupping brush, stranded slit brush, and stiff bristle corner brush three ...\n\nid: I23754\ntitle: Folklore Woodland Watercolor Durable Travel Enamel Beverage Mug\nstore: Folklore\nfeatures: Part of the Folklore collection by Wild and Wolf - mix and match with the different beauty and lifestyle pieces in this brand A tale of woodland animals told through a watercolor palette of rich indigo and soft apricot hues Constructed of cold rolled lightweight steel and coated with rugged, durable enamel Enamel, easy-to-clean, coating prevents dishwasher or microwave use - hand wash only Individual mug measures 3.50\" L x 4.50\" W x 3.25\" H with handle, liquid capacity is 11 fluid ounces (325 ml)\n\nid: I33657\ntitle: Beenwoon Silicone Ice Ball Maker - Food-Grade Silicone Ice Cube Mold, 2 Pack (4 x 1.7 inch Balls Each)\nstore: Beenwoon\nfeatures: Global Store items have separate terms, are sold from abroad, and may differ from the UK version, including fit, age ratings, and labelling.\n\nid: I00228\ntitle: \"Life's RUFF Before Coffee\" Ceramic Coffee Mug Adorable Animal Pet Lover Gift\nstore: Unknown\nfeatures: 4 1/4\"H X 3\"Opening Ceramic Mug Red Paw Holds 14oz \"Life's RUFF Before Coffee\"\ndescription: #N/A\n\nid: I46224\ntitle: Silicone Jar Gaskets Replacement Reusable Silicone Seals Leak-proof Silicone Gasket Sealing Rings for Regular Mouth Canning Jars, 6 Colors (30 Pieces)\nstore: Outus\nfeatures: Sufficient quantity: there are many silicone jar gaskets replacements in orange, blue, yellow, green, transparent, red, available in 6 colors, different colors can meet your different needs, they are designed for most regular mouth cans or jars Usages: suitable for transporting food or beverage without leaking, etc., our silicone seals are featuring in good airtight and sealing effect, practical to keep your fruit, vegetable, jams, sauces and snacks in fresh condition for a long time, suitable to help store fruit and vegetables, self-made food, toiletries, soap, paint and hand-made products, etc. Safe and odorless: our replacement silicone gaskets are made of quality silicone material, non-toxic and safe to use, won't absorb flavor or odor, durable and stable to use, can keep your kitchen ...\ndescription: Silicone jar gaskets replacement reusable silicone seals leak-proof silicone gasket sealing rings for regular mouth canning jars, 6 colors Practical performance: These airtight silicone gasket sealing rings are good replacements if your gaskets wear out, they can be applied to keep your fruit, vegetables, jams, sauces preserved, it is effortless to wash and easy to assemble them. Specifications: Size: Outside diameter: approx. 10 cm/ 4 inches Inside diameter: approx. 7 cm/ 2.8 inches Thickness: ...\n\nid: I19095\ntitle: LuxurYou Bathtub Mat Non Slip | Double-Layered Shower Mats with Suction Cups | Improved Drainage, EZ-Dry, Premium Grip Tub Mat | Extended 16x31in. | Non-Toxic, BPA, Latex, Phthalate Free (Waterfall)\nstore: LuxurYou\nfeatures: 🛀 HIGH-QUALITY MATERIALS WITH PREMIUM GRIP - The LuxurYou bathtub mat is made of premium eco-friendly TPE/PP materials that last much longer than average tub mats. The base of the shower floor mat is covered with strong suction cups to prevent skidding. Stay firmly planted on your feet, with ease and without worry. 🛀 NON-SLIP, DELICATE TO FEET SURFACE - This tub mat presents a superb textured surface for an additional non-skid performance. With a slip-resistant rubber pattern that gently massages your feet, this bathtub floor mat makes showers both safer and more pleasurable. 🛀 EZ-DRY CONSTRUCTION WITH INNOVATIVE DRAINAGE - Unlike other shower floor mats with small drain holes, the simple innovative tech of LuxurYou features hundreds of open drainage areas that allow water to circulate ...\n\nid: I43543\ntitle: 6 Pack Reusable Shopping Grocery Bags Foldable, Washable Grocery Tote with Pouch, 35LB Weight Capacity, Heavy Duty Shopping Tote Bag, Eco-Friendly Purse Bag Fits in Pocket Waterproof & Lightweight\nstore: reroucky\nfeatures: Polyester Imported Polyester lining No Closure closure Eco-Friendly & Cute Designs: Long-lasting, reusable groceries bags reduce waste while looking fabulous, reusable bags grocery with cute pattern can add some fun to your shopping grocery by using reusable grocery bags like these; It is excellent for daily supplies when you need for a quick trip or birthday party, grocery store, gardening, camping, overnight sack farmer's market, outdoor adventures, supermarket, etc. Washable & Reusable Grocery Bag: reusable grocery shopping bags only use pure ripstop polyester to craft, our standard shopping bags reusable. Our shopping tote can be washed every time after you use. Recommend Mild Detergent and Hang to Dry! Handy & Ready Use: ALWAYS forget totes when you head into the stores? No problem. ...\ndescription: 100% Satisfaction Guarantee: If for any reason you are not satisfied with your purchase, please contact us because our number one goal is customer satisfaction and we are committed to making it right for you. Features: Extra large capacityWear resistant and sturdy materialThis portable grocery bag can be folded up to put in your pocket or purse It helps low carbon and environmental protectionreduce plastic pollution Great for shopping, travelling, or just grocery store shopping Advantage: ...\n\nid: I35087\ntitle: iDesign Cabinet Binz Divided Rotating Turntable Tea Packet Organizer, 9\" x 9\" x 3.01\", Clear\nstore: InterDesign\nfeatures: DIVIDED TURNTABLE ORGANIZER: Designed with five divided sections and a center cup to provide efficient rotating storage for tea-making necessities in cabinets, on shelves, or on the countertop OPEN DESIGN WITH RAISED SIDES: Open design keeps items visible and easily accessible, while taller raised sides prevent them from falling out while turning the organizer VERSATILE USES: Can also be used to organize other kitchen and pantry items as well as in the bathroom, bedroom, office, or anywhere that you need additional organization MADE WITH BPA-FREE PLASTIC: Durable BPA-free plastic construction stands up to every day use and is easy to clean with mild soap and water EFFICIENT SIZE: Measures 9\" x 9\" x 3.01\" and is ideal for adding storage in compact spaces\ndescription: Keep your tea-making necessities organized and in reach with the iDesign Cabinet Binz 9\" Divided Rotating Turntable Tea Packet Organizer. This turntable is designed with five divided sections and a center cup to provide efficient rotating storage for individually-wrapped tea bags, sugar packets, sweeteners, stirring sticks, and more in cabinets, on shelves, or on the countertop. The open design ensures that items are always visible and easily accessible, while the taller raised sides prevent ...\n\nid: I46851\ntitle: Dog Cookie Cutters 3-Pc Set Made in USA by Ann Clark, Labrador Dog, Paw Print, Dog Bone\nstore: Ann Clark Cookie Cutters\nfeatures: Dog lovers and puppies alike will enjoy treats made with our 3 piece Dog Cookie Cutter Set. Made in America; manufactured for over 30 years with certified food grade USA made steel. Recipe booklet included; make delicious cut cookies from Ann’s personal recipes. Craftsmanship; the Clark family specializes in original designs which make great sugar cookies. Baking and party supplies; cut, mold and decorate themed shapes for holidays and parties.\n\nid: I08781\ntitle: Magnetize Memories with 4x6 in Adhesive Photo Magnets 5pk. Peel-and-Stick Magnetizers Turn School Crafts, Family Pictures or Kids Art Into Durable, Flexible Gifts. Custom Sheets for Fridge or Car\nstore: EUCATUS BEST PRODUCTS & GIFTS\nfeatures: MAGNETIZE YOUR MEMORIES! Our easy magnetizers transform art and photos into refrigerator, desk or car magnets. Great for Christmas pics, wedding save-the-date invites, and other memorable gifts. EASY TO CUT FOR ANY JOB! Our magnet sheets are easy to personalize. Simply peel back the adhesive, apply whatever you want to magnetize, and cut the magnetic sheet to your desired shape. GUARANTEED FOR LIFE. We offer a No-Nonsense Lifetime Satisfaction Guarantee on all our magnet sheets. If at any point you're not 100% happy, just send us an email, and we promise to make it right! OUR DURABLE, FLEXIBLE MAGNETS ARE BUILT TO LAST. Our magnets withstand water, wind, heat and cold, so you can rest assured that your cards will stick to fridges, cars and file cabinets easily. STORE AND ORGANIZE COMPLEX ...\ndescription: Make Life Memorably Magnetic with Customizable, Adhesive Magnet Sheets! These peel-and-stick magnet sheets quickly transform your priceless photos, art and milestones into high-quality magnets for your fridge, locker or filing cabinet. They're easy to use and can be cut to size for any arts and crafts project. Celebrate Holidays, Occasions and Everyday Life with Magnetizer Sheets. Life is full of memories you want to hold onto. Always keep them in sight with these adhesive magnetic sheets. ...\n\nid: I09493\ntitle: The Parfumerie Incense Coffin/Burner Extra Large for 19 in. Incense Sticks - Brass Moon & Stars\nstore: The Parfumerie\nfeatures: Incense coffin/burner extra large size for 19 inch incense hand crafted with brass stars and half-moons and a hidden incense storage compartment* 18 inch interior this coffin is designed for the larger 19 inch incense for extra long burn time. Please note that because this is a handmade item, there may be slight variations and imperfections, none of which will detract from the overall appearance of the burner!\ndescription: Incense coffin/burner extra large size for 19 inch incense hand crafted with brass stars and half-moons and a hidden incense compartment* 18 inch interior this coffin is designed for the larger 19 inch incense for extra long burn time. Will work with smaller (10 inch & 11 inch) incense sticks. Sustainable harvested product. Please note that because this is A HANDMADE ITEM, there may be slight variations and imperfections, none of which will detract from the overall appearance of the burner! ...\n\nid: I43150\ntitle: BRABUD Feng Shui 2'' Resin Laughing Happy Buddha Statue Golden Figurines Set of 6 (Samll Gold)\nstore: Brass Statu\nfeatures: <b>PRODUCT ATTRIBUTE — Product box Specification:</b> 10in x 3in. <b>Include：</b>6 Laughing Buddha Statues. <b>Product Size:</b> Each High (About) 2in . <b>Total (About) Weight: </b>0.51 lb. Because of manual measurement, the size will be a little error, please understanding. <b>PRODUCT MATERIAL — </b>Resin. Resin material is environmentally friendly material，products meet the US and European export quality standards, health and harmless. <b>LAUGHING BUDDHA —</b> Exquisite workmanship,gold color. A set of six,express different forms of laughter. It Is said that his inner smile is so strong that his whole face is exudes a smile, no matter where he went, have brought happiness. It is said that his stomach has a lot of wealth, it will bring all the good luck and prosperity of the family, and ...\ndescription: Product Specification: 10in x 3in. Include： 6 Laughing Buddha Statues. Product Size: Each High (About) 2in . Total (About) Weight: 230g. Because of manual measurement, the size will be a little error, please understanding. Product material : Resin. Resin material is environmentally friendly material，products meet the US and European export quality standards, health and harmless. Laughing buddha: Exquisite workmanship,gold color. A set of six,express different forms of laughter.It Is said that ...\n\nid: I24562\ntitle: 12 Pcs Airplane Bottle Opener with Gift Box for Baby Shower Return Gifts and Party Favor Wedding Birthday Decorations (12pcs with Gift Box)\nstore: Yansanido\nfeatures: Include: 12 pcs airplane beer bottle opener, each bottle opener with a gift box Size: 3.94 inch x 3.94 inch of bottle opener, 4.5 inch x 4.1 inch of box Material: high strength zinc alloy, durable and last longer Industrial Art: electroplate gold and no rust Purpose: baby shower return gift, wedding favor gift, party decoration\ndescription: 12 Pcs Airplane Bottle Opener with Gift Box for Baby Shower Return Gifts and Party Favor Wedding Birthday Decorations (12pcs with Gift Box)\n\nid: I24594\ntitle: Copco Clip-and-Go Sports Water Bottle with Flip Top Lid, 24-Ounce, Green\nstore: Copco\nfeatures: 24-ounce capacity Made from BPA-free material Flip-top lid Green accent\ndescription: Carrying a travel mug is no longer just a way to take your beverage with you-it’s a fashion statement. 24-ounce capacity clip and go durable polycarbonate travel mug has an easy flip-top lid and clip incorporated into the handle design.\n\nid: I35579\ntitle: Signs 4 Fun SRMO Dodge-Mopar Round Sign, Red\nstore: Desperate Enterprises\nfeatures: Embossed Aluminum Built To Last. Great Item To Give as A Gift.\ndescription: Dodge - Mopar Round Sign\n\nid: I33572\ntitle: JOYIN 72 Pcs Halloween Goodie Bags Halloween Assorted Trick-or-Treat Bags Halloween Plastic Candy Bags for Halloween Trick-or-Treat Snacks, Halloween Party Favors, Party Supplies, Classroom Prizes\nstore: JOYIN\nfeatures: 🎃SUPER VALUE PACK. Our Halloween Goodie Bags Set for trick or treat includes 72 pieces (11\" X 17\" inches) Halloween Candy Bags with 6 unique designs of plastic bags. Those bags our bags are big enough to fit your favorite Halloween candy, treats, and even small toys! 🦇UNIQUE DESIGN. Every Halloween goodie bags set comes with an assortment of 6 creepy yet cute designs that include everything from vampires, ghosts, spiders, candies, jack-o-lanterns, and other elements. making them a fun and festive addition to any Halloween event! Perfect for Haunted Halloween Parties, Trick-or-Treating, Party Event Supplies, Halloween Snacks, Halloween Goodie Bags, Classroom Giveaway Goodie Bags, Halloween Treat Bags, Classroom Prizes and More! 💀ENDLESS FUN. This Halloween Party Treat Bag provides an ...\n\nid: I35592\ntitle: Melamine Pasta Bowls Large Salad Bowls Set 9 inch Sets of 6 pcs Soup Bowls Wide Shallow Flat Turquoise Teal Round Dinnerware Tableware Dishwasher Safe Not Microware Not Oven\nstore: Topmela\nfeatures: <p><b>✔️BOWL SET INCLUDES</b>:6 bowls 9 inch diameterX1.57inch high</p> <p>✔️<b>MELAMINE PASTA BOWL SET</b>: Our melamine pasta and soup bowl set simpressively shatter-proof, chip-resistant, and scratch-proof to treat you to extra durability. Our 100% melamine pasta bowl sets which is thicker then other 30%-50% melamine bowl sets has high quality.</p> <p>✔️<b>SAFE PASTA BOWLS</b>: Melamine is BPA free and dishwasher safe but DO NOT MICROWAVE as it is HARD PLASTIC material that feels like ceramic but is lighter and less prone to chipping and breaking than ceramic.</p><p>Melamine dinnerware is also top and bottom rack Dishwasher Safe</p> <p>✔️<b>DESIGN OF PASTA BOWL SET</b>：The inspiration comes from the ocean and the forest which represent nature as our food is a gift from her. Our bowl ...\n\nid: I15991\ntitle: Mixer Mover Sliding Mats for Kitchen aid Stand Mixer Slider Mat Pad Kitchen Appliance Slide Mats Pads Compatible with Kitchen aid 4.5-5 Qt Tilt-Head Stand Mixer Artisan Classic\nstore: Oudizz\nfeatures: [ Mixer Slider Mat ] -This mixer mover slide mat for Kitchen aid Stand Mixer can help you easily move your heavy mixer from the storage corner to the edge of your operation. fits perfectly to your Stand Mixer base, you just need to distinguish between the front and back side and put your mixer on it.It not only save your counter top space, but also protect your marble or tile kitchen counters from scratching. [Easy to clean] After dozens of actual tests for material, we finally chose to use a combination of rubber and cloth to make this sliding pad for kitchen mixer accessories. This material is easy to clean and can easily move your blender without affecting its normal operation. [ High Quality Material ] - The mixer mover is a combination of high grade non-slip odorless rubber and ...\n\nid: I18625\ntitle: Keep My Son Safe Ribbon Magnet by Magnet America is 8\" x 3.875 Made for Vehicles and Refrigerators\nstore: Magnet America\nfeatures: This product is proudly made in a small town in North Carolina, USA. We pride ourselves in producing our products with high quality and durable materials that are all made in the USA. This is a high-quality UV protected vinyl that is backed with a thick .030 magnetic material. This strong and durable magnet makes this product perfect for any metal surface This yellow ribbon magnet can be used to show your support for those serving our country and that they are in your thoughts and prayers. The dimensions for this ribbon magnet are 3 7/8\" x 8\"\n\nid: I42065\ntitle: iHomey Folding Wagon\nstore: iHomey\nfeatures: Collapsible Folding Wagon\ndescription: Collapsible Folding Wagon\n\nid: I48458\ntitle: DenSan Wide-Board Stainless Steel Suitable for Vegetable Slicer Cheese Chopper Lemon Fruit Shavings Grater Multi-funct, S-1, Red\nstore: DenSan\nfeatures: Lifetime: If any problem with the Cheese Grater, Please don't worry, just return it, We will full refund to you for every Penny. Stainless steel sharp blade: The blade of DenSan wide-board grater is made of food-grade 304 stainless steel and are eu-approved for food-grade hygiene standards. Which with uniquely designed to grate food into small pieces. Can be used for hard cheeses, onions, citrus, fruits, lemons, ginger, vegetables, chocolate, potatoes for Salad, pasta or pizza toppings, cakes etc. The large ergonomic handle: Handle is truly comfortable to hold and the non-slip foot keeps the tool safe and steady when working on the generous wide grating surface, reinforced with a stainless steel frame. DenSan vegetable grater's handle is made of food-grade PP material, and wrapped soft ...\ndescription: At a glance does a beautiful job on lemon, Lime, orange, citrus, Parmesan, etc.. an amazing tool that makes life easier in the kitchen: -large, soft ergonomic BPA-free handle, for comfortable and good grips. -non-slip rubber base keeps the utensil safe and steady. -made of food-grade 304 stainless steel. -eu-approved for food-grade hygiene standards. -large flat grating surface, designed to let you quickly. -firmly built and reinforced with a stainless steel frame. -its very easy to clean and ...\n\nid: I39604\ntitle: BZOOSIU Brushed Nickel Lotion/Soap Dispenser,Stainless Steel Pump for Kitchen and Bathroom (8.5Ounce - Refillable) Exclusive Sale for This Brand\nstore: BZOOSIU\nfeatures: Classic Design: the Bzoosiu Soap Dispenser thanks to its unique design, which can beautifully decorate any home, adding visual appeal to any bathroom & kitchen Practical: The clear plastic mid-section of this stainless steel beauty of a liquid soap dispenser makes it easy to see when you need to refill so you don't have to walk out of the bathroom without washing your hands anymore. Rust Free: Extremely rust-resistant, 304 Stainless Steel, makes for a safe and hygienic dispenser. Easily Use Pumps: The stainless steel pump primes quickly and can easily pump regular hand soap, dish soap and lotion, great for the kitchen and bath. 90 days refund and One-year Replacement Warranty\ndescription: About BZOOSIU - Professional Moden Kitchen Fixtures Manufacturer. Make Life Easier ! With superior material, strict production process and modern design, we provide high quality kitchen fixtures for you! T Brushed Nickel Lotion / Soap Dispenser ,Stainless Steel Pump For Kitchen and Bathroom (8.5Ounce - Refillable) Exclusive Sale For This Brand SPECIFICATIONS Pump Material : SUS 304 Stainless SteelBottle Material : SUS 304 Stainless Steel + PlasticSurface Finish : Brushed NickelProduct ...\n\nid: I09262\ntitle: Ninja Ultima Blender Plus BL830 1500-watts Total Crushing Technology, 72 oz. BPA-free Pitcher, (3) Pro Single Serve Cups, Multiple blades, Pro 10 speed + Pulse (Renewed)\nstore: Ninja\nfeatures: 1500 Watts (2 HP) of Performance Power - Pro Variable 10 Speed + Pulse - 72 oz. Blender Pitcher - Total Crushing Blade Technology - High Speed Cyclonic Technology - Stainless Steel Blades - 3) Nutri Ninja To-Go Cups w/ Sip and Seal Lids - Ultima Creations Cookbook - BPA Free and Dishwasher Safe The Ninja Ultima Blender+ offers beyond professional blade speed and performance to help create chef-inspired results at home With the Dual Stage Blending technology you can create endless possibilities. Dual Stage Blending is Ninja's patent pending gear system which offers high torque Total Crushing technology AND high speed cyclonic blending in one jar to crush down ingredients and then liquefy them. Pro Variable Speed features a 10 speed variable dial as well as a powerful pulse up to 24, 000 ...\ndescription: - 1500 Watts (2 HP) of Performance Power - Pro Variable 10 Speed + Pulse - 72 oz. Blender Pitcher - Total Crushing Blade Technology - High Speed Cyclonic Technology - Stainless Steel Blades - 3) Nutri Ninja To-Go Cups w/ Sip and Seal Lids - Ultima Creations Cookbook - BPA Free and Dishwasher Safe\n\nid: I22148\ntitle: Ycc ice (3-Pack )mini ice cube trays 160 Grids Small Ice Maker Great for Easy Release Small Ice Cube Molds for Kitchen Bar Party Drinks\nstore: Ycc ice\nfeatures: [HIGH-QUALITY MINI ICE CUBE TRAYS] Each ice tray makes 160 small 3/8\" (1cm) cubes. You can use it to make crushed ice, smoothies, small candies frappuccinos small chocolates [FOOD-GRADE SAFETY MATERIAL] Made of food-grade silicone, our ice cube trays are 100% BPA-free to keep your ice safe for drinking. Can be put in the oven Great for baking hard candy, pet treats, or baby food! After using it, you can easily put them in your dishwasher. [QUICK FREEZING AND FAST CHILLING] The Stackable feature saves your kitchen room, Make small ice cubes that will chill your drink super quick so you can enjoy that nice cold first sip much sooner. This little crushed ice cube tray also freezes cubes much faster Greatly shorten your waiting time [EFFORTLESS ICE RELEASE & CLEAN] Each ice cube trays made of ...\n\nid: I11615\ntitle: Clean Dirty Dishwasher Magnet Sign Indicator (Black White)\nstore: Pacific Impressions Gifts\nfeatures: 2.25 Inch Dishwasher Magnet Black and White Design Easily Indicate If You Have Dirty Or Clean Dishes Magnitized Back Keep Clean With Damp Cloth\ndescription: No more wondering if the dishes are clean or dirty. Rotate magnet with \"CLEAN\" up to indicate clean dishes at the beginning or end of a wash cycle. Rotate magnet with \"DIRTY\" up to indicate dirty dishes or empty dishwasher. Magnet is water resistant but not meant to be submerged in water. Face of Magnet is easy to keep clean with a clean damp cloth.\n\nid: I30014\ntitle: Hoover 34123020 Gasket Genuine Original Equipment Manufacturer (OEM) Part\nstore: Hoover\nfeatures: This part is compatible with models including; U4495---,C1415---,C1633012,U7071-080,U4525---,C1815,U4353---,C1119,C1111---,C1800001,C1634,C1810,C1633,C1810001,C1125---,U4523,C1529---,U4517---,U4513---,C1119080,C1429---,U4515---,C1800016,U4383---,C1433---,U4505---,C1805,U4391---,U4425---,C1525---,C1800,U7069-080,C1820,C1067---,C1091---,C1401---,C1069---,C1810016,U7069,U4329---,C1K01---,C1407---,C1405---,C1629--- Genuine Original Equipment Manufacturer (OEM) part. Compatible Brands: Hoover 131553\ndescription: Genuine Original Equipment Manufacturer (OEM) parts! Hoover 34123020 Gasket For Hoover.\n\nid: I19838\ntitle: Coaster Furniture Coffee Table with Casters Rustic Brown 701128\nstore: Coaster Home Furnishings\nfeatures: Set includes: One (1) coffee table Product materials: Ash veneer, MDF, metal Finish: Rustic brown Number of shelves: 1 Dimensions: 19 inches high x 48 inches wide x 24 inches deep\ndescription: Enhance a traditional living room with down-home, country appeal. This coffee table is crafted with two large panels of rustic brown wood, infusing it with old-fashioned charm. Its classic silhouette is appealingly offset by the dark metal finish of its frame. A sturdy table top and large lower shelf offer ample storage space for your convenience. Complete with four fully functioning metal wheels, this table is attractive and versatile.\n\nid: I07446\ntitle: CUKBLESS Wine Glasses for Red or White Wine, Hand Blown Large Wine Glass Set of 2, Blue Crackle Lead-Free Stemmed Glassware for Gift,Anniversary Party,Birthday-20 Ounce\nstore: CUKBLESS\nfeatures: Blue Ice Crackle: The inspiration for the design is the blue ice crackle that spread upward from the bottom of these glasses， You can have unique wine glasses and great tasting while enjoying your wines. Hand Blown：By combining traditional hand blowing and laser cutting， We carefully crafted glasses with a design pattern and smooth rim，which will direct the wine to the center of the tongue, bring out the full intense flavor of wine- red or white. Large Bowl Capacity: These wine glasses have a large bowl for 20oz capacity and a stable stem for better grip.Lead-free glassware with a wide round mouth bowl elegantly balanced by a durable base. An Ideal Gift: Give your loved ones the ideal gift for special moments, celebrations such as Birthday, Anniversary, Mother's Day, Father's Day, ...\n\nid: I33348\ntitle: Alternative Imagination Premium California White Sage Smudge Sticks (9 Inch), 2 Pack, Packaged in USA\nstore: Alternative Imagination\nfeatures: 🌱 Sustainably Grown - Are you looking for a high-quality sage smudge stick, but concerned it may be tainted by chemicals or illegally poached from the wild? Alternative Imagination California White Sage is all natural, sourced from small family-owned farms, and grown naturally. ✨ Cleansing Properties - Traditionally used in smudging rituals to clear negative energies, for spiritual purification, and blessing spaces, white sage is the ideal herb for getting rid of bad luck and restoring serenity in your life. People love using our white sage smudge sticks for cleansing their auras, homes, and ritual spaces. ⚖️ Balancing Energy- Burn white sage during meditation and yoga, to boost positivity and creativity, and to find balance within yourself. ♨ Aromatherapy - Do you suffer from stress or ...\n\nid: I30199\ntitle: Chicago Cutlery B144 4pc Walnut Tradition Steak Knife Set\nstore: Chicago Cutlery\nfeatures: Each knife features an ergonomic Fibrox Pro handle Material and workmanship Expertly crafted in Switzerland in 1884, High-carbon stainless steel blades feature our exclusive Taper Grind edge technology for optimum sharpness, edge retention and easier resharpening. Full tang blade extends from tip of the knife to end of the handle for added balance and strength Classically designed solid walnut handles provide comfort and safety when cutting Triple compression brass rivets hold the handles securely to the blade for added safety and stability. Full Lifetime Warranty\ndescription: Chicago Cutlery B144/ 1104670 4\" Wood handle steak knife set walnut tradition (2-pack)\n\nid: I48254\ntitle: 2.5 Qt Sauce pan with a Steamer pot, Double Boiler for Chocolate Melting, Stainless Steel Steamer Set with Glass Lid for Candle Making - Clear View while Cooking, Dishwasher & Oven Safe 2.5 Qts\nstore: Cyrosa\nfeatures: Superior Material - 3 Qt capacity bottom pot can be used independently as a saucepan. It is impact bonded with the highest quality 18/10 stainless steel and aluminum, which promotes long durability and fast cleaning. Our double boiler come with riveted ergonomic handles with hanging loops for comfort and strength and handle stayed cool while over heat. EVEN HEAT DISTRIBUTION - Our stackable cookware pieces have 3.5 millimeter aluminum encapsulated disk bottoms, impact bonding with high-quality 18/10 stainless steel, which provides the perfect heat distribution and protection system. MULTIPLE USES - Perfect for melting butter, cheese, candy, chocolate, candle making etc. Also it can be used as a normal steamer pot, as well as a saucepan. It is a perfect item for your melting, steaming, and ...\n\nid: I17470\ntitle: Joseph's Studio by Roman Inc., Our Lady of Lourdes, Renaissance Collection, Religious Statue, Holy Family, Memorial, Angel, Patron Saint, Garden Décor (6x2x1)\nstore: Roman\nfeatures: INCREDIBLE DETAIL: Bring inspirational spirit to any personal or favorite space. The impeccable finishes, realistic stone texture, and beautifully crafted features makes this statue a charming addition to your garden, porch, patio, or yard. EXCEPTIONAL QUALITY: This unique statue is carefully constructed of high-quality resin and stone, rendering it very durable and long-lasting in a garden, yard, porch, or patio setting year round. HIGHLY DETAILED CRAFTSMANSHIP: This splendid piece of art is from the renowned Joseph's Studio collection. The fine attention to details and intricate painting of each Joseph's Studio complements natural settings as a decorative piece of outdoor decor. DECORATIVE RELIGIOUS DECOR AND GIFT: Each item in the Joseph's Studio Renaissance Collection makes for a ...\ndescription: Roman is a leading producer and exclusive distributor of more than 6,000 gifts and decorative accessories. Started in 1963, it is among the largest privately owned and operated firms in the industry. Roman offers a vast array of Christmas decorations and a wide range of inspirational, special occasion, and year-round giftware. In addition, Roman is known for its collections that include Fontanini Heirloom Nativity, the Joseph’s Studio Collection, Alexa’s Angels, Music Boxes by Roman, and Roman ...\n\nid: I03353\ntitle: AxeSickle 8 inch Stainless Steel Cocktail Muddler, Grooved Nylon Head, Mojito Bar Tool.\nstore: StripedBlue\nfeatures: - Top-quality muddler bur tool that's essential for completing your classic home barware collection, crafted with a sleek stainless steel design and grooved nylon head that allows ingredients to fully permeate a drink with their flavor profile, so less of the mixer is needed to give the drink a more complex aroma and taste. - Unlike wooden muddlers our premium stainless steel muddler won't degrade into your drink (no one wants wood fragments in their drink), absorb flavors or stain making it easy to clean, even in the dishwasher. - Not only can you muddle amazing Mojitos but the nylon head is solid enough to muddle citrus and other tough fruits all while feeling sturdy and stable in your hand and without breaking your glass! - Perfect for Muddling All Types of Herbs, Spices, Fruits and ...\ndescription: This top-of-the-line stainless steel cocktail muddler Moscow Mule bar tool belongs in every bartender's hand. If you have never used a muddler, now is the time to discover what it does for your drinks, and if you are experienced in using the essential bar tool, you'll be impressed with the quality of this one! it's a highly thoughtful birthday gift or housewarming present, great for starting off someone in the world of cocktail-making. A black nylon head with delicate teeth on its bottom ..."
+   }
+  ]
+ },
+ "output": {
+  "model": "gpt-4o-mini-2024-07-18",
+  "finish_reason": "stop",
+  "content": "{\"I08362\":{\"reviews\":[\"Works great! No more oil splatters everywhere. Love it!\",\"I bought this to cover pans while frying, and it did a good job. Only downside is it's a bit heavy, but I manage.\",\"This splatter screen has been a game changer for my frying! It really does prevent mess. I even use it when steaming vegetables. The stainless steel handle feels sturdy, but I wish it was a bit longer for better reach.\",\"When I first saw this silicone cover, I wasn’t sure if it would really help with splatters. After using it several times for frying chicken and bacon, I can confirm that it works! The raised feet keep it off the counter, which is a neat feature. Plus, you can use it to steam veggies too. It’s super versatile!\",\"Very happy with the purchase! This splatter screen not only reduces splatters but doubles as a steamer and cooling mat. I've found myself using it for so many things in the kitchen! The quality is quite impressive; no signs of wear after using it multiple times. I just wish it came in larger sizes too. Definitely worth the money.\"]},\"I07631\":{\"reviews\":[\"Looks great on my wall! Perfect size.\",\"I purchased this metal flower art for my bathroom, and it adds such a nice touch! It was easy to hang and looks really elegant. The color is a pretty green, blends well with my decor.\",\"This piece is more beautiful in person! I hung it in my living room and get compliments from everyone. The wood frame adds a nice rustic feels and it's lightweight, which made hanging easy. I just wish the metal petals were a bit sturdier, but overall, it's a nice decor item.\",\"Really like this wall art. I put it in my hallway, and it added a nice pop of color. The wood frame feels solid, but the metal flowers were a little dented when they came. Not a big issue, just a little annoying. Still, it looks pretty nice!\",\"When I received the metal flower art, I was thrilled! It was nicely packaged. The colors are wonderful, and it hangs effortlessly. I placed it in my guest bathroom. It's a wonderful accent piece that adds character. That said, I hope it holds up over time as I'm concerned about the fragile metal flowers scratching easily.\"]},\"I19906\":{\"reviews\":[\"These filters really keep my Roomba working well!\",\"I bought these replacement filters for my Roomba and they're a perfect fit. They get rid of allergens from my pets. I replace them every couple months as recommended. Just wish they were a bit cheaper!\",\"Great product! They fit my 900 series perfectly and definitely help with my pet hair problem. Just a bit pricey, but worth it for clean floors!\",\"These filters worked just like the original ones. I've used them in my Roomba for months, and my allergies have definitely improved! Make sure you replace them every few months. I do think they could be priced better for a 3-pack though, considering I go through them pretty quickly! Still, good product!\",\"Not sure I’d buy again. My Roomba doesn’t seem to pick up as well with these filters as it did with the original ones. They fit fine, but I’m wondering if they’re slightly less effective. I might look for a different brand next time.\"]},\"I06169\":{\"reviews\":[\"Handy little brushes!\",\"These cleaning brushes are a lifesaver! I have different types for the hard-to-reach places in my bottles. Love the bright colors too!\",\"I’ve been using these brushes for a few weeks now, and they are so handy for cleaning a variety of things. The U-shaped brush works perfectly for the bottom of my bottles. My only complaint is that the bristles could be a bit firmer for tougher stains.\",\"I got these bottle brushes mainly for my kids’ sippy cups, and they work wonders. The different heads make it easy to clean everything from baby bottles to drinking bottles. The fact that they rotate 360 degrees is really cool. My only concern is that I wish they were a little longer for taller bottles. Overall, really useful!\",\"These brushes have made cleaning my kitchen so much easier! The 3-in-1 feature is fantastic for getting into all sorts of nooks and crannies in bottles. I use them for my smoothie cups, kids’ bottles, and more. Very durable and easy to grip, even when wet. I also love how they come in different colors—I never lose them! Highly recommend, especially for anyone with little ones.\"]},\"I23754\":{\"reviews\":[\"Cute mug! Nice size!\",\"I bought this mug for camping trips and it's better than expected. Love the cool design!\",\"The colors on this mug are just gorgeous! I was looking for something unique for my collection, and this fits perfectly. It’s lightweight too! Just be careful with hot drinks since it's made of enamel.\",\"This is such a beautiful cup! Perfect for my morning coffee while camping. I love the woodland scene, it’s so whimsical. Just keep in mind it has to be hand washed since it's enamel, not dishwasher safe. But that's alright! I've enjoyed using it, it’s become my favorite camping mug for sure!\",\"Absolutely love this mug! It has a lovely design that fits perfectly with my outdoor vibe. It keeps drinks warm and looks stunning. The quality is on point too; it's sturdy and easy to clean. I wish it came with a lid, but I’m still very happy with it! Highly recommend for anyone who enjoys nature and coffee!\"]},\"I33657\":{\"reviews\":[\"Makes ice balls quickly!\",\"These molds are so cool! They make perfect ice balls for my drinks. Very easy to use!\",\"I got these silicone ice molds for parties, and they work great! The ice balls are fun and they chill drinks fast. If you fill them too high, it can be a bit messy during freezing, but that's part of the fun!\",\"I was excited to try these ice ball makers, and I'm happy! They create perfectly round, large ice balls that fit well in my whiskey glass. Just be careful to fill them because overflow can happen. The silicone material is high quality, and releasing the ice is a breeze. Great addition for any drinker!\",\"These ice ball makers are fantastic! I didn’t know what to expect but they really deliver. The ice balls last long and don't dilute my drinks too quickly. The silicone is very flexible, making it easy to pop out the ice. Only thing is if you don’t fill them right, they can leak during freezing. But overall, I think they are well worth it! Perfect for entertaining!\"]},\"I00228\":{\"reviews\":[\"Cute mug for dog lovers!\",\"This is the perfect gift for my dog-loving friend! It's adorable and holds enough coffee.\",\"I bought this mug because it was cute and it came just as expected. It’s nice and sturdy too! The phrase is super relatable for pet owners, just love how it looks on my countertop. Would recommend it to anyone!\",\"I think this ceramic mug is just perfect! It’s bright and fun, and the 14-ounce capacity is great for my oversized morning coffee. The red paw print adds a lovely touch. Just be careful putting it in the dishwasher; I think hand washing keeps it looking newer longer. But it makes my mornings so much happier!\",\"I absolutely adore this mug! I bought it as a gift, and I ended up keeping it for myself! The saying is so true, and I love the cute paw print design. It feels sturdy and well-made, and the size is perfect for my daily coffee fix. I would definitely recommend it as a gift for any pet owner out there!\"]},\"I46224\":{\"reviews\":[\"Great seals, lots of colors!\",\"These silicone gaskets are exactly what I needed for my canning jars. Very handy!\",\"I bought these silicone seals for my jars, and I’m impressed. The quality feels excellent, and they fit perfectly without leaking. I've used them for canning and storing various foods. The six colors are a fun bonus!\",\"I was checking out different gaskets for my canning projects, and these really stood out. They are easy to clean and were shipped quickly. They fit snugly on my jars, helping ensure everything stays fresh. One thing to consider is that darker colors tend to get a little stained with certain foods, but overall, I’m really happy!\",\"These silicone jar gaskets are the best! I've started canning a lot more, and these make it easy to store everything, keeping food fresh. I love how many colors come with the pack; it’s super convenient to sort jars at a glance. Just a tip: make sure to clean them after every use to maintain the bright colors! }\"]},\"I19095\":{\"reviews\":[\"Super comfy mat! Would recommend!\",\"This bath mat has excellent grip and feels great underfoot. Love it!\",\"I really love this bathtub mat! It stays in place thanks to the strong suction cups, and it dries quickly after use. The non-slip surface is perfect for my kids. I feel safe letting them bathe without worrying about slipping. Just make sure to clean it regularly.\",\"My husband and I were on the lookout for a non-slip mat for our new bathroom, and we’re both really happy with this purchase. The drainage is excellent, and it has a very soft feel. However, it took a bit of time to get used to stepping on it because it’s cushy and different from others. I would say it’s definitely high quality!\",\"Wow! This mat exceeded my expectations! It fits great in my tub, and the drainage design is effective in keeping the surface dry. The eco-friendly materials are a plus, and I feel good using it every day. It adds a nice comfort level during my showers. I’d highly recommend it to anyone in need of a reliable and stylish bath mat!\"]},\"I43543\":{\"reviews\":[\"Super useful bags! Love them!\",\"These reusable bags are perfect shopping companions! Very convenient!\",\"I love these reusable shopping bags! They fold up easily and fit in my purse, ready to go whenever I go shopping. The designs are so cute and the materials seem durable. Just make sure to hang them to dry after washing since they can take forever to dry on their own. Overall, great purchase!\",\"I wasn't sure about these bags when I first got them, but after using them for grocery shopping, I'm a fan! They have a decent size and hold quite a bit. They fit comfortably under my arm when full. However, be careful when washing; they can lose some shape if not dried well. Still, I'd recommend investing in these!\",\"Absolutely love these grocery bags! I take them everywhere now. The weight capacity is impressive! They’re pretty strong too. Eco-friendly and cute designs make me feel good when I shop. I just wish they came with a bigger variety of designs, but overall, really happy with my purchase!\"]},\"I35087\":{\"reviews\":[\"Awesome organizer! Makes life easier!\",\"I got this turntable for my tea packets and it’s been such a space saver!\",\"This organizer is super handy for my tea collection! I love how I can spin it and see everything at a glance. The compartments perfectly fit my favorite teas and it looks nice on my counter. Wish the middle cup had a lid to keep contents fresh, but it works well!\",\"What a neat little organizer! I purchased it for my tea and ended up using it for coffee pods too. The spinning feature works well, and everything is easy to reach. However, it can be a bit wobbly if fully loaded, so just be gentle while turning. All in all, I recommend this for anyone needing more kitchen organization!\",\"This tea-organizing turntable has been a total game changer! I use it in my pantry and it's helped declutter my space. The clear plastic makes it easy to find what I need quickly. The only thing I noticed is it doesn't hold super heavy items too well, but it's perfect for various tea packets. It's helped keep my kitchen organized, and I appreciate that!\"]},\"I46851\":{\"reviews\":[\"Perfect for making dog treats!\",\"These cookie cutters are so cute and made well! Love them!\",\"I bought the dog cookie cutter set to bake treats for my pup, and it's fantastic. The designs are adorable—especially the paw print! The metal is sturdy and cuts through dough easily. Just watch for sharp edges when washing. Worth every penny!\",\"I was excited to get these cookie cutters for my dog. They are great quality and cut through cookie dough like a dream! The different shapes are perfect for making themed treats. I do wish they came with more designs, but overall, a great purchase. My dog loves the treats!\",\"So happy with this cookie cutter set! Each shape is unique and adorable. They all have a nice thickness, making for perfectly shaped biscuits. The included recipes were a delightful touch, and my pup loves the treats! Only thing I'd add is a cleaner recommendation as they can hold onto residual batter. Definitely recommend it for dog lovers!\"]},\"I08781\":{\"reviews\":[\"Great for school crafts!\",\"I absolutely love these magnet sheets! They are super easy to use!\",\"I bought these adhesive magnet sheets for my kids' art projects. They turned out amazing! It's super easy to cut them to size and stick art to the fridge. Just wished the adhesive was a bit stronger. But my kids love them regardless!\",\"These magnets have been a fun addition to our arts and crafts! They're easy to work with and allow my kids to personalize all their artwork. I did notice that sometimes the magnets don’t stick as well after some time, but for the price, they are great! I’ll definitely buy again for future projects!\",\"These adhesive magnets have transformed my kids' art into wall decor! They’re easy to cut, stick well, and the kids take pride in displaying their work. I’m so pleased with the quality! They even hold up well in bathrooms where it’s humid. The only downside is the magnet sheets can peel off from the edges after a while, but no biggie! Overall, handy and fun!\"]},\"I09493\":{\"reviews\":[\"Beautiful incense burner! Love it!\",\"This incense coffin is stunning! It works great!\",\"I bought this large incense burner for my living room, and it looks absolutely charming! The storage compartment is a bonus. My only concern is that it's a bit heavy to move, but once in place, it looks fantastic!\",\"This incense coffin is such a beautiful design; I adore the stars and moon engravings. I use it almost every day. However, it can be a bit tedious to clean out the ashes. The hidden compartment is a lovely touch! I'm so glad I bought it; it's a nice addition to any aromatherapy space!\",\"I was blown away when this item arrived! It's so beautifully made and rugged. I especially love the craftsmanship - the brass detailing is attractive and unique. It fits 19-inch sticks flawlessly. The only thing I wish for is a catch for the ash, as it can be a bit messy. But I enjoy using it for relaxing at home! Highly recommend!\"]},\"I43150\":{\"reviews\":[\"Cute little Buddhas!\",\"These Buddha statues add a sweet touch to my garden!\",\"I ordered these resin Buddhas as decorations for my workspace, and they turned out lovely! They’re lightweight but well-made. Each one has its quirky charm. I just wish they were a bit bigger, but the size works fine for small spots.\",\"These little Buddha figurines are adorable! I placed them on my shelf, and they add a whimsical touch. The gold finish is nice, but I hope they don’t fade over time. They look cute but feel a bit delicate, so be careful with them.\",\"I’m so pleased with this little set! They are super cute and detailed for their size. Perfect for my desk! I love that they represent positivity and happiness. The gold color shines beautifully in the sunlight! The only drawback is I worry about their durability, but we’ll see. Would recommend this set for anyone looking to brighten up a small space!\"]},\"I24562\":{\"reviews\":[\"Nice little gift!\",\"These airplane bottle openers are so cute!\",\"I got these as party favors for my baby shower, and they were a hit! The packaging is adorable, and they work well for opening bottles. I appreciate the sturdy design. However, some of the gold plating started to wear off after a few uses, but it's still worth it. Perfect for themed events!\",\"I ordered these airplane bottle openers for a wedding favor, and they're super cute! They look nice in the gift boxes. I think they’ll be appreciated by the guests, especially because they're functional too! Just wish they had a more durable finish, as a couple arrived with some minor scratches.\",\"These are so incredibly cute and functional! I bought them as gifts for my son's birthday party. They came packaged nicely, fit well in the gift bags, and were a hit among the adults. However, I noticed that one was slightly dented on arrival, but not a big problem! Overall, a fun and easy idea for favors!\"]},\"I24594\":{\"reviews\":[\"Nice water bottle! Love it!\",\"This water bottle is perfect for work. Easy to use!\",\"I bought this bottle for hiking, and it’s been great! The flip-top lid is super convenient. It holds enough for a good hike and stays sealed. I just wish the design was a little more custom, but it does the job!\",\"I really enjoy using this water bottle daily. The flip-top lid is so handy, and the size is perfect for my bag! It’s lightweight and makes it easy to stay hydrated while on the go. The only downside is it feels a bit flimsy at times, but it's been holding up well. Definitely a solid buy!\",\"This is my go-to water bottle! I appreciate its sleek design and the ease of the flip-cap. It fits nicely in my cup holder during drives. I did have an issue where it leaked a bit, but it was easily resolved by ensuring it was properly closed. Overall, a handy and eco-friendly design for sure!\"]},\"I35579\":{\"reviews\":[\"Great sign, looks great on my garage wall!\",\"I love this sign! Perfect for my husband’s workshop!\",\"This vintage-style sign is just perfect for the garage! It’s well-made and adds character. I especially appreciate the durable aluminum. Hanging it was easy; just be careful of sharp edges!\",\"Very happy with my purchase! This sign arrived in perfect condition. It's made of sturdy materials, and the colors are vibrant. I hung it above my workbench, and it really stands out. Just hope it stays looking good over time!\",\"So I bought this as a gift for my husband who’s a die-hard Mopar fan, and he absolutely loves it! It adds such a rustic charm to his garage. The quality is much better than I expected—definitely a solid piece. I’ll consider getting more for our other car-themed areas! Highly recommend it for anyone who appreciates vintage cars!\"]},\"I33572\":{\"reviews\":[\"Great for Halloween! Kids loved it!\",\"These goodie bags were perfect for our Halloween party!\",\"I got these goodie bags for my kids' Halloween party, and they were a hit! The designs are fun, and they’re a good size for treats. I really appreciated the variety in designs. They held up well too! Some bags tore, but for the amount in the pack, it wasn't a big deal!\",\"What a great value pack! The kids loved these Halloween bags, and they were big enough to fit up a good amount of candy. I had no issue with the quality. Just a couple were defective, but you get so many, so it's not a deal breaker!\",\"Excellent purchase for Halloween! We used these for trick-or-treating and they were adorable! The designs were a huge hit with the kids. I will be back to buy again next year for sure! Just make sure to check them for any tears before using, but for the price, they’re a steal!\"]},\"I35592\":{\"reviews\":[\"Nice bowl set, vibrant colors!\",\"These bowls are exactly what I was looking for! Good quality!\",\"I ordered these melamine bowls for our family dinners, and I love them! They are spacious and perfect for serving pasta. The melamine is pretty durable, which is nice for kids. I do worry about discoloration over time, though.\",\"Great bowls! They are lightweight but feel high-quality. The turquoise color is vibrant and goes perfectly with my dinnerware. They’re easy to wash. Just keep in mind they shouldn’t go in the microwave! Overall, really great deal!\",\"I can’t say how happy I am with this bowl set! I’ve used them for salads, pastas, and even cereal. They don’t chip like glass! Easy to clean and store as well. Just be cautious about the temperature, as they can get warm with hot food. But overall, a must-have for every kitchen!\"]},\"I15991\":{\"reviews\":[\"So useful! No more heavy lifting!\",\"This mat is a lifesaver! Makes moving my mixer so easy!\",\"I bought this slider mat to help with my KitchenAid, and it works perfectly! The non-slip surface keeps everything steady, which I appreciate when mixing heavy dough. I wish it were a little wider, but it does the job!\",\"This mat has been great for my KitchenAid stand mixer! It allows me to move it with ease. I love that it protects my counters from scratches too. The only thing is that it can slide a bit on smooth counters, but it’s still super helpful overall!\",\"What a fantastic tool for my kitchen! I can easily slide my heavy mixer without straining my back. It's sturdy and does exactly what it’s supposed to do. It’s easy to maintain too—all you need is a quick wipe down after use. Highly recommend to anyone with countertop appliances!\"]},\"I18625\":{\"reviews\":[\"Great magnet! Perfect for my car!\",\"This ribbon magnet is a nice touch for showing support!\",\"I attached this magnet to my car, and it's great. It’s well-made and stands out nicely! It’s also held up through a couple of washes, which is impressive. Wish they offered more color options!\",\"This keeps reminding me of my loved ones in uniform. The quality is good, and it sticks well without any issues. I do wish it was a bit bigger, but overall, I’m happy to support with such a visible piece!\",\"I really love this magnet! It shows my support and the quality is much better than I anticipated. The colors are vibrant and it adheres nicely to my fridge as well. It’s really a thoughtful way to display care for those serving. Would definitely buy more as gifts!\"]},\"I42065\":{\"reviews\":[\"Great quality wagon! So handy!\",\"This folding wagon is a nice addition to my outdoor gear.\",\"I bought this wagon for outdoor events, and I love how compact it folds! It carries a good amount and rolls smoothly. Just be careful on very uneven terrain, but otherwise no complaints!\",\"Just got my wagon and it’s been a lifesaver for carrying groceries from the car! Love the foldable design. It could use a thicker handle for better grip when fully loaded, but I’m still impressed! Super convenient!\",\"I am so pleased with this wagon! I use it for everything from grocery shopping to outdoor picnics! The collapsible feature is fantastic—it saves so much space! It's sturdy yet lightweight, making it easy to maneuver. A must-have for anyone needing to transport goods or supplies!\"]},\"I48458\":{\"reviews\":[\"Great grater! Makes prep easy!\",\"This grater works wonders! Highly recommend!\",\"I was looking for a sturdy grater, and this one did not disappoint! It grates cheese and veggies smoothly. The handle is solid, which is a great feature. The only downside is it doesn’t come with a cleaning brush.\",\"This grater is fantastic! It has a large surface area which saves time and efficiently grates everything I've tried. However, it can be tricky to clean in the dishwasher because of its size. I love the rubber base that keeps it steady while grating!\",\"Absolutely love this grater! It’s well made and has a comfortable grip. I can grate cheese finely with ease! The stainless steel has held up, and there are no rust spots. However, keep it away from super wet areas until dry as it can get some oxidation. Overall, a terrific kitchen tool that I recommend!\"]},\"I39604\":{\"reviews\":[\"Great soap dispenser! Looks nice!\",\"This dispenser is very stylish and easy to refill!\",\"I love the design of this soap dispenser! It fits nicely on my bathroom counter and doesn’t rust like others I've had. I appreciate the clear middle so I can see when it needs refilling. My only critique is that the opening could be bigger for easier refills.\",\"Very happy with my new dispenser! It's sleek and modern and holds a ton of soap. Pumping is a breeze, and it looks good next to my other decor. Just a warning about making sure to not overfill as that can cause leaks around the lid, but overall it's fantastic.\",\"This is the best soap dispenser I’ve owned! The brushed nickel finish is beautiful, and it doesn’t show smudges easily. It glides well when pressing down to get soap out. My only wish is that the pump would have a slightly longer lifespan, but so far so good! Highly recommend!\"]},\"I09262\":{\"reviews\":[\"Nice blender! Smooth results!\",\"This Ninja blender is a total workhorse! I'm impressed!\",\"I bought this blender renewed, and it's like new! It crushes ice and makes smoothies in a flash. The multiple blades really help with even mixing. The only downside is it’s quite loud, but honestly, it works so well I can overlook that.\",\"This Ninja is amazing! I use it every day for smoothies and soups. It’s powerful and blends everything to a smooth texture without any chunks. The large pitcher is great for family servings, and the single serve cups are handy! Just requires some effort to clean due to its size, but it’s worth it!\",\"I am so happy with my Ninja Ultima blender! It’s powerful and blends everything quickly. I love the variety of settings as it makes prepping different things so convenient. It’s a bit bulky on the counter, but it performs incredibly well. I would definitely recommend this to anyone looking for an upgrade in their kitchen!\"]},\"I22148\":{\"reviews\":[\"So cute! Perfect size for drinks!\",\"These mini trays are adorable and work wonderfully!\",\"I bought these tiny ice trays specifically for cocktails and they are perfect! They freeze quickly and release easily! I was surprised at the number of cubes you get from one tray. Just be careful when stacking them, they tend to slip!\",\"These ice cube trays are fantastic! I love how quickly they freeze and how cute the small cubes are. They're also easy to clean, which is a huge plus. I use them for smoothies and cocktails, and they've worked out perfectly! Just make sure to wash them right after use!\",\"I'm thrilled with these mini ice cube trays! They create the cutest little cubes, perfect for all kinds of drinks. I love that they stack neatly in the freezer, saving space. They are so easy to pop the cubes out too! Definitely recommend for anyone who enjoys drinks at home!\"]},\"I11615\":{\"reviews\":[\"Awesome magnet! Helps keep my kitchen organized!\",\"This dishwasher magnet is so clever!\",\"What a smart little product! It makes it easy to see whether the dishes are clean or dirty. It sticks well to my dishwasher without slipping! Just wish it came in more colors!\",\"I got this magnet for our new dishwasher, and it works perfectly! I never have to second guess what’s clean and what’s not. Easy to flip and clean with a damp cloth. The design is simple but effective. Only downside is it can be hard to see from a distance, but still worth having!\",\"This magnet is a fantastic idea! It’s helped our family avoid confusion about which dishes are clean. The quality is solid and it stays in place. I did wish it was a little larger, but the sleek design fits our kitchen well. Overall, I’d recommend it to anyone!\"]},\"I30014\":{\"reviews\":[\"Good replacement part!\",\"The gasket fits my Hoover well!\",\"This gasket is just what I needed for my vacuum. It was easy to install, and now my vacuum feels as good as new. Just make sure to follow directions closely!\",\"I bought this part when my old one wore out, and it has made a huge difference in performance! It fits well and is sturdy. I don’t see any issues so far and would order again if needed, though it seems quite durable! Great service overall too!\",\"I’d highly recommend this replacement gasket! It was a smooth transaction, and shipping was quick. Installs easily—just watch a video if you have trouble. My Hoover has never worked so well! Thank you for providing quality products!\"]},\"I19838\":{\"reviews\":[\"Nice table! Perfect for my living room!\",\"I love this coffee table! It's stylish and functional!\",\"This coffee table exceeds my expectations! It looks beautiful in my living room and provides ample space for decor and drinks. The wheels make it easy to move around. Just be cautious with scratches, it seems prone to them if heavy items are placed. Still, worth the buy!\",\"I’m impressed with the build and design of this table. It fits nicely in my space and the rustic color is lovely. The wheels are a good feature for easy movement around the room. However, I've noticed a few dents on the surface already. Still, it's a good storage solution for books and magazines!\",\"This coffee table has been a great addition to my home. I love the rustic style, and it's very practical with good stability. It has enough space for decor and snacks during movie nights. I wish the wheels were a bit smoother for mobility, but overall it's perfect for enhancing my living room!\"]},\"I07446\":{\"reviews\":[\"Great wine glasses! Very unique!\",\"These glasses are stunning and very well made!\",\"I bought these glasses for a special occasion, and they looked fantastic! The crackled design caught everyone’s eyes. They are a bit large, but they hold a good amount of wine and feel sturdy. Careful with how you wash them though—avoid the dishwasher!\",\"These glasses are simply gorgeous! They add elegance to my dinner parties. The crackle design is unique, and they feel nice in hand. Just a note: if you’re not gentle, the edges can feel a bit sharp when empty! Overall, I wouldn't change a thing! Totally worth buying!\",\"Absolutely love these wine glasses! They are not only beautiful but also functional. I am impressed at how well they fit in my hand and the wide bowl allows the wine to breathe nicely. Perfect for gifting too! If you're looking for something classy that stands out, these are it!\"]},\"I33348\":{\"reviews\":[\"Very nice sage sticks!\",\"These are wonderful sage sticks! Very high quality!\",\"I’ve tried quite a few brands of smudge sticks, and these are definitely among the best! They burn evenly and have a lovely scent. I appreciate that they’re sustainably sourced. The packaging was also great—arrived without any broken pieces!\",\"These sage smudge sticks are fantastic! They worked wonderfully for cleansing my home before the new year. I love the natural scent they emit; it feels authentic. I do hope the quality remains consistent for future purchases, but I'm thrilled with my experience so far!\",\"I bought these for a ritual, and they were perfect. They burned slowly and had a strong fragrance. I appreciate the quality of the sage; it feels really special. I will definitely reorder and recommend to friends who are into this practice. The packaging was exceptional as well!\"]},\"I30199\":{\"reviews\":[\"Great steak knife set!\",\"These steak knives are sharp and well-made!\",\"I’m impressed with this knife set! The design is sleek and very comfortable to hold. They slice through meat effortlessly. I would prefer a case for storage, but the performance is excellent!\",\"These Chicago Cutlery knives are really nice! They cut through steak like butter, and the walnut handles make for a stylish addition to our dining set. I do find them a bit heavy in hand, but it adds to their quality feel. I’d recommend this to anyone looking for a solid steak knife set!\",\"Absolutely love this knife set! They are perfectly balanced and make cutting steak an enjoyable experience. The walnut handles are stunning and very comfortable to grip. I can't find anything negative to say; I'm thoroughly satisfied and will likely purchase more from the brand!\"]},\"I48254\":{\"reviews\":[\"Very useful double boiler!\",\"This is a great saucepan and steamer!\",\"I've been looking for a double boiler for melting chocolate, and this one works perfectly! It's solidly built and heats evenly, allowing me to control temperature well. I just wish the handles were a bit more ergonomic! No leaks though, so I’m happy!\",\"I was pleasantly surprised by the quality of this steamer! I love the glass lid, which lets me check on my food easily. I use it often for melting chocolate and cooking vegetables. However, cleaning can be a bit tricky in warmer water. It’s versatile, so overall I’m happy!\",\"What a fantastic double boiler! It’s a good mix of style and functionality. I mainly use it for candy making and it gets the job done without overheating. The only issue is it requires handwashing and can be a bit heavy to store, but I have no complaints otherwise! Great buy!\"]},\"I17470\":{\"reviews\":[\"Beautiful statue! Love it!\",\"This piece is absolutely stunning!\",\"I purchased this statue for my garden, and it adds a lovely touch! The details are impressive, and it holds up well to the weather. I appreciate the quality of the resin; it looks much more expensive than it is.\",\"This statue truly captures serenity. Placing it in my garden makes it a peaceful area. It’s made with such fine craftsmanship; I was surprised at the price! My only concern is how it will hold up over time outdoors, but I guess we’ll see! Overall, love bringing in this beauty to my outdoor space!\",\"Absolutely in love with this figure! It’s exquisite and beautifully detailed. I placed it in my meditation nook, and it enhances the peaceful atmosphere I want. Durable and enchanting! I’ve recommended it to all my friends! Truly a high-quality item!\"]},\"I03353\":{\"reviews\":[\"Works great for cocktails!\",\"This muddler is easy to use and clean!\",\"I bought this muddler for my home bar, and it's great for making Mojitos! The grip is comfortable, and the nylon head doesn't scratch my glasses. Just be cautious of how hard you press!\",\"Absolutely love this muddler! It's sturdy and well-made, making it a breeze to muddle herbs and fruits. I appreciate that it doesn't stain or absorb flavors like wooden ones do. Cleaning it in the dishwasher is super easy too! Perfect gift for cocktail lovers!\",\"What a fantastic addition to my bar tools! This muddler feels durable and lets me muddle efficiently for my cocktails. The design is sleek; I love how it looks! It's super easy to clean, and I've been using it almost every week. I’d highly recommend this to anyone who enjoys making drinks—totally elevates the experience!\"]}}",
+  "usage": {
+   "completion_tokens": 7384,
+   "prompt_tokens": 8901,
+   "total_tokens": 16285,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": 0,
+    "audio_tokens": 0,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": 0,
+    "text_tokens": null
+   },
+   "prompt_tokens_details": {
+    "audio_tokens": 0,
+    "cache_write_tokens": null,
+    "cached_tokens": 0,
+    "image_tokens": null,
+    "text_tokens": null
+   }
+  }
+ },
+ "error": null,
+ "response_time": "2026-12-01T19:40:12+00:00"
+}

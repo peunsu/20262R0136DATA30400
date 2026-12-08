@@ -1,0 +1,640 @@
+{
+ "call": 604,
+ "tag": "synth:all:v4",
+ "model": "gpt-4o-mini",
+ "params": {
+  "temperature": 1.0,
+  "seed": 42,
+  "max_completion_tokens": 16000,
+  "response_format": {
+   "type": "json_schema",
+   "json_schema": {
+    "name": "product_reviews",
+    "strict": true,
+    "schema": {
+     "type": "object",
+     "properties": {
+      "I18740": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I42580": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I11044": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I10999": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I42166": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I18869": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I23038": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I03002": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I30523": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I27731": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I12990": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I03161": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I36931": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I28311": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I42626": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I20208": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I16008": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I18811": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I16952": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I25657": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I08117": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I08022": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I44314": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I17091": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I19613": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I28065": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I48494": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I17113": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I07054": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I03336": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I49071": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I45506": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I13282": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I38126": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I24276": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I26316": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      }
+     },
+     "required": [
+      "I18740",
+      "I42580",
+      "I11044",
+      "I10999",
+      "I42166",
+      "I18869",
+      "I23038",
+      "I03002",
+      "I30523",
+      "I27731",
+      "I12990",
+      "I03161",
+      "I36931",
+      "I28311",
+      "I42626",
+      "I20208",
+      "I16008",
+      "I18811",
+      "I16952",
+      "I25657",
+      "I08117",
+      "I08022",
+      "I44314",
+      "I17091",
+      "I19613",
+      "I28065",
+      "I48494",
+      "I17113",
+      "I07054",
+      "I03336",
+      "I49071",
+      "I45506",
+      "I13282",
+      "I38126",
+      "I24276",
+      "I26316"
+     ],
+     "additionalProperties": false
+    }
+   }
+  }
+ },
+ "request_time": "2026-12-01T22:52:15+00:00",
+ "input": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You are helping build a product search engine. For every product in the user message, write five customer reviews that five different buyers could plausibly post on a shopping site after buying and using the product.\n\nHow to write the reviews:\n- Write like ordinary shoppers: first person, casual, sometimes imperfect grammar or small typos.\n- Mix lengths like real reviews: for each product, one short review of 10 to 25 words, three reviews of 35 to 60 words, and one longer review of 70 to 110 words.\n- Vary ratings and viewpoints: most buyers are satisfied, some are mixed, a few are negative.\n- Describe the experience: why they bought it, how they use it, what worked or did not, size, fit, quality, durability, ease of use, value, or how it compared with expectations, whichever fits the product. Real reviews also contain side remarks (delivery, a gift, the old one it replaced, family members using it); include some.\n- Most reviews mention a concrete detail of the product in the buyer's own words; some stay vague. Do not copy marketing text and do not repeat the product title.\n- The five reviews must differ from each other in content and wording.\n- Give every product the same care, from the first to the last.\n\nOutput a JSON object that maps every product id to {\"reviews\": [five review strings]}."
+   },
+   {
+    "role": "user",
+    "content": "Products (36):\n\nid: I18740\ntitle: NUTR Machine Automatic Nut Milk Maker, Homemade Almond, Oat, Coconut, Soy, or Plant Based Milks and Non Dairy Beverages, Boil and Blend Single Servings, Stainless Steel, Self-Cleaning, Black/Rose Gold\nstore: Nutr\nfeatures: NUT MILK MAKER: Prepare homemade plant-based milk in minutes. Nutr provides a mess free, non-dairy beverage making experience. Our machine blends nuts and grains to achieve a smooth, rich and creamy milk. Plus make a variety of hot & cold plant-based beverages, including creamers, lattes, smoothies, shakes and more! Check out Nutr’s tried & true recipes, or get creative in your kitchen MACHINE FEATURES: Easy to use: pour in your choice of nut & flavoring ingredients, add water, and blend; Machine comes with 2 stainless steel measuring scoops, stainless steel strainer, cleaning brush, power cord, and recipe book. Makes 8-13oz of beverage to have fresh milk daily! 3 HEAT SETTINGS: Enjoy both iced and warmed beverages! Room Temperature setting for oat and chilled milks, Warm (140 degrees) ...\n\nid: I42580\ntitle: Aytai Gold Wedding Table Numbers 1-25 & Head Table Card, 4x6 Double Sided Gold Foil Calligraphy Design Table Numbers for Wedding Reception Wedding Table Decorations\nstore: Pradory\nfeatures: ★ Table Numbers Full Set: Table Numbers 1-25 BONUS Head Table Card. The number card size is 4x6 inch, your guests can easily find their seats（FRAME NOT INCLUDE) ★ Real Gold Foil: Featuring delicate double-sided gold foil and classic calligraphy design, our foil tabletop signs adds a stylish and modern look to your reception, party or event ★ High-Quality Material: These 4x6 table numbers are made of high-quality paper board, heavy matte card paper, durable design, perfect for framing or standing alone ★ Style: Features a classic calligraphy design, these table numbers are sure to add some elegance to your reception, party or event. These card numbers are perfect for tables. These card numbers are perfect for wedding tables ★ For Any Event: Perfect for special events such as wedding, ...\n\nid: I11044\ntitle: HTB Bamboo Salt Box With Magnetic Swivel Lid, 8.5oz Round Spice Container, Secure Durable Storage & Organization for Seasonings, Herbs\nstore: HTB\nfeatures: -Outside Size: Diameter 3.94 Inch,High:2.8 Inch. Inside Size: Diameter 3.15 Inch, High:2.04 Inch. - The 100% Bamboo Round Salt Box is perfect in its simplicity and warm color making it a beautiful and functional way to keep salt and other seasonings at arm’s reach in the kitchen. - This seasoning shaker is perfect for storing salt, herbs and spices. This is a good organizers for small items such as office supplies or jewelry. makes a great gift. -This bamboo container with small magnets on base and lid ensure a secure closure so contents are fresh and protected -Money Back Guarantee, if for any reason our product does not meet your expectation, or you have trouble requesting a return on Amazon. Please write to us we will give you a full refund\n\nid: I10999\ntitle: BergHOFF Leo Non-Stick Soft Touch Nylon Pasta Spoon 31cm (12.25\"), Grey, 31.5 x 9 x 7 cm\nstore: Berghoff\nfeatures: Just the thing for stirring and serving pasta. Ideal for non-stick pans as the nylon wont scratch the surface. With silicone head that won't scratch your non-stick cookware The superior quality silicone is odour, stain and heat resistant to high temperatures. LFGB grade food-sade tested to highest standards Comfortable to hold soft-touch rubber coated handle. Dishwasher safe Length 31.5cm (12.5\")\n\nid: I42166\ntitle: Cabilock 4 Rolls Roasting Net Meat Net Roll Butcher Twine Net Meat Netting Roll Roasting Net Smoking Net for Cooking Tool\nstore: Cabilock\nfeatures: 4 Rolls Meat Netting Roll Cotton Elastic Ham Meat Netting Sausage Net Rope. Elastic Netting Meat Butcher Twine Net Meat Netting Roll Meat. Meat smoking net holds meats together while roasting and smoking can have an even roast without falling apart. This meat curing netting is often used for pepperoni, salami, summer sausage, stuffed boneless chicken breast. Durable sausage netting is safe for and will not tear or fray after use.\ndescription: Description 4 Rolls Meat Netting Roll Cotton Elastic Ham Meat Netting Sausage Net Rope. Features - Color: White- Material: Cotton- 1 Meter Size: About 100.00X10.00X1.00cm, 39.30X3.93X0.39in- 3 Meters Size: About 300.00X10.00X1.00cm, 117.90X3.93X0.39in- Elastic Netting Meat Butcher Twine Net Meat Netting Roll Meat.- Meat smoking net tightly holds your while roasting and smoking can have an even roast without falling apart.- This meat curing netting is often used for pepperoni, salami, summer ...\n\nid: I18869\ntitle: Yalikop 6 Pieces Acrylic Reserved Table Sign Wedding Signs Reserved Signs for Tables Acrylic Standing Reserved Wedding Signs for Wedding Seating Reservation Restaurant Business Office (Clear Pattern)\nstore: Yalikop\nfeatures: Package content: this package comes with 6 pieces of reserved table signs, which are designed with [Reserved] word, the size of the table reserved card is 17 x 10 cm/ 6.7 x 4 inches, and the size of the pedestal is 17 x 2.8/ 6.7 x 1.1 inches, stand well on the table and help your guests quickly find a reserved spot Reliable material: the table numbers for wedding reception are made of quality acrylic material, the pedestals are made of gold acrylic material, safe, sturdy, not easy to break or deform, these reserved signs for wedding can be applied for a long time Repeatedly applied: the acrylic reserved table sign can be applied repeatedly, in the process of use, stains and dust and can be cleaned directly with water and paper towels, printed words do not erase easily; These wedding signs ...\ndescription: Features:Convenient to use:These reservation cards for tables are designed with ideal size, and they can be stacked after use, easy for you to carry and store, these wedding signs for reception can help to save your energy.Rich content:This package comes with 6 pieces of reserved acrylic markers, rich content and enough quantity to meet your use and replacement needs, you can use these reservation cards for tables in restaurants, banquets, weddings, or birthday parties.Specifications:Material: ...\n\nid: I23038\ntitle: Queen of Sheba Collection 17-Piece Tea Set, Traditional Ethiopian Art Painting\nstore: OMO\nfeatures: 17-Piece Tea Set - Ethiopian Traditional Art Painting 1 Tea Pot with Lid, 1 Milk Pot, 1 Sugar Bowl with Lid, 6 Cups and 6 Saucers Product Care - Handwash only to protect the artwork. Do not microwave.\ndescription: Bring the romance of Ethiopia to your table! The Queen of Sheba Collection depicts the traditional Ethiopian painting style in bright and vivid color. Perfect for serving the fragrant tastes of your tea. There is a matching Ethiopian Coffee Ceremony Set available. .\n\nid: I03002\ntitle: Leemone Replacement Wand Quick Release Wand Compatible for Dyson V15 V11 V10 V8 V7, Cordless Stick with Handheld Trigger Extension Rod Tube(Foldable -Blue)\nstore: Leemone\nfeatures: Compatible Model: Vacuum Replacement Wands for Dyson are compatible with Dyson V7 V8 V10 V11 V15 Outsize/Detect/Cyclone/Absolute/ Fluffy/ Motorhead/ Trigger/ Animal series cordless vacuum cleaner.【NOT】compatible with dyson v6/DC59/DC56/D44/D35. Please confirm your model carefully before ordering. Bendable Design: It can be used as an ordinary wand, or it can be bent to 180 degrees.The bendable design helps you bend down less to make cleaning easier and more comfortable. Quick Release：Easily unlock the joint with one hand and easily lock it back in place - just flick your wrist. Makes cleaning easy: Change the shape of the wand to suit your actual needs. It helps you easily reach the trash and dust under the bed and sofa without bending down. Warranty: If there is any problem with the ...\ndescription: Compatible with Dyson v7 v8 v10 v11 V15 vacuum cleaners. The foldable design helps you clean more efficiently under beds and sofas, and you can easily reach any corner of the floor to keep your house clean without bending down! Package Include: 1 x Vacuum Replacement wand Color: BlueProduct size: 26.8’’ Note: This is not a Dyson OEM product. The Dyson brand names and logos are the registered trademarks of their respective owners. Any use of the Dyson brand name or model designation for this ...\n\nid: I30523\ntitle: Oasis Collection Napkin Holder with Metal Weight Ball, Tissue Organizer NH029793, Black\nstore: Oasis Collection\nfeatures: Strong and sturdy napkin holder Metal weight ball designed to keep napkins in place Black color finish Great for indoor / outdoor use Measures approximately 7 inch x 7 inch x 2 inch. Can hold napkin size up to 7\"x7\" (folded)\ndescription: This napkin holder made of strong and sturdy metal. Black finish. Napkin holder has a metal weight ball to keep napkins in place. Measures approximately 7 inch x 7 inch x 2 inch. Can hold napkin size up to 7\"x7\" (folded).\n\nid: I27731\ntitle: 【Upgraded 4000mAh/58Wh 7.2V】 Super Capacity Battery for Neato XV-21 Battery for Neato XV-11 XV-12 XV-14 XV-15 XV-25, XV Essential, XV Signature, XV Signature Pro\nstore: Fancy Buying\nfeatures: Battery Voltage:7.2V Capacity:4000mAh Battery Type:Ni-MH (The 2 pcs of batteries ought to be used simultaneously. If one of them is used with an other brand battery improperly, this would lead to errors based on different capacity and cells.) Compatible for Neato XV-11 XV-12 XV-14 XV-15 XV-21 XV-25, XV Essential, XV Signature and XV Signature Pro Robotic Vacuum Cleaners. High capacity Long Lasting battery replacement your Neato Robotics 945-0005 205-0001 945-0006 945-0024 Tested by manufacturer to match OEM products We provide 30 days money back and 1 year guarantee against manufacturer defects from the date of purchase\ndescription: Specifications: Battery Type: Ni-MH Voltage: 7.2V Capacity: 4000mAh Power: 58Wh Dimension: 2.6 x 1.3 x 2.7 inches Compatible With: Replace Part No.: 945-0005, 945-0006, 945-0024, 205-0001 Neato XV-11, XV-12, XV-14, XV-15, XV-21, XV-25, XV Essential, XV Signature, XV Signature Pro Replacement PN. : Neato Robotics 945-0005 Neato Robotics 205-0001 Neato Robotics 945-0006 Neato Robotics 945-0024\n\nid: I12990\ntitle: Compatible for Frigidaire Air Conditioner Remote Control Model Number RG15D/E-ELL RG15D/E-ELL1\nstore: RCECAOSHAN\nfeatures: ★ This is not a universal frigidaire window AC Remote Control and it is only compatible with Model Number: RG15D/E-ELL RG15D/E-ELL1 (Part Number: 5304476866 5304487535 5304501879) working for CRA057XT7 CRA057XT710 CRA057XT711 CRA057XT712 CRA057XT713 CRA057XT714 CRA057XT715 CRA057XT716 CRA057XT717 CRA074AT7 CRA074AT70 CRA074AT71 CRA074AT710 CRA074AT711 CRA074AT712 CRA074AT713 CRA074AT714 CRA074AT715 CRA074AT716 CRA074AT717 CRA074AT718 CRA074AT719 CRA087AT7 ★ The remote works without any programming straight out the package once you put in batteries. ★ NO battery inclueded( Battery Type: AAA 1.5V Ordinary Battery) ★ Better than original!!! Easier to keep up with because of its larger size!!! ★ Works much better than the original one that come with the unit, which is too small and due to ...\n\nid: I03161\ntitle: Lamson Fire Forged 3.5-inch Paring Knife\nstore: Lamson\nfeatures: The paring knife is one of the most versatile knives. Ideal when close control of the blade is required, such as peeling, mincing, cleaning, and cutting vegetables. PRECISION FORGED from a single piece of the finest high-carbon stainless steel from Solingen, Germany (grade 4116) FULL TANG convex-ground blades that are finely polished, hand-edged, and honed DURABLE ACRYLIC handles, water resistant with unique fire and smoke infusion coloring TRIPLE RIVETED handles for perfect balance and weight , Made in the USA since 1837\ndescription: Lamson cutlery, kitchen tools and trade tools are still handcrafted in Massachusetts by American workers. We are proud to say that after 179 years, Lamson still produces the finest cutlery, kitchen tools and trade tools made in America that aim at nothing short of perfection. Lamson was established in Shelburne Falls, Massachusetts in 1837. As one of the oldest cutlery manufacturers in the United States, Lamson has been the choice of home and professional cooks as well as US Presidents for the ...\n\nid: I36931\ntitle: Cezoyx 3 Piece Portable Bread Box with Handle, Rectangular Loaf Cake Containers with Lid, 3 Colors Bread Keeper for Carrying and Storing Banana Bread, Pumpkin Bread and Quick Bread\nstore: Cezoyx\nfeatures: Package: included 3 pcs bread boxes in different colors: blue, red, green. Each measuring 14.3 x 5.9 x 5.1 inch. Great for storing freshly baked loaves or quick breads Material: made from food-grade PP material, BPA-free and safe to storage food. Lightweight but sturdy, the closure is strong, dustproof and keep bread fres. Clear plastic dome helps to showcase your deliciously breads. The cover is shockproof and waterproof Portable Designed: bread box is designed with a sealed buckle to prevent dust and keep food fresh. Double handles are easy to carry and keep food properly Excellent Airtightness: keep food fresh with durable seals that fit tightly to the container. Enjoy the delicious bread with your family and friends Widely Application: ideal for displaying, storage and carrying loaf ...\n\nid: I28311\ntitle: Creative Scents Silver Shower Curtain Hooks Decorative - Set of 12 Shower Curtain Rings for Bathroom Shower Rod - Elegant Crackled Glass Shower Curtain Hooks Brushed Nickel\nstore: Creative Scents\nfeatures: Fashion-Forward: Your Shower Accessories For Bathroom Will Elevate Your Bathroom’s Décor Beyond Elegant With These Bling Shower Hooks For Shower Curtain Crafted To Inspire Nothing But Awe, You’ll Be Admiring The Shower Curtain Hook's Beauty As You Take A Bath! Durable: Our Brushed Nickel Shower Curtain Hooks Are Made Of Pure Durable Resin, Giving The Bathroom Curtain Hooks Incredible Durability Even In The Moistest Conditions. Unbelievable Strength: No Unbelievable Strength: No Matter How Heavy Your Curtain Is, Our Shower Rings For Curtain Have The Muscle To Hold It Up Almost Effortlessly.Matter How Heavy Your Curtain Is, Our Bling Shower Curtain Rings Have The Muscle To Hold It Up Almost Effortlessly. Set Of 12: You’ll Get The Best Possible Fit, With The Decorative Shower Curtain Rings ...\n\nid: I42626\ntitle: Flexible Molds - Swirl (25 cavity) - Cream Cheese Mint Molds - Candy Melts - Fondant - Caramels - Soft Candy Molds\nstore: EDELAINE’S\nfeatures: 25 Cavities per mold - Cavity Size: 1¼\" diameter x ¼\" deep Not Recommended for Microwave Use Caution for years of use never put any product that is over 245° Fahrenheit into the flexible mold.\ndescription: Edelaines Flexible Molds are made for Soft Candies like - Cream Cheese Mints - Candy Melts - Chocolate - Fondant - Gummies - Caramels - Fat Bombs Soft Candies require a flexible mold to easily remove the candy from the mold. Our molds are perfect for these types of candies. Molds are made from a medical-grade polymer which is food safe. This polymer allows the mold to remain flexible and easy to use, unlike silicone molds which tend to be more rigid. We recommend hand washing with mild soap and ...\n\nid: I20208\ntitle: LOTUS & WINDOWARE Cordless 1\" Vinyl Mini Blind 52\" Wide x 48\" Long, White (MLX5248WH)\nstore: LOTUS & WINDOWARE\nfeatures: Vinyl PLEASE NOTE: This blind is 51.5\" wide to allow for mounting the blind inside a 52\" wide window. Each blind will be 1/2-INCH NARROWER than the width ordered to fit inside the window frame. Sizes stated within the product descriptions are listed by width then height. See measuring instructions to ensure best fit. MEASURING INSTRUCTIONS: To determine the width measure inside of the window opening from left to right at the top, middle, and bottom. Record the narrowest measurement. For best fit, find the size with a width closest to your measurement. The height of the blind will be the longest measurement from top to bottom. A blind with a height longer than your recorded measurement will work as the blind can be stopped at any position within the window frame. INSIDE & OUTSIDE MOUNT: ...\n\nid: I16008\ntitle: D30 CORD LOOPS fits all brands.....Hunter Douglas, Levolor, Kirsch, Graber, Bali, USED on most cellular and pleated shades (2.7 mm) (White, 4 Ft Drop)\nstore: 1st Choice\nfeatures: Hunter Douglas, Levolor, Kirsch, Graber, Bali 4 Ft Drop\ndescription: CORD LOOPS fits all brands.....Hunter Douglas, Levolor, Kirsch, Graber, Bali, USED on most cellular and pleated shades (2.7 mm) (White, 4 Ft Drop)\n\nid: I18811\ntitle: Aschar Reusable Insulated Thermal Lunch Bag Cute Lunch Box for Adult Women Work Office Outdoor Travel Picnic Beach BBQ party (Green)\nstore: Aschar\nfeatures: ★Suitable Size: W9.5\"x D5.9\" x H7.9\"/ 24x15x20cm. Great for commuting, office, beach, hike, fishing, picnic camping or to load up full of snacks for sports games outdoors. ★2 side pockets are ideal for putting your utensils, napkins, keys, small change, cards and other small stuffs. The Insulated Main compartment keeps your wine, beer, food cool (or warm) and groceries cool for hours; just fold down and stow away When not in use. ★Made with durable 600D Polyester + 5mm PE foam padding and the interior insulated PEVA lining is Eco-friendly and food safe(BPA free), wipes clean easily. ★Portable design ---The perfect size for Food delivery services and a great solution to store Food from the grocery store or farmer's market to your kitchen at home. Durable handles and a removable & ...\ndescription: ✔This versatile lunchbox provides a healthy lunch with our BPA and Phthalate-free, easy-to-carry lunch box. Big enough to hold the lunch container. Use it for food, holding a bento box, snacks, or even feminine Makeup products. In addition, we have almost all kinds of designs for your choices, such as plants series, floral series, galaxy series, animal series, etc. Welcome view more upgraded lunch bags in our shop. Product Dimension: 9.5 x 5.9 x 7.9 inches (W x D x H) Item Weight: 0.25kg ...\n\nid: I16952\ntitle: Hencawima Soda Can Dispenser with Lid Stackable Can Organizer for Pantry Drink Dispenser for Refrigerator Canned Food Storage\nstore: Hencawima\nfeatures: no 【OPENABLE TOP LID】The top lid of each pack can be opened or removed. Open the top cover to flexibly take food cans in and out; put down the top lid, you can put things on the top cover. 【SCREWS FREE】Each board corresponds to the preset buckles, no need for screws or installation tools. You can easily assemble the pantry can organizer in five minutes. 【HOLD UP TO 18 CANS】Measuring 14(L)*5.5(W)*6.3(H)inch each, this beverage dispenser rack is desined to store up to 9 cans each. The item comes a set of two, so you can store up to 18 cans in your fridge, pantry shelves, cabinets and countertops. 【STURDY & DURABLE】The drink organizer for fridge are made of sturdy metal, stronger than plastic. Ideal for storing beverage, cans, drinks, and more, making your life more convenient! 【PERFECT ...\n\nid: I25657\ntitle: J&M Design 2-Pack Sugar Dispenser & Shaker For Coffee , Cereal , Tea & Baking with Pour Spout and Lid for Easy Spoon Measuring Pouring - 7.5oz Glass Jar Container - Coffee Bar Accessories & Essentials\nstore: BrainChainz\nfeatures: PERFECT SUGAR POUR FOR YOUR HOT BEVERAGE: Your morning cup of coffee, tea, or hot bowl of oatmeal deserves the correct amount of sugar to start the day off right. Our Sugar Shaker will pour the perfect measurement of sugar the way you like it. STRONG QUALITY MATERIALS: Clear high quality glass body along with a chrome twist off dispenser cap will give you a lasting improvement to your kitchen, baking & drinking needs plus its dishwasher safe. SLEEK DESIGN: Add this sleek & modern sugar dispenser to your counter top for an immediate update to your kitchens overall design plus the convenience of having your sugar available to you at all times. GREAT SIZE & ACCURATE MEASUREMENTS: With a 7.5 ounce capacity, this dispenser is perfect for your everyday cup of coffee. Don’t under or over-sweeten ...\ndescription: A spoonful of sugar is always close at hand with the J&M Design 2-Pack Sugar Dispenser. The top spout allows for easy, controlled pouring, making it perfect for coffee, cereal, fruit and more. The metal chrome accents make it great for countertop or table design & will also fit in perfectly with all your coffee bar accessories & essentials. The clear, BPA-free glass body shows just how much sugar is left and the lid twists off to reveal a generous opening for easy refilling. Product Features ...\n\nid: I08117\ntitle: Verta Premium Bamboo Side-Grain Chopping Block, Large, Buy One Get One Free\nstore: Verta\nfeatures: LIMITED TIME OFFER - buy one large board, get a medium FREE! Practice safe food prep with two premium end-grain butcher blocks made of 100% FSC-certified, eco-friendly and sustainable Moso bamboo. Each package contains one(1) large block and one(1) medium block Medium chopping block measures 16\" by 12\" by 1\" inches, perfect for tighter spaces and smaller jobs Large chopping block measures 20\" by 14\" by 1.5\" inches, plenty of space to chop without feeling cramped Sturdy reversible chopping blocks resist slipping and sliding around your counter Super easy to clean, just use some warm soapy water and wipe clean\ndescription: We offer free shipping to the 48 Continental United States. At Verta™, we make thoughtfully-designed, environmentally conscious products. Verta™ Premium Chopping Blocks are made with 100% FSC-certified Moso bamboo and feature a variety of grain patterns for durability, toughness and beauty. These are cutting boards you won't want to put away after you use them. We test each of our models in our test kitchens and we only include details that enhance your cooking experience. Our reversible ...\n\nid: I08022\ntitle: Deco 79 Polystone Chef Sculpture, Set of 2 4\"W, 12\"H, Multi Colored\nstore: Deco 79\nfeatures: TRADITIONAL THEME: A classic and timeless style and design for your traditional home setting MADE OF POLYSTONE: These red and white chef statues for kitchen are crafted of robust and polished polystone MULTI COLORED AND BLACK POLISHED FINISH: Features chef figurines with white toques, white uniforms with black buttons, red scarves and pants, and black shoes FEATURES PEOPLE SCULPTURE: This set of traditional chef figurines features impressive design—one chef is holding a wine glass while the other one is embracing a brown mixing spoon 2 PIECES SMALL SIZE: Each item measures 4L x 4W x 12H, 4L x 4W x 12H inches, and weighs 1.09 lbs\ndescription: Use these traditional style chef sculptures as a set display on shelves in your kitchen or as individual centerpieces around the house for fine dining vibes everywhere. Designed with felt or rubber stoppers at the base that prevent scratching furniture and table tops, as well as sliding around. This item ships in 1 carton. Please note that this item is for decorative use only. Polystone sculpture makes a great gift for any occasion. Suitable for indoor use only. This sculpture comes as a set of ...\n\nid: I44314\ntitle: 4 Pcs Lobster Claw Oven Mitts and Pot Holders Quilted Cotton Lining Design Heat Resistant Oven Gloves Set with Poth Holder Microwave Gloves Safe for Baking Cooking Barbecue\nstore: Nuenen\nfeatures: Package Includes: you will receive 1 pair of lobster gloves and 2 pieces of potholders; The sufficient quantity to meet your daily needs, bright colors can bring you good mood when using Serviceable Material: the lobster oven mitts and lobster potholders are composed of cotton, which is of reliable quality, heat resistant and comfortable, not easy to break, deform or break, has soft and thick padded lining, serviceable for long time use Size Information: the lobster claw gloves measure about 17 x 26 cm/ 6.69 x 10.24 inches, and the potholders measure about 17 x 20 cm/ 6.69 x 7.87 inches, which can protect your wrists and forearms, the cotton silvered cloth and cotton material and provide you with heat protection, making it convenient for you to use Heat Resistant Gloves: the oven mitts ...\ndescription: Features: Creative gifts: You can prepare oven gloves for your backup or send to your friends, relatives, colleagues, classmates and neighbors as delicate gifts, bringing much convenience to them and improving your relations. Widely Applicable: The oven gloves are designed in lobster claw shape, vivid and stylish, suitable for barbecue, baking, cooking and more. Specifications: Material: cotton Main color: red Size: Lobster gloves size: about 17 x 26 cm/ 6.69 x 10.24 inches Potholders size: ...\n\nid: I17091\ntitle: Universal's Trolls, \"Being Poppy\" Youth Comfy Throw Blanket with Sleeves, 48\" x 48\", Multi Color\nstore: Northwest\nfeatures: 100% Polyester Made of 100% polyester Imported Youth wearable fleece blanket with sleeves - Trolls \"Being Poppy\" Design Measures 48-inches by 48-inches Machine Wash and Dry\ndescription: Dress up as your favorite Troll in this \"being Poppy\" youth comfy throw by The Northwest Company! decorated with your DreamWorks Troll, this Blanket with sleeves is not only colorful and vibrant; but also soft and warm! made of soft, luxurious fleece with oversized loose fitting sleeves, this 48\"x 48\" comfy throw lets your upper body remain protected from the cold while leaving arms and hands free to use a laptop, TV remote, read a book, Eat a snack, enjoy an outdoor sports event, and much ...\n\nid: I19613\ntitle: To encounter 9 Inch Silicone Round Cake Pans, 2 Pack Nonstick Silicone Baking Pans Set, Food Grade Silicone Cake Molds, with Metal Reinforced Frame More Strength\nstore: To encounter\nfeatures: Set of 2 cake pans are made of food grade silicone, metal structure around the edges of the pans make it strength and easier to put in and take out of the oven. 9-inch silicone baking round cake pan great for baking birthday cake, layer cakes, cheesecakes, coffee cake, cornbread, and more. Enjoy your baking time with this perfect size(Internal dimensions approx: 9x2inch) baking pan. These Baking pans outside matte finishing, inside bright finishing, you can easily pop out food from all pans without harming its appearance. Premium quality, the baking pan is non-stick and easy to clean. Heat resistant up to 446°F, Dishwasher, Oven, Microwave, Freezer Safe. It is easy to clean, after using, soak them in warm soapy water. Any leftover crumbs will turn into mush and can easily be washed out ...\ndescription: Product Description: To encounter is dedicated to provide high-quality home & kitchen products that bring you a colorful and unique life. What You Get in the Box 2×Grey Silicone Round Cake Pan Main Features - Food grade silicone, bpa free - Safe to use from freezer to oven, microwave and dishwasher - Super flexible and durable to maintain its original shape - Non-stick - easy food release and simple cleaning - Reusable baking pan, long service life Specification -Material: Food grade silicone ...\n\nid: I28065\ntitle: Chef'n PalmZester Citrus Zester, Avocado\nstore: Chef'n\nfeatures: FUN VEGGIE PREP: The ergonomic design of our citrus zester fits comfortably in your hand for effortless zesting. MORE ZEST, LESS MESS: Whether you're adding fresh lemon zest to your homemade blueberry muffins or garnishing a cocktail, our PalmZester collects more zest with less mess. It comes with a cap so you can easily collect your tart flavor, without getting it all over your countertops. TIME SAVER: The PalmZester Citrus Zester features a built-in channel knife; you can easily and quickly dress up your meals and drinks with a ribbon of fresh lemon or lime. COMPACT STORAGE: This kitchen gadget has a slim shape, perfect for drawer storage. EASY TO CLEAN: Top-rack dishwasher safe.\ndescription: Zest with ease with the reimagined PalmZester, now with double the capacity, an ergonomic design, and the added benefit of a channel knife. Chef’n designs fun and innovative gadgets to encourage exploration in the kitchen, and make pesky cooking tasks more enjoyable. Clever cooking and happy kitchens with Chef’n!\n\nid: I48494\ntitle: SNKOURIN Hot Pot with Grill,2 in 1 Indoor Non-Stick Electric Hot Pot and Frying Pan,Independent Temperature Control,Portable Multifunctional Smokeless Korean BBQ Grill for 1 - 2 People (Black)\nstore: SNKOURIN\nfeatures: [2 in 1 Electric Hot Pot BBQ]The hot pot with BBQ combines hot pot and indoor BBQ,you don't need to wait in line at the restaurant and spend extra money to have the dual enjoyment of hot pot and BBQ at the same time.You can host fondue and barbecue parties indoors with your friends and family and prepare mouthwatering meals. [Low Calorie Health]The baking surface design makes the food taste beautiful and enjoy healthy food.The perfect indoor smoke-free (starts with low heat!) BBQ,paired with fondue!You can grill steak,seafood,vegetables,shellfish,pasta and more. [Dual Temperature Control]The size of the hot pot is 11.4 * 8.7 * 4.3 inches, which is small and does not occupy space.The hot pot and grill have independent temperature control,2 gears of power are adjustable,and the high-power ...\n\nid: I17113\ntitle: Ninja XSKGRINDER Foodi Coffee and Spice Grinder, Pulverize Through Tough Spices, 12-Tbsp. Capacity, Stainless Steel and Black\nstore: Ninja\nfeatures: Place Holder Compatible with: SS100, SS101, SS101TGT, SS300, SS351, SS351TGT\ndescription: 12 tbsp. capacity Grinder is fully equipped to pulverize tough spices, tiny seeds, and hard coffee beans. Makes dry grinding easy so anyone can be inspired to try fun, new things at home.\n\nid: I07054\ntitle: Wilton Window 12 x 12 x 6 Inch Cake Box\nstore: Wilton\nfeatures: Bakery style boxes, perfect for cakes and dessert Plain white, with window For 10 inch round cakes Easy to assemble Contains: 1 box\ndescription: Bakery style boxes, perfect for cakes and dessert.\n\nid: I03336\ntitle: 9 Pack Cord Organizer for Appliances, Cord Holder, Cord Hider for Storage Small Home Appliances for Mixer, Blender, Coffee Maker, Pressure Cooker and Air Fryer (9)\nstore: ucho\nfeatures: 【Convenient Design】Cable winder saves you from having to worry about the messy power cords of small kitchen appliances. All your kitchen equipment wires will be in order. 【High-Quality Material】Each cord keeper is made of high-quality rubber, durable and not easily deformed. The glue on the bottom is a high-quality glue selected for many tests, and it is not easy to fall. 【Multifunctional and Convenient Design】After many manuscripts and mold opening tests, the current model allows you to easily wind the wire with one hand, and the cord wrapper compatible with 70% of the kitchen equipment wire. 【Perfect cord wrapper】After purchase, you will have 6 pcs of cord organizer.Same standard, same quality,different color choices.Gives peace of mind as you always have one replacement in hand. 【Good ...\n\nid: I49071\ntitle: LUCKUP Cellular Shades Cordless Honeycomb Blackout Blinds for Windows, Pull Down Shades for Bedroom Home, Room Darkening, Easy to Install 42'' W x 64'' H, Grey-White\nstore: LUCKUP\nfeatures: Excellent Material: The honeycomb shades are made of high-quality non-woven fabric. Equipped with built-in aluminum foil coating, cellular shades can block sunlight to darken the room and perfect your privacy. Honeycomb Design: Thanks to the special honeycomb structures, the blackout cellular shades can reduce noise effectively, insulate temperature, and save energy, provide a comfortable resting environment. Cordless Design: The cordless honeycomb blinds for windows create a safer environment for your children and pets. Come with a smooth glide spring system, bottom up cellular shades can be easily raised or down with fingers, or stay at whatever position you want. How to Install: For inside mount, the width of blackout cellular blinds should be at least 1/4\" narrower than window(wall to ...\n\nid: I45506\ntitle: Sunvivi 22 quart Electric Roaster with Removable Pan, 26 lb Electric Turkey Roaster Oven with Visible & Self-Basting Lid,Large Roaster with Removable Pot and Cool-Touch Handles\nstore: Sunvivi\nfeatures: 【26lb Large Roaster】22 quart roaster oven fits a turkey up to 26 pounds. Versatile for bakes, slow cooks, roasts. Extra large capacity designed for family and friends gathering. In Thanksgiving, Christmas and other important days, this electric roaster will be a good helper for you to make dinner party. 【Visible & Self-basting Lid】Equipped with visible Glassed-lid for more convenient control for turkey, beefs or other meats, making a good color and taste turkeys, it cooks evenly without hot spots. Self-basting lid continually recirculates moisture, makes the meat tender and juicy, and does not stick to the pan. 【Fast Heating & Thaw/Warming Setting】The electric roaster takes less time to cook than a oven. 1450W Roaster with red light, full-range temperature control(150º to 450ºF), make ...\n\nid: I13282\ntitle: 4 Silicone Dehydrator Sheets NON-Toxic for Nesco Round Dehydrators Fruit Roll Up Fruit Leather Circle ReUsable Flexible Non Stick - 4 FLAT Sheets\nstore: Bright Kitchen\nfeatures: 4 Silicone Dehydrator Sheets NON-Toxic for ALL Nesco Round and Square Dehydrators Fruit Roll Up Fruit Leather Circle ReUsable Flexible Non Stick - 4 FLAT Sheets 100% Food Grade Silicone - NON-Toxic - No Toxic Plastic, No Toxic Teflon to Leach into your Food! 12.5\" Diameter with 3\" Center Hole Great for Dehydrating Anything! Liquids, Small Herbs, Spices and More! Non- Stick , Easy to Clean, Dishwasher Safe,\ndescription: 4 pack of FLAT sheets = Bright Kitchen Silicone Circle Dehydrator Sheets Fit ALL Nesco Models of Round and Square Dehydrators 100% Food Grade Silicone =NON-Toxic - No Toxic Plastic, No Toxic Teflon to leach into your food! Teflon and Plastic are unhealthy and should not touch your food! Bright Kitchen Sheets are 100% Non-Toxic Food Grade Silicone for Healthy Dehydrating! Solid Silicone Circle Sheet holds all types of food, liquids and soft batters in place while you dehydrate. A must-add to ...\n\nid: I38126\ntitle: Wilton Gingerbread Boy Silicone Mold\nstore: Wilton\nfeatures: 12-Cavity Gingerbread boy-Shaped Silicone Mold Flexible, oven-safe up to 500°F silicone is perfect for baking Also great for making shaped candies and more Make mini gingerbread-boy shaped party treats Features 4 unique gingerbread boy and girl shapes\ndescription: Make a variety of mini cakes, perfect for Christmas parties. This Gingerbread Boy Silicone Mold features 4 unique gingerbread boy and girl shapes. Flexible, oven-safe up to 500°F silicone is perfect for baking, molding and more. Mold makes 12 treats.\n\nid: I24276\ntitle: Ninja Roasting Lifters, 2 piece, stainless steel\nstore: Ninja\nfeatures: Easily remove roasts, whole chickens, or any other large ingredients. Comes with two lifters. Dishwasher-safe for an easy clean-up. Compatible with all Ninja Foodi models.\ndescription: Easily remove roasts, whole chickens, or any other large ingredients from Foodi with this set of two lifters.\n\nid: I26316\ntitle: SCI Cuisine Red Shrimp Deveiner\nstore: SCI Scandicrafts\nfeatures: Red Hand wash\ndescription: Easily clean and remove shells from shrimp with this plastic shrimp deveiner."
+   }
+  ]
+ },
+ "output": {
+  "model": "gpt-4o-mini-2024-07-18",
+  "finish_reason": "stop",
+  "content": "{\"I18740\":{\"reviews\":[\"Love this machine! Makes my morning almond milk in minutes.\",\"Honestly, this nut milk maker is so easy to use. I pour in oats and water, and it does the rest! The milk tastes fresh and creamy, better than store-bought. Just wish it came in more colors though!\",\"I bought this to make my own almond milk but have also tried oat milk and coconut milk. All turn out delicious! It’s pretty quiet, and I appreciate the easy self-cleaning feature. Highly recommend for anyone looking to ditch store-bought milks!\",\"Okay, I was skeptical at first, but this has changed my breakfast routine! I can whip up different plant milks easily. My favorite is making a warm oat milk latte in the mornings. The clean-up is an absolute breeze too! Just rinse and let it clean itself. Perfect for my busy lifestyle!\",\"This machine is cool, but it does have some quirks. It makes great almond milk, but I find that it sometimes leaves small nut pieces, so I have to strain it again. All in all, it’s handy but not perfect. Also, the delivery was pretty quick!\"]},\"I42580\":{\"reviews\":[\"These table numbers are beautiful!\",\"We used these at a wedding, and they were a hit! The gold foil shines bright and really added elegance. They do come with a head table card which was a nice bonus. All of our guests found their seats easily, and I loved how classy they looked!\",\"I needed elegant table numbers for my reception and these fit the bill! They are sturdy and don’t bend easily, which I appreciated. The gold lettering was gorgeous in the lighting of the venue. Just a tad pricey for what they are, but overall really pleased!\",\"These are super cute! We used them for a family gathering and loved how they added a touch of class to our tables. However, I wish they were a bit more sturdy because a couple fell over. Still, they served their purpose well without breaking the bank. Delivery was quick too!\",\"They looked nice, but I was a bit disappointed. They were thinner than I expected, and some got scratched during transport. They look good from a distance, but I wouldn't use them again for a fancy event. Better for more casual gatherings.\"]},\"I11044\":{\"reviews\":[\"Looks nice in my kitchen!\",\"This salt box is so cute and functional! I love how it keeps my sea salt fresh and the magnetic lid is just fun to use. It’s a great size as well; not too bulky!\",\"I’ve been looking for a spice container like this. The bamboo is gorgeous, and I love how easy it is to open and close with one hand. I keep my minced garlic and Himalayan salt in it. Just would like if it came in a bigger size!\",\"I’m in love with this salt box! It has a lovely design that fits perfectly on my kitchen counter. I use it for sea salt and find the magnetic closure works really well. Keeps my spices fresh and looks good at the same time! Highly satisfying purchase!\",\"I’m slightly disappointed with this salt box. The magnetic lid works, but sometimes it feels flimsy when opening. I expected a bit more sturdiness. It is beautiful and matches my theme, but it could use some improvement on the closure. Came quickly, though.\"]},\"I10999\":{\"reviews\":[\"Great pasta spoon, very lightweight!\",\"This pasta spoon is everything I needed! It’s soft enough not to scratch my cookware and looks stylish too. The length is perfect for serving right from the pot! The only downside is that it does get a bit hot when stirring really hot pasta.\",\"I never knew a pasta spoon could make such a difference! This one scoops so well and is just the right size for my big pans. The silicone material is easy to clean and durable. I also love the color! My wife always steals it unfortunately!\",\"Finally a pasta server that doesn’t scratch my non-stick cookware! It holds a decent amount of pasta without any struggle, making serving much easier. The only thing I wish is if it had a longer handle. Other than that, I’m really happy!\",\"Honestly, I thought this would be better based on the reviews. It works okay, but it’s a bit flimsy. I find myself wishing it was sturdier. It gets the job done but doesn't feel high quality. Plus, it came with a dent out of the box. Not too happy.\"]},\"I42166\":{\"reviews\":[\"Nice quality meat netting!\",\"This meat netting works really well for my homemade sausage! It's stretchy and strongly holds the meat together while cooking. Just wish there were more lengths in the pack.\",\"I bought this to use when I smoke meats on the grill. So far, it’s held up well and the meats haven't fallen apart during cooking. It’s easy to use but I did struggle a bit with the knot. Could be a little easier to handle!\",\"Perfect for the BBQ at my house! I used this to wrap my homemade sausages and they turned out juicy without falling apart. The roll is a good size, enough for multiple uses. Just wish it was a little thicker, but works surprisingly well!\",\"I had high hopes for this meat net, but it frayed a bit when I used it. It's not too bad for the price, but I was expecting it to be a bit tougher. Held my meats together somewhat okay. Just might need to buy a different brand next time.\"]},\"I18869\":{\"reviews\":[\"Cute reserved signs!\",\"I used these reserved signs for my wedding and they were perfect. Such a great way to direct guests to their seats! The acrylic design gives a nice touch.\",\"These reserved table signs are really nice quality. I like how they stand up well and are easy to wipe clean. Plus, they were shipped quickly. They worked for my event without any issues!\",\"Great purchase! I used these signs at my wedding's reception and they were eye-catching. The acrylic material made them look classy, and they were perfect for coordinating where guests sat. They were also easy to store for future use!\",\"I thought these would be a bit sturdier, but they’re fine. They served their purpose and looked good on the tables. I wish they were less prone to scratches— a couple got scuffed during setup. Overall, decent for the price though!\"]},\"I23038\":{\"reviews\":[\"Gorgeous tea set!\",\"What a beautiful tea set! The art is stunning and it's great for hosting tea parties. Just be careful while washing, as the designs can wear off!\",\"I love this tea set! It’s not just a set; it feels like a piece of art. I display it in my kitchen, but I also use it for entertaining. Just remember to wash it gently to preserve the colors.\",\"This Ethiopian tea set is a stunning addition to my collection. The craftsmanship is impressive, and it really brings a cultural vibe to my kitchen. I often use it for guest tea nights. It’s important to hand wash it as stated!\",\"This set is pretty, but I was expecting a bit more from the quality. It’s a bit fragile and one of the cups arrived chipped. The design is lovely, but I’m unsure how often I’ll use it due to the care it needs. Hoping for better next time.\"]},\"I03002\":{\"reviews\":[\"Works great with my Dyson!\",\"This wand is so convenient! I love the flexible design as it makes cleaning under the couch and in tight spaces much easier. Wish it had a longer length though.\",\"I purchased this wand as a replacement for my old one. The quick release feature is a game changer, and it’s super easy to install. Perfect fit for my Dyson V11. It’s made cleaning a breeze!\",\"Awesome product! I really appreciate the flexibility it offers; no need to bend over constantly when cleaning. It locks nicely into place and feels very sturdy. I've had no issues at all. Plus, it arrived in no time!\",\"I really wanted to like this new wand, but it doesn't seem to fit as well as the original one did. While it’s handy when it works, sometimes it feels loose. Given what I paid, I expected better quality—disappointed.\"]},\"I30523\":{\"reviews\":[\"Simple and cute napkin holder!\",\"Very sturdy napkin holder! Holds my napkins in place nicely. Can use it outside during BBQs which is great.\",\"I love this sleek napkin holder! It goes perfectly on my kitchen counter and can hold a good amount of napkins. Plus, the weight keeps them in place even during a windy day!\",\"This napkin holder is a practical but stylish addition to my kitchen. Love the design with the metal weight! It is more durable than I thought. Would definitely buy again, especially since it’s affordable. Happy with my purchase!\",\"I’m a bit let down. The napkin holder is good, but for some reason, it doesn’t fit all sizes of napkins. It’s a hassle moving them in and out. Looks nice though. Better for smaller napkins. Delivery was fast!\"]},\"I27731\":{\"reviews\":[\"Battery life has improved!\",\"Got this battery for my Neato, and it seems to last longer than the original. Very happy with it!\",\"I replaced my vacuum's old battery with this one. So far, it works fine, but I haven't tested longevity yet. It fit well in my Neato and charged without any issues. Overall, just what I needed!\",\"This battery does a decent job re-energizing my Neato. It charges quickly but sometimes gives a low power warning too soon. It's okay, and I appreciate the warranty, but it's not perfect. Glad I bought it, but I'll keep my eyes peeled for something better.\",\"I had high hopes for this battery as reviews were great, but it hasn’t impressed me. It doesn’t hold charge as long as I expected and even tends to lose power mid-cleaning. Wouldn’t buy again unless improvements are made.\"]},\"I12990\":{\"reviews\":[\"Works perfectly!\",\"This remote is a lifesaver! It connects right away to my Frigidaire AC unit without any hassle.\",\"I couldn't find the remote for my air conditioner, so I bought this one. It works flawlessly and I'm so relieved! The buttons are larger and easier to use compared to the original.\",\"Fantastic product! It’s surprisingly easier to use than the original remote. No programming needed; just pop in batteries, and it’s ready to go! I feel like I’m in control of my AC now!\",\"I had some issues with it not connecting initially but after a few tries, it worked. Overall, it’s decent for the price but just slightly bigger than I wanted. Would still recommend it to others looking for a replacement!\"]},\"I03161\":{\"reviews\":[\"Sharp knife!\",\"This knife is so comfortable to hold and really gets the job done. Perfect for my daily meal prep!\",\"I am so impressed with this paring knife! It feels solid and looks great. It cuts through veggies like butter, and the design is just gorgeous. I actually enjoy cooking more now!\",\"My favorite knife in the kitchen! The balance and weight are perfect for me. I use it mainly for peeling fruits and prepping vegetables, and I can’t believe how quickly I can get through it all. Definitely recommend if you love cooking!\",\"I had high hopes for this knife, but I had to send it back. It arrived with a small dent on the handle and wasn’t as sharp as I expected. I’m sure it was a one-off case, but I am disappointed overall.\"]},\"I36931\":{\"reviews\":[\"Super cute bread boxes!\",\"These are great for storing different types of bread! They look nice and handy when carrying around to picnics.\",\"I love how these bread boxes come in different colors! They are lightweight and perfect for keeping my banana bread fresh. The seals are quite tight, so that's a plus! Just wish the handles were bigger.\",\"This set of bread boxes has been a game changer! I use them to keep my various homemade breads fresh, and they look adorable on my counter. They’re easy to carry, which is perfect for picnics as well. Love them!\",\"The design is nice, but the boxes are a little flimsy. They do store my bread, but I fear they won't hold up long with weekly use. I’m happy with the color options, but durability is a concern.\"]},\"I28311\":{\"reviews\":[\"Gorgeous shower hooks!\",\"These hooks make my bathroom look so elegant!\",\"I just got these shower curtain hooks and I'm in love! The crackled glass adds such a unique touch to my bathroom decor. They slide easily on the rail too!\",\"I bought these to match my new shower curtain and they are perfect! They’re strong enough to hold the curtain and don’t slide off easily. Very happy with my purchase!\",\"Honestly, I had higher expectations. They look nice but they don’t hold weight as well as I hoped. One of them fell off the rod during use. I will keep using them but wish they were more durable. Got here quickly though.\"]},\"I42626\":{\"reviews\":[\"Great molds for candy!\",\"These molds are great! Perfect for melting chocolate and making candy!\",\"I bought these molds for making cream cheese mints for a party, and they did not disappoint! They released easily and are easy to clean. I’d buy this set again!\",\"I used these molds to make some homemade candies, and they turned out beautifully. They’re flexible, which makes it effortless to pop them out. I just hand washed them, and they’re good to go for my next batch! Love them!\",\"I wanted to love these molds, but they didn't work well with my candy melts. Many of the edges came out misshapen, and I had some residue stuck when removing. They’re decent; just wish they’d perform better.\"]},\"I20208\":{\"reviews\":[\"Nice mini blind!\",\"Very good blinds for my bedroom! They fit perfectly and look nice.\",\"I really like these mini blinds! They’re easy to install and provide just the right amount of light. I appreciate that they’re cordless too! Exactly what I needed!\",\"They work wonderfully for my window! I love the simplicity of the design. They block light well and were easy to trim for my custom fit. If only they were available in more colors! Happy with my purchase!\",\"I thought I was getting a better quality for the price. They work fine but have a few bends that were noticeable. Installation wasn’t bad, but they feel a bit flimsy. They look nice overall but could use more durability.\"]},\"I16008\":{\"reviews\":[\"Great value!\",\"These cord loops work perfectly for my shades!\",\"Super easy to install and the length is just right! They fit well and were exactly what I needed for my custom blinds. No complaints at all!\",\"I bought these to replace the cords on my cellular shades and they fit perfectly. They work as expected and are a good value for the money. I recommend them if you need replacements!\",\"I had some trouble getting them to fit snugly on my shades. It’s probably not a bad product, but the fittings seem loose. I would give them another try but with my fingers crossed. Delivery was timely!\"]},\"I18811\":{\"reviews\":[\"Cute design!\",\"This lunch bag is perfect for work!\",\"I got this insulated lunch bag for my office meals, and it's adorable! It keeps my food fresh, and I love the design. Great for packing snacks too!\",\"This bag is fantastic for my needs! It’s strong and easily fits my lunch box plus snacks. I took it on a picnic and fit everything nicely. Happy with my purchase and the design too!\",\"I was thrilled initially, but it’s not very big. I needed more room for my lunch and drinks. Cute design, but I see these eventually being replaced by a bigger bag. Fast shipping, though!\"]},\"I16952\":{\"reviews\":[\"Great can organizer!\",\"Really helps declutter the pantry!\",\"This can dispenser is very useful! I can easily store drinks and it looks great in my fridge. I love the stackable feature!\",\"This holder for cans in my fridge is awesome! I can fit two deep and it’s so easy to get cans out. It definitely stays organized now! Highly recommend for anyone with a lot of beverages!\",\"Awesome concept, but one of them broke while assembling. I’m cautious of how well they’ll hold up long term. For now, they work well and fit nicely in my fridge! Just hoped for better durability!\"]},\"I25657\":{\"reviews\":[\"Perfect sugar dispenser!\",\"I love this sugar shaker! It looks great on my counter and pours perfectly!\",\"Finally a sugar pour that gives out the right amount! This is precisely what I needed for my coffee. Very easy to clean and looks pretty sleek too!\",\"Good quality sugar dispenser! The glass is sturdy and the top closes well. Just the right size for my morning coffee needs. I will likely purchase more for gifts! Very pleased with my purchase!\",\"I was hoping for something more high-quality. The cap seems a little flimsy and one of the jars came with scratches. It functions okay, but for the price, quality could be much higher.\"]},\"I08117\":{\"reviews\":[\"Great chopping block!\",\"Love this bamboo chopping board!\",\"I got this as a deal and it’s fantastic! The large size is perfect for my meal preps. It’s super easy to clean, too!\",\"I appreciate the quality of this chopping board! The bamboo is sturdy and lasts through daily use. They say it’s reversible, but I use both sides equally for chopping vegetables and meats. Highly recommend, especially for the price!\",\"I thought it would be bigger. The medium board is quite tiny compared to what I anticipated. The quality is fine, but I’m not completely satisfied with the size. Good deal, but needs better size description.\"]},\"I08022\":{\"reviews\":[\"Adorable chef sculptures!\",\"I love these cute chef figurines!\",\"These little chef statues are adorable and give a nice touch to my kitchen! I put them on top of my cabinets. They really brighten the space!\",\"What a fun addition to my kitchen decor! I love the whimsical design, plus they seem pretty sturdy. I might buy another set for my friend who loves cooking!\",\"They arrived nicely packaged but one of the chef figurines was chipped. They look cute, but I worry about their durability over time. Not everyone noticed the flaw, so that’s good!\"]},\"I44314\":{\"reviews\":[\"Super fun mitts!\",\"These mitts are adorable and useful!\",\"I bought these lobster claw mitts for my kitchen, and I get compliments every time I use them. They are heat resistant, thick, and super cute!\",\"Great quality and concept! These mitts keep my hands protected when handling hot pans while also giving me a chuckle. Would recommend to anyone who loves cooking! Great gift idea too!\",\"They’re cute, but I was disappointed with the heat resistance. I felt warmth through them after holding a fresh dish from the oven. They’re fun, but wouldn’t rely solely on them for protection. Good service though!\"]},\"I17091\":{\"reviews\":[\"So comfy!\",\"My kid absolutely loves this blanket!\",\"I bought this for my daughter, and she's obsessed! It's soft and the design is perfect, she wears it around all weekend!\",\"This comfy throw is perfect for chilly nights. It’s surprisingly warm and cozy. My son loves wearing it while playing video games. Great purchase for Trolls fans!\",\"It’s okay, but I thought it would be bigger. My child is on the petite side, and it barely fits. Adorable design but doesn't seem to last through frequent washings. Would consider a different style next time.\"]},\"I19613\":{\"reviews\":[\"Great cake pans!\",\"These silicone pans are fantastic! They’re super easy to use and release beautifully!\",\"I’ve used these for several birthday cakes and they work perfectly. The metal reinforcement helps with stability, and cleanup is a breeze!\",\"Absolutely love these bakeware! They’re the perfect size for layer cakes and pop right out after baking! I’m so glad I bought them! They’re my new go-to pans!\",\"I had trouble with the edges sticking, even after greasing. They’re fine, but I expected more for the price. I really wanted to love them! Delivery was quick and hassle-free though.\"]},\"I28065\":{\"reviews\":[\"Fun zester!\",\"This zester is super easy to use!\",\"I really enjoy using this citrus zester! It catches all the zest without making a mess, and I always have it on hand thanks to its compact size. It’s perfect for garnishing drinks!\",\"This little tool makes zesting so easy! I love the ergonomic design—no more sore hands! It’s simple to clean too. Would definitely recommend to any home cook! Super fun addition to my kitchen!\",\"While it works alright, I find that I have to push a bit hard to get enough zest out. It’s not a bad product overall, just not as efficient as I had hoped. Quick shipping made up for it!\"]},\"I48494\":{\"reviews\":[\"Amazing hot pot!\",\"This hot pot is awesome!\",\"I bought it for a small gathering and it worked perfectly for our BBQ and hot pot needs! It's compact and cooks evenly while offering great versatility!\",\"Best purchase I made for home gatherings! We had friends over and everyone loved it. Works great for both BBQ and hot pot with easy temperature controls! The clean-up is easy too. I highly recommend!\",\"I’m not super thrilled. It heats well but spills a little around the edges. For the price, I expected better. It does great for small gatherings, but for my taste, I’ll explore other options next time.\"]},\"I17113\":{\"reviews\":[\"Excellent grinder!\",\"This coffee grinder works like a champ!\",\"I’ve been using this for spices and coffee beans and it’s fantastic! It grinds evenly without any struggle. I’m loving this little machine!\",\"This grinder is powerful! I use it for my morning coffee and various spices, and it saves so much time! Super easy to clean too! Highly recommend for home cooks!\",\"It’s alright, but I had some issues with it not grinding fine enough for my espresso. For regular use, it's okay, but I expected a bit more for the quality and price. Fast shipping was a plus though.\"]},\"I07054\":{\"reviews\":[\"Perfect box for cakes!\",\"This cake box is great! Fits my cakes perfectly!\",\"I use this box for all my baked goods, and it’s so practical! Assembling was a breeze and it holds well! Best buy for any baking lover!\",\"This box works perfectly for transporting my cakes! The window adds a nice touch. It’s sturdy enough and I appreciate how easy it is to put together. I will be buying more!\",\"I was disappointed in the quality. The box is thin and I had one collapse after stacking two cakes. It’s functional but could use some sturdiness for heavier cakes. Quick delivery though!\"]},\"I03336\":{\"reviews\":[\"Super handy!\",\"These cord organizers are a game changer for my kitchen!\",\"Great product! Cleared up lots of cord clutter in my small kitchen. Easy to use and keeps everything neat! I love them!\",\"These cord wrap organizers are very practical! They hold my appliances’ cords well without falling apart. I recommend it for anyone dealing with messy cords!\",\"They worked okay but one of them didn’t stick well enough, which was annoying. Overall decent but don’t expect it to hold heavy cables. Good for light-duty use.\"]},\"I49071\":{\"reviews\":[\"Great shades!\",\"These blinds are amazing! They block light so well!\",\"These honeycomb shades are easy to pull down and look great! I love how they darken my room and still look stylish. Super easy to install too!\",\"I’m really happy with my purchase. They fit perfectly in my window and make my home feel cozy. I love the cordless feature for safety too. Great value for the price!\",\"The colors are nice but I wish they were a bit more opaque. They do the job of keeping light out mostly. Pretty decent quality as well, just expected them to be heavier!\"]},\"I45506\":{\"reviews\":[\"Great roaster!\",\"I love this roaster! It is perfect for holiday meals!\",\"This electric roaster is fantastic! It has great capacity for family gatherings. The visible lid helps me keep an eye on things while cooking. Highly recommend!\",\"So happy with this purchase! It cooked my turkey evenly and kept it super moist. The clean-up is much easier than traditional roasting! Perfect for potlucks! Worth every penny!\",\"I was expecting more from it. It takes a bit longer to cook than I wanted. The design is nice but I've had a few issues with it heating too high. Getting used to it!\"]},\"I13282\":{\"reviews\":[\"Great sheets for dehydration!\",\"Absolutely love these dehydrator sheets!\",\"These silicone sheets are perfect for making fruit leather! They’re easy to clean and release the goods effortlessly. Highly recommend them!\",\"I bought these for my Nesco dehydrator, and they fit perfectly. They’re non-toxic and super easy to wash. A must-have for dehydrating fruits and herbs!\",\"I was a bit disappointed; I had some issues with them sticking to certain foods. They’re nice quality but could use a little improvement in their non-stick function. Otherwise, decent product!\"]},\"I38126\":{\"reviews\":[\"Super cute mold!\",\"This gingerbread mold is a must-have for holiday baking!\",\"I use this mold every Christmas, and it makes perfect mini gingerbread boys! So fun to work with, and the cleanup is easy! Love it!\",\"What a fun mold! I’ve made cookies for the holidays, and they came out so cute! I appreciate that it is easy to switch between making cookies and candies! Totally recommend!\",\"This mold is just okay. The shapes came out cute, but some stuck to the mold, which was frustrating. I was hoping for better quality for the price. At least it arrived fast!\"]},\"I24276\":{\"reviews\":[\"Great lifting tools!\",\"These lifters are fantastic for handling roasts!\",\"I used these to take out a whole chicken and they worked perfectly! Solid, sturdy, and great for any meat!\",\"These lifters make lifting out roasts a breeze! They’re durable and easy to clean. I’m thrilled with this set—perfect addition to my kitchen tools!\",\"I was kind of let down; one of them bent slightly while lifting a large roast. They do work okay, but I expected something more durable. Useful for smaller items though! fast shipping.\"]},\"I26316\":{\"reviews\":[\"Works good!\",\"This deveiner is simple but effective!\",\"I’ve found this shrimp deveiner to be really helpful! It works efficiently and makes cleaning shrimp so much easier. Happy with this purchase!\",\"Great for shrimp cleaning! It's easy to use, and I appreciate how it doesn’t damage the meat. I find it also easy to wash and re-use. Definitely a handy tool!\",\"It’s decent, but I had issues with some shrimp not coming out clean. It works, but could be more effective. Still, it's nice to have around for shrimp days!\"]}}",
+  "usage": {
+   "completion_tokens": 5701,
+   "prompt_tokens": 9395,
+   "total_tokens": 15096,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": 0,
+    "audio_tokens": 0,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": 0,
+    "text_tokens": null
+   },
+   "prompt_tokens_details": {
+    "audio_tokens": 0,
+    "cache_write_tokens": null,
+    "cached_tokens": 0,
+    "image_tokens": null,
+    "text_tokens": null
+   }
+  }
+ },
+ "error": null,
+ "response_time": "2026-12-01T22:53:33+00:00"
+}

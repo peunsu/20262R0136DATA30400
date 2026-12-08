@@ -1,0 +1,640 @@
+{
+ "call": 460,
+ "tag": "synth:all:v4",
+ "model": "gpt-4o-mini",
+ "params": {
+  "temperature": 1.0,
+  "seed": 42,
+  "max_completion_tokens": 16000,
+  "response_format": {
+   "type": "json_schema",
+   "json_schema": {
+    "name": "product_reviews",
+    "strict": true,
+    "schema": {
+     "type": "object",
+     "properties": {
+      "I40350": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I10395": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I27803": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I29299": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I10319": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I48887": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I13396": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I45514": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I42766": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I07810": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I20592": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I46344": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I20950": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I25040": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I11803": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I45700": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I28512": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I42747": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I04631": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I16096": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I17155": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I04307": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I00817": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I12789": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I18502": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I29958": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I08705": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I20576": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I43454": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I08367": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I10164": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I14523": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I20499": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I05744": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I02275": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I45457": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      }
+     },
+     "required": [
+      "I40350",
+      "I10395",
+      "I27803",
+      "I29299",
+      "I10319",
+      "I48887",
+      "I13396",
+      "I45514",
+      "I42766",
+      "I07810",
+      "I20592",
+      "I46344",
+      "I20950",
+      "I25040",
+      "I11803",
+      "I45700",
+      "I28512",
+      "I42747",
+      "I04631",
+      "I16096",
+      "I17155",
+      "I04307",
+      "I00817",
+      "I12789",
+      "I18502",
+      "I29958",
+      "I08705",
+      "I20576",
+      "I43454",
+      "I08367",
+      "I10164",
+      "I14523",
+      "I20499",
+      "I05744",
+      "I02275",
+      "I45457"
+     ],
+     "additionalProperties": false
+    }
+   }
+  }
+ },
+ "request_time": "2026-12-01T22:06:46+00:00",
+ "input": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You are helping build a product search engine. For every product in the user message, write five customer reviews that five different buyers could plausibly post on a shopping site after buying and using the product.\n\nHow to write the reviews:\n- Write like ordinary shoppers: first person, casual, sometimes imperfect grammar or small typos.\n- Mix lengths like real reviews: for each product, one short review of 10 to 25 words, three reviews of 35 to 60 words, and one longer review of 70 to 110 words.\n- Vary ratings and viewpoints: most buyers are satisfied, some are mixed, a few are negative.\n- Describe the experience: why they bought it, how they use it, what worked or did not, size, fit, quality, durability, ease of use, value, or how it compared with expectations, whichever fits the product. Real reviews also contain side remarks (delivery, a gift, the old one it replaced, family members using it); include some.\n- Most reviews mention a concrete detail of the product in the buyer's own words; some stay vague. Do not copy marketing text and do not repeat the product title.\n- The five reviews must differ from each other in content and wording.\n- Give every product the same care, from the first to the last.\n\nOutput a JSON object that maps every product id to {\"reviews\": [five review strings]}."
+   },
+   {
+    "role": "user",
+    "content": "Products (36):\n\nid: I40350\ntitle: mDesign Narrow Fabric Storage Bin Basket with Handles for Bathroom Closet, Vanity, Cabinet, Cubby, Countertop, Small Slim Baskets for Towels, Toilet Tissue, Crane Collection, 2 Pack - Light Pink\nstore: mDesign\nfeatures: INSTANT ORGANIZATION: This soft organizer storage bin keeps bathroom room clutter under control by storing all of your everyday essentials; Store and organize makeup brushes, eyeshadow palettes and other cosmetics; Great for shampoo, conditioner, shaving cream, body wash, mouthwash, face wipes, body lotion, hand soaps, hand towels, bath towels, loofahs, hair brushes, styling tools and combs; Set of 2 PORTABLE: The 2 attached, easy-grip handles make it convenient to move on and off closet shelves and out of drawers and cabinets; These fabric bins are collapsible for easy storage when not being used; Try using this container as a small waste can for bathrooms, bed rooms, crafts rooms, offices, and guest rooms STYLISH STORAGE: Great for closets, shelves, dresser drawers, linen closets, ...\n\nid: I10395\ntitle: Lynk Over Door 12 Hook Rack Shirt, Belt, Hat, Coat, Towel Organizer, Bronze\nstore: Lynk\nfeatures: 12 LARGE MULTIPURPOSE HOOKS TO ORGANIZE PURSES, belts, hats, coats, jewelry and other accessories UNIQUE VERTICAL HOOK RACK makes items easy to reach FITS OVER ANY STANDARD INTERIOR DOOR up to 1-3/8 inches thick ACCESSORY HANGER HAS SOFT FOAM PADDING to protect door surfaces MADE OF EPOXY-COATED COMMERCIAL QUALITY STEEL for durability and strength Included Components: Over Door 12 Hook(1)\ndescription: The 12 large multipurpose over door hooks organize and make the perfect holder for purses, belts, hats, coats, jewelry and all your other accessories. The unique vertical hook design keeps all your accessories neatly organized and easy to reach. Behind the door accessory holder for anywhere space is limited. You can use 3 or more on your bedroom, bathroom, or laundry room door to maximize your hanging space. Our over door accessory hanger fits over any standard interior door up to 1 3/8 inches ...\n\nid: I27803\ntitle: Noritake Colorwave Salt and Pepper Shakers, Green\nstore: Noritake\nfeatures: Colorwave Green Salt and Pepper Shakers Material: stoneware Casual and Comfortable Fashionable Earth Tones. Designed For Everyday Use. Dishwasher Safe\n\nid: I29299\ntitle: Jigger, McoMce Shot Glass Measuring Cup, Stainless Steel Cocktail Jigger, 2 oz 1 oz Jigger for Bartending, Beautiful Double Cocktail Bar Tools for Bar Home Bartender Party Wine Drink\nstore: MCOMCE\nfeatures: Durable: Crafted from heavy weight stainless steel, this cocktail jigger is designed to last, even in high-volume commercial bars. Polished steel has no extra finish or color to chip or flake off, making it completely dishwasher safe(even in commercial dishwashers). High quality construction won't bend, break or rust. One-Piece Stretching Process: Jigger of us adopts one-piece stretch forming technology, which is durable, no welding and no leakage; the overall shape is fashionable and beautiful, streamline and arc-shaped, which is more in line with human body mechanics and has a stable hand feeling. Internal Drawing Process: The interior of the cocktail bar tools is made of brushed sanding technology, which is simple but not simple. It highlights the grade from the inside out and is more ...\ndescription: McoMce Jigger Pofessional Grade All-Stainless Steel Japanese Jigger Perfect balance of form and function. Double-sided design offers more measurements in just one tool Made with a polished, food-grade SS304 Stainless Steel Quality construction won't bend, break or warp. Dishwasher safe for home or commercial dishwashers. Specification: Type: Japanese Style JiggerMaterial: Stainless SteelColor: SilverSize: 2 oz: 4.4cm/1.73inches 1 oz: 4.2cm/1.65inches Capacity: 1/2 oz Weight: 40g Package ...\n\nid: I10319\ntitle: NWA Urns for Human Ashes, Cremation Urn, Solid Brass, Black and Gold Funeral Urns W/Keepsake\nstore: NWA\nfeatures: Solid Brass Adult size funeral cremation urn Black and Gold hand engraved memorial urn Comes with a matching keepsake Felt lined bottom and screw on top Holds up to 230 pounds, 10.5\" tall\ndescription: Large Urn: Beautiful Black and Gold adult size, heavy duty solid brass cremation urn. It's gorgeously hand engraved by skilled craftsmen. The urn requires no maintenance. It comes with a threaded \"screw-on\" top lid and felt bottom. Height:10.5 \" CU.Inches: approx-230 A 3\" tall matching keepsake is included with the large urn.\n\nid: I48887\ntitle: Minnesota Artwood State Magnet Collectible Souvenir by Classic Magnets\nstore: Classic Magnets Made with Pride in the USA\nfeatures: Full color illustration of Minnesota icons, highways, cities and features composed in the state's map High quality .25\"(approx.)-thick MDF Material with a Full-Coverage Magnet Backing Made in Canada Magnet Measures 3.3\" x 3.2\" Great Gift or Collectible Souvenir!\n\nid: I13396\ntitle: Universal Minion Girls Way 2 Cute Microfiber 72\" x 86\" Reversible Comforter, Twin/Full\nstore: Universal\nfeatures: 100% Polyester Imported This Reversible Minion Girl Twin/Full Comforter is 72\"x86\" Made of 100% soft polyester microfiber Machine wash cold with like colors, use non-chlorine bleach if needed. Tumble dry low, remove promptly. Do not iron\ndescription: Universal's Minion Girls Way 2 Cute 72\"x86\" Reversible Twin/Full Comforter features large images of the Minions on a pink ground reversing to small images of the Minions also on a pink ground. Made of 100% polyester microfiber.\n\nid: I45514\ntitle: 50-PieceClear Plastic Mini Cake Box, Swiss Roll Cake Cover size, 7.5 inches long, 4.5 inches Wide, 2.6 inches High\nstore: XIYUAN\nfeatures: Premium Plastics: These disposable pastry boxes are made of high quality plastic and are safe, 100% recyclable and sturdy. Dimensions: 7.5 inches long, 4.5 inches wide, 2.6 inches high and 50 pieces. Suitable for all kinds of cakes: cake muffins semi-circular, transparent plastic cups, sushi biscuits, fruit and other foods. Great for party or cake/muffin sales. It has a dome cover that protects delicate cakes and cookies. It can be firmly fixed when closed, and can be resealed after opening. Transparent finishes: These plastic food containers are beautifully displayed, delicious cakes and mini cakes, biscuits, Swiss rolls and more.\ndescription: Use this plastic container to keep items fresh and safe. Desserts, pastries, Swiss rolls, cakes, sushi, biscuits, salads and specialty sandwiches are packaged in transparent hinged containers. Measuring 7.5 inches x 4.5 inches x 2.6 inches, The size of the container is suitable for a variety of products. It is the perfect complement to deli, supermarkets, cafes and almost all facilities that offer takeaway service. Premium Plastics: These disposable pastry boxes are made of high quality plastic ...\n\nid: I42766\ntitle: 2 Pack Microfiber Dish Drying Mat,Drying Mat for Kitchen Counter,Double-Sided Use Dish Drying Pad 19inch*15inch Grey\nstore: Meirrnyyu\nfeatures: Washing Instructions:Hand wash or washing machine on gentle mode.Hang to dry, do not use a dryer Practical Design:The dishes drainer pad is made of easy-absorbent fabric which can easily absorb and lock liquid and absorb water.Great for keeping the kitchen tabletop dry and tidy Reversible:Both sides of the Dish Drying Mat are crafted with durable microfiber, so you'll have two surfaces to use for drying. Many of our Dish Drying Mats feature a different print or color on the reverse, so use whichever side you're in the mood for! Wide Application:Catch the dripping water under the bowl rack,or put the pot,pan,tableware and glassware directly on the mat.Protect countertops and tables from the influence of pots or electrical appliances Dish drying pads that can be used on both sides are more ...\ndescription: Are you looking for a foldable,super absorbent dish drying pad that fits in the corner of your kitchen table in the right size,Meirrnyyu two pack foldable dish drying mats are the best choice Specifications: Quantity:2 pack Size:20*15inch/50*38cm Color:Grey Material:Superfine fiber\n\nid: I07810\ntitle: Nickelodeon Spongebob Squarepants Bean Bag Sofa Chair for 12 month – 3 years\nstore: Nickelodeon\nfeatures: Features fun Spongebob design Care: easy to clean with damp cloth Weight Range: up to 81 lbs Light weight for easy portability For Ages: 1 - 3\ndescription: Product Description Your child will love this Spongebob Squarepants Bean Bag Sofa Chair that is perfect for reading, watching TV, relaxing and more! This lightweight comfortable seating can be used in any room for cool lounging. Age range: 1-3 years. From the Manufacturer Your child will love this Spongebob Squarepants Bean Bag Sofa Chair that is perfect for reading, watching TV, relaxing and more! This lightweight comfortable seating can be used in any room for cool lounging. Age range: 1-3 ...\n\nid: I20592\ntitle: Home Source Bar Cabinet Bookshelf with Wire Mesh Doors in Stone Grey\nstore: Home Source\nfeatures: Multipurpose design that can be used as a bar cabinet as well as a bookcase. For extra storage space: you can use this cabinet either as a bookcase or as a bar cabinet with two wire mesh doors, two wine racks and a place to hang your glasses. 2 Insertable wine racks that can store 6 bottles of wine each This unit has two cabinets with two wire mesh doors. You can use 6 shelves for your books or add wine racks, in addition to space to hang your glassware What you can display: You can display 12 of your favorite wines or your book selection in this multipurpose cabinet\n\nid: I46344\ntitle: Yanghl School Bus Driver Appreciation Gifts for Women Bus Chauffeur Masks Back to School End of Term School Gifts for Bus Drivers Fashion Breathable Reusable Face Cover Bus Driver Gift Ideas\nstore: Yanghl\nfeatures: Ear Loop closure 【 High-Quality Fabric】: Made Of 100 % Polyester, Packs 2 Pieces, Equipped With 2 Replaceable Protective 5-Layer Activated Carbon Filters, M-Shaped Nose Clip, Adjustable Straps And Wider Mask Range. 【Size M For Adults】: 7.9in(L) X 5.9in (H)/20cm X 15cm, Fits For Bus Driver. 【Personal Customization Design】: The Unique 3d Printing Design, Both Sides Print. Every Mask Is A Stylish Design, Brilliant Colors，Expression of love. 【Healthy】: Wearing This Face Cover, Protects People’s Face And Mouth From Dust, Cold, Dust, Pollen, Allergies, Fog And Haze, Exhaust Emissions, Passive Smoking, And More. 【Perfect Gift】: The Bus Driver Masks Can Be The Best Choice For Anniversary, Back To School, End Of Term School, Banquets, Ceremonies, Party, Christmas, Thanksgiving, New Year's Day, And ...\ndescription: Comfortable And Warm, This Is A Must Accessory For You!Features One Size: Adults-5.9x7.9 Inch, Applicable To Kids And Adults.Perfect For When You Playing With Your Mate And Doing Outdoor Activities, These Masks Offer Layers Of Protection. It is also very suitable for partners to participate in various activities and gatherings together. Thin And Lightweight, Breathable Without Feeling Smothered. Our Masks Are Made Of High-Quality Fabric To Solve You Don't Want To Wear A Mask For Long Periods Of ...\n\nid: I20950\ntitle: Cocktail shaker, 25.4oz Stainless Steel Martini Shaker Set, 6 Piece Bartender Kit with Measuring Jigger/Mixing Spoon/Cocktail Muddler / 2 Liquor Pourers/Cocktail Recipe\nstore: N2\nfeatures: [PERFECT MATCH]: The cocktail shaker set includes: 25.4 oz cocktail shaker built-in strainer, 1 / 0.5 oz Measuring Jigger, Mixing Spoon, Cocktail Muddler, 2 Liquor Pourers. [EXCELLENT QUALITY]: This martini shaker set is made of 304 stainless steel, not easy to rust, durable and scratch-resistant, the lid is easy to open and close, and does not leak when shaken. [EASY TO USE]: Simple and easy to use this shaker is recommended for beginners and experienced bartenders alike. Experience the improved taste of a large variety of spirits like Tequila, Rum, Vodka, and Liqueurs like never before. [EASY TO CLEAN]: This bartender set is very easy to clean, just rinse with warm water and detergent. [100% SATISFACTION GUARANTEE] : We are totally confident with our products quality. If you have any ...\ndescription: Why our cocktail shaker This martini shaker set is made of 304 stainless steel, not easy to rust, durable and scratch resistant.Our cocktail shaker has a built-in strainer, not easy to rust, durable and scratch resistant, the lid is easy to open and close, and does not leak when shaken. It is a smart choice for your home, bar, party. It can be used in many places. In short, one set is enough. The package includes: -1 x 25.4 oz Cocktail Shaker ( built-in strainer) -1 x 1/0.5 oz Measuring Jigger ...\n\nid: I25040\ntitle: Top Gamer Ergonomic Gaming Chair High Back Swivel Computer Office Chair with Footrest Adjusting Headrest and Lumbar Support Racing Chair (Black)\nstore: Top Gamer\ndescription: nice gaming chair\n\nid: I11803\ntitle: Ivy Lane Design Hallmark 50th Anniversary Candle Holder\nstore: Ivy Lane Design\nfeatures: Gold-tone base with glass hurricane Base etched with the words: Treasured Memories Golden Memories Glass printed with the word Fifty and a small gold flourish Measures 3.75 x 7.5 Inch and holds a 3 x 9 inch pillar candle Look to Ivy Lane Design for all of your wedding, anniversary and celebration essentials\n\nid: I45700\ntitle: EnviroCare Replacement 4 Layer Filtration Vacuum Cleaner Dust Bags Made to fit Electrolux Style U Discovery Uprights 12 Pack\nstore: EnviroCare\nfeatures: EnviroCare Replacement 4 Layer Filtration Vacuum Cleaner Dust Bags Made to fit Electrolux Style U Discovery Uprights 12 Pack Designed to Fit: Electrolux Type U, Epic 2500, 3500, Discovery I, II, III & Advantage, Genesis LX, LXE, Lux 3000, Lux 4000, Lux 6000, & All Electrolux Uprights Made After 1986 Also Fits: Eureka SC6600 Upright Series, Sanitaire UP-1 Uprights, Sanitaire P1/6600 Series, ProTeam ProLux, ProTeam Cascade, ProCare 15, 15XP, ProForce 1500, 1500XP, Perfect P101, Perfect DM101 and Pullman Holt PH-UV5, UV3, UV10 Multi Filter Technology Four-Ply Thickness! 3 Inner Layers & 1 Outer Layer Improves the Filtration of Bags by Stopping the Escape of Dirt, Dust, Pollen & Other Small Particles!\n\nid: I28512\ntitle: Flame Wick Snuffer Long Handle Snuffer Accessories Wrought iron candle suppressor for put-out candle\nstore: Raniaco\nfeatures: Use this candle sunffer to put out the candle is much safer than blowing. Put out the candle quickly without producing soot. Crafted of cast iron material. Matte black finish, lovely bell look. Crafted of cast iron material.\n\nid: I42747\ntitle: SIRSIMON 250 Piece Disposable Rose Gold Lace Plastic Dinnerware- 50 Rose Gold Lace Plastic Plates - 25 Rose Gold Plastic Silverware - 25 RoseGold Cups and Straws - 50 Napkins, Wedding or Party of 25\nstore: SIRSIMON\nfeatures: PLUSH & HIGH-QUALITY - Amaze your guests with this beautiful dinnerware set. It has a truly elegant appeal, both glamorous and picture-worthy. Perfect for a memorable dining experience. VIBRANT ROSE GOLD LACE COMPLETE SET - This set includes everything you need to throw a memorable gathering for 25 special guests. Included inside the artful packaging is a unique and outstanding disposable rosegold cutlery set with matching plastic rosegold cups, plastic rosegold dotted plates, rosegold napkins and rosegold paper straws. HEAVY DUTY & DURABLE TABLEWARE- Feel confident knowing that this rosegold dinnerware set is designed to be durable so that you can serve food and pour drinks with ease. Everything in this plastic set is disposable for your convenience. Dinner parties were never easier! ...\ndescription: Sirsimon 250 Piece Rose Gold Lace Plastic Dinnerware SetA truly special dining experience is all about the details. With this plush Sirsimon rosegold Lace dinnerware set you can feel proud knowing that those details have not been skipped over!Why not go above and beyond to create a truly magnificent atmosphere for your guests? :)With premium quality plastic rosegold Lace dinnerware you can create a truly special dining experience for your friends and loved ones with vibrant rosegold cutlery, ...\n\nid: I04631\ntitle: Food Dehydrator Machine, Elechomes Upgraded 8-Tray Dryer with Digital Time & Temperature Control, LED Panel, Overheat Protection, 600W Dryer for Fruit, Beef Jerky, Herbs, Pet Food (50 Recipes)\nstore: Elechomes\nfeatures: LARGE CAPACITY & EASY TO CLEAN: It comes with 8 stainless steel food trays. You can dry various fruits, vegetables, meat, flowers, herbs, and other food at once. Easy to clean - food trays are dishwasher safe and the housing can be easily wiped down. DIGITAL SETTINGS: With the smart digital control panel, you can precisely set the temperature between 95°F- 165°F and adjust the timer from 30 min - 72 hrs. Once done it will automatic shut off. SAFETY FIRST: Overheat protection | auto shutoff | BPA-free - reliable quality from Elechomes! TRANSPARENT DOOR & INTERIOR LIGHT: It is convenient for you to observe the food at any time. VARIOUS ACCESSORIES: Including 1* recipe book (50 recipes), 8* stainless steel trays, 4* mesh screen, 1* fruit roll sheet - multiple functions for home use.\n\nid: I16096\ntitle: Shoxil 20oz Pancake Batter Dispenser, Multi-caliber Stainless Steel Funnel Cake Dispenser with Stand Great for Pancakes, Cupcakes or Any Baked Goods\nstore: shoxil\nfeatures: 【Package】This batter dispenser package contains 1 x pancake dispenser for batter with stand, 1 x grip handle and 4 x different caliber silicone funnel.Silicone funnel sizes are: 0.31\", 0.47\", 0.55\", 0.67\" and the dispenser itself has a 0.75\" spout. Capacity: 2.5 cups / 0.6 liters. 【No Waste】Scientific pancake dispenser is very good at controlling the flow of liquids without wasting. It can easily and accurately dispense most batter. 【No Waste】Scientific pancake dispenser is very good at controlling the flow of liquids without wasting. It can easily and accurately dispense most batter. 【Multi-function】The batter dispenser with squeeze handle is part of the carnival funnel cake kit and can also be used as a candle making kit. It can also make pancakes,blackstone pancake, crepes, muffin, ...\n\nid: I17155\ntitle: N /C Bean Bag Chair Sofa Cover(No Beans)for Kids and Adults Lazy Lounger High Back Large Bean Bag Storage Chair Cover,Royal Blue,60 X 65cm\nstore: N /C\nfeatures: High-Quality Material: This Stuff Bean Bag Storage Chair Is Made Of Linen And Oxford Cloth. Easy To Appropriate Cleaning，Bean Bag Chairs Cover Waterproof And Easy To Store Your Children'S Plush Toys, It Will Keep Your Home Tidy And In Order. Special Design: Bean Bag Chairs Are Great For The Living Room And Bedroom Sitting, Napping, And Lounging. Zippered Bean Bag Storage Bag, Can Let You More Convenient To Organize Storage. Capacity:Classic Orange Bean Bag Cover Can Be Stored Tore Up To 50 Stuffed Animals, Dolls And Plush Toys (Not Included) Or Even Pillows And Blankets. Functional Style: Stuff Bean Bag Storage Chair Toy Bag Laid Flat Is Perfectly Supporting Your Body. Great For Sitting, Napping, And Lounging.The Garden Or Bedroom Is A Great Place For Classic Beanbag Covers To Add Color ...\ndescription: Classic Solid Color Bean Bag Chair (No Filler), Lazy Lounge Chairs Couch Sofa Cover for Organizing Children Plush Toys or Memory Foam Interior Office Decoration .There are many beautiful colors to choose from. Type: Bean Bag Cover Material: Linen and Oxford cloth Color: Multicolor Size: 60 cm 65 cm / 25.59 inches 29.53 inches Package Contents 1 x Bean Bag Cover Note: 1. Please understand there may be 1-2 cm deviation exist. 2. Due to the lighting and monitors, there are slight difference ...\n\nid: I04307\ntitle: Sagaform Nature Collection Cheese Grater in Oak Container with Handle,Brown\nstore: Sagaform\nfeatures: Simple and classic cheese grater is designed with perfectly sized grating holes for shredded perfection; sharp stainless steel edges provide great cutting Designed by Swedish designer Anton Bjorsing; this grater is beautiful enough to serve your delicious creations right at the table by removing the grate and using the body as a platter for your cheese Shred cheese and vegetables with ease using the comfortable grip handle for one-handed grating Beautiful enough to be at the table with the oak box and stainless steel grater; measures 11 ⅜” x 2 ¾” x 1 ⅝” Stainless steel grater is removable and dishwasher safe; hand wash the oak container\ndescription: Sagaform has been offering excellent products that are fun, functional and beautiful for 25 years. Sagaform wants its brand and product range to be the obvious gift choice for Saturday nights' dinner hosts, or the new neighbor you want to welcome to the neighborhood, or yourself when you want to brighten up your own day. Eating together is, as is giving gifts, a way to build relationships. Sagaform has always combined gift giving and dining by offering products for the kitchen and the fine ...\n\nid: I00817\ntitle: AQUARIUS Smokey Bear Tin Fun Box\nstore: AQUARIUS\nfeatures: Measures 8.65 x 6.75 x 4 Embossed front cover Beefy handle Officially licensed Made of tin\ndescription: The darling of the National forest service and a great reminder for the prevention of forest fires, this officially licensed Smokey the bear gen 2 fun box is perfect for taking on picnics or just storing your stuff. Great for kids and adults alike!\n\nid: I12789\ntitle: Organized Living freedomRail Clothes Rod Stops, Set of 2 - Chrome\nstore: Organized Living\nfeatures: Easy to install Simply insert one Rod Stop in each end of the freedomRail Clothes Rod (sold separately) Keeps clothes hangers from sliding off the Clothes Rod (sold separately) for secure storage Gives closets a polished, finished look Sold as a set of 2\ndescription: Organized Living freedomRail Rod Stops provide a convenient and secure stop for hangers gliding along a Clothes Rod (sold separately). Simply insert one stop in each end of the rod for a polished and complete storage solution.\n\nid: I18502\ntitle: iPEGTOP Shower Caddy Basket Shelf & Soap Dish Holder & Bath Hook for Bathroom Shampoo Conditioner Kitchen Storage Organizer Rustproof Stainless Steel, No Drilling Suction Cup - 3 Pack\nstore: iPEGTOP\nfeatures: 3 Pack - Long Shower Organizer Basket Shelf, Perfect for Storage Your Shampoo, Conditioner and Body Wash Bottles, Hooks hang Your Razor, Cloths, Towels, loofahs, etc. Soap dish sponge holder could be used for soap and bath sponge. All ideal for bathroom, toilet, kitchen, powder rooms, etc. RUSTPROOF & DURABLE - Our shower basket is made of food grade 304 stainless steel and the suction cups are made of rubber and ABS plastic with chrome finish; Guarrante never rust, proved by 24-hour Salt Tests. DAMAGE FREE - No tools, No drilling, No screws, No holes. Removable, Reusable, and won't leave any marks or sticky residue ! Dimensions - wide shower caddy:15 inch x 5-1/2 inch x 2-2/5 inch; Soap dish: 5-1/4 \" L×4 \" W×1 \"H; Hook: 3-1/2 x 4-1/2 inch\ndescription: Feature: Rustproof & Corrosion resistant: Our shower basket is made of food grade 304 stainless steel and the suction cups are made of rubber and ABS plastic with chrome finish; Guarantee never rust, proved by 24-hour Salt TestsStrong Suction Power: Suction works on NON-POROUS, SMOOTH and FLAT SURFACE, such as ceramic tile, glass, mirror, stainless steel, acrylic, etc. Package included: 1x shower caddy 1x shower caddy with hooks 1x soap dish 1x double bath hook 4x suction cups\n\nid: I29958\ntitle: S&T INC. Reusable Double Stitched Mesh Bags ST 521401 Produce Bags-9PK, White\nstore: S&T INC.\nfeatures: Durable, double-stitched reusable bags Breathable mesh fabric with drawstring closures Tags show tare weight and are color-coded by bag size Multiple sizes for multiple uses; each unit contains 2 large (12\" x 17\"), 5 medium (12\" x 14\") and 2 small (12\" x 8\") bags 100% polyester mesh Great for storing produce in the fridge, laundering delicates, packing a snack, travel and more!\ndescription: These reusable produce bags can help reduce the number of plastic grocery bags you use. Our set includes 2 large (12\" x 17\"), 5 medium (12\" x 14\") and 2 small (12\" x 8\") bags, with a colorful woven tag to show size and tare weight. Each include a drawstring closure to easily store whatever you wish to keep: office supplies, produce, snacks, collectibles, and more.\n\nid: I08705\ntitle: Newbested 30 Pack Kraft Paper Bread Loaf Bag with Clear Front Window,Brown Bakery Cookie Food Coffee Storage Packaging Treat Bag (14\" x 8.3\" x 3.5\")\nstore: Newbested\nfeatures: Material: Made of high quality kraft paper,lightweight and durable Size: 14\" x 8.3\" x 3.5\"/35cm x 21cm x 9cm,large capacity,perfect size Clear window: It is convenient for you to distinguish the products stored in the bag on account of each kraft bag has a transparent window Multipurpose: These kraft paper bags are ideal for storing bread,cookie,candy,bakery,snacks,popcorn,goodies and more Great value pack of kraft paper bread loaf bags,which is your economical choice covering all needs\n\nid: I20576\ntitle: 200 Pack 13 Inches Disposable Pastry Bag Cake Decorating Icing Piping Bags\nstore: FULLSEXY\nfeatures: CLEAN, SAFE PLASTIC - You can use in any kitchen. THICKENED UPGRADE - Our Pastry Bags Are UPGRADED. More THICK and More DURABLE material are used in our pastry bags. LARGE CAPACITY - This set includes 200 PIECES disposable cake decorating bags that you can divide into many times using. It is more suitable for cake decorating and cupcake making. USE WITH ANY TIPS - Perfect quick preparation or royal icing decoration in home baking and holiday party. Precision counts when you're making beautiful decorations on cakes and cupcakes. GIFT - Whether you bake regularly or just for special occasions, anyone who loves to get creative with baked goods will appreciate these pastry bags.\ndescription: FEATURES:Disposable Pastry Bag\n\nid: I43454\ntitle: Taylor 5932 Large Dial Kitchen Cooking Oven Thermometer, 3.25 Inch Dial, Stainless Steel\nstore: Taylor\nfeatures: LARGE DIAL: An extra-large, colorful 3-1/4-inch dial makes this oven thermometer easy to read. HIGHLY ACCURATE: The temperature ranges from 100 degrees to 600 degrees Fahrenheit. TEMP INDICATION: The dial features a glass lens with a red pointer to indicate temperature. DURABLE: The stainless steel construction provides strength, durability, and corrosion resistance. VERSATILE DESIGN: This unique design can be hung from a rack or stand on its own. NSF: The thermometer is NSF (National Sanitation Foundation) certified so it complies with all required standards for the quality, durability and cleanability of consumer products.\ndescription: Ensure your food is cooking at the proper temperature with this large dial oven thermometer from Taylor. An extra-large, colorful 3. 25\" Dial makes this wireless oven thermometer easy to read. The oven temperature gauge also features a glass lens with a Red Pointer to indicate accurate temperatures from 100 to 600 degrees Fahrenheit. Stainless steel construction provides strength, durability, and corrosion resistance. Uniquely designed for all oven types, This large dial thermometer can be hung ...\n\nid: I08367\ntitle: Ball Enamel Water Bath Canner, Including Chrome-Plated Rack and 4-Piece Utensil Set\nstore: Ball\nfeatures: All natural ingredients Rapidly absorbed Chiropractic care\ndescription: Ball enamel water bath canner, including chrome-plated rack and 4-piece utensil set\n\nid: I10164\ntitle: Sungmor Heavy Duty Cast Iron Eggs Holder Countertop Decor - Kitchen & Dining Room Organization Egg Stroage Display Rack - Vintage Dark Brown Color & Rooster Shaped Design - 12 Eggs Holding Capacity\nstore: Sungmor\nfeatures: Material: heavy duty cast iron; painted in antique black brown color, absolutely a gorgeous item, very solid and durable, can be last for many many years. Style: practical & decorative；this egg holder with two tiers and beautiful snowflake design, very easy to install, 12 eggs capacity are enough for most daily uses. The heavy weight design, make it quite stable. It’s also can be a great decoration to your countertop. Uses: it can both be use as an eggs holder or a fruits holder; The antique and beautiful looks make it really to be an excellent ornament for kitchen or dinning room. It’s also a wonderful gift to parents or friends. Tranditional hand-craft casting and painting, conbine with the supper solid materials and great looks design，all make it to be a unique and wonderful item. ...\n\nid: I14523\ntitle: RSVP Endurance 18/8 Stainless Steel Cheese Shaver\nstore: RSVP International\ndescription: Add a subtle pop of refined flavor to any dish with this Endurance cheese shaver from RSVP. Made from stainless steel, this shaver creates perfect strips of hard cheese like parmesan and asiago. Create garnishes for your favorite foods like salad, vegetables or pasta. Even better, the shaver is dishwasher safe for easy clean up.5-3/4\" L\n\nid: I20499\ntitle: Britten & Bailey's No. 9 Tin Candle, Bergamot, Violet & Sandalwood, 4.6 oz\nstore: Britten & Bailey's\nfeatures: SCENT: Enjoy the fresh aroma of a Mediterranean Sea breeze, coastal wildflowers, lavender, blue sky and warm shoreline driftwood. THE EXPERIENCE: Fragrance transforms your home or man cave with dark and earthy scents that has the amazing ability to capture and recreate memories HIGH-QUALITY: Our coconut wax blend candles are hand-poured with the very best fragrance in the industry. Our wax blend is odorless, which means we don’t have to use anything to cover the wax’s base odor (less additives) and it burns longer than other wax bases. BEST BURN: Burn for a minimum of 1 hour to make sure the wax pool reaches the edge of the vessel (tin or jar). This will help the fragrance fill your space while also preventing the candle from tunneling. So, make the first burn count! OUR MISSION: Our ...\n\nid: I05744\ntitle: LIVOD 5 Pack Magnetic Spice Rack Organizer, Magnetic Spice Rack for Refrigerator with Metal Hooks, Magnetic Refrigerator Shelf Space Saver for Spice Jars and Seasoning Bottles\nstore: LIVOD\nfeatures: 【HIGH QUALITY SPICE RACK】: Magnetic spice racks with metal hook are made of high-quality alloy steel materials and super strong magnets on the back. 1.85-inch guardrails to prevent spices, seasoning bottles and jars from slipping. Come with 5 pieces magnetic spice rack, 2 x Large spice racks, 2 x Medium spice racks, 1 x Metal hook, keep your seasoning perfectly organized. 【SUPER STRONG MAGNETIC】: The magnetic spice organizer equipped with a strong magnet on the back, and has the strength to hold up to 8.8 pounds loading weight, no need to worry about slipping. 【LARGE CAPACITY AND EASY INSTALLATION】Each spice rack can hold up to 10-12 regular-size 4 oz spice jars. The metal hook can also hold 6pcs small kitchen tools. No drilling or assembly required, easy to install on the side or front ...\n\nid: I02275\ntitle: Soup Ladle 12\" Serving Spoon with Offset Handle by Topenca is Made of Heat-Resistant Rustproof Nylon and Stainless Steel and is Safe for Non-Stick Cookware\nstore: Topenca Supplies\nfeatures: SCOOP OUT DELICIOUS STEWS and soups with the Topenca Ladle. The 45-degree offset handle puts your arm and wrist at a natural angle, offering enhanced grip and maximum control in deeper stockpots. COMFORTABLE ERGONOMIC HANDLE is made of polished stainless steel with non-slip finger pads for reliable grip and less hand fatigue. The lip of the handle prevents the ladle from slipping into the pot. SAFE ON NON-STICK COOKWARE because it is made of food-grade nylon. Rustproof, stain- and odor-resistant, the Topenca Ladle won’t discolor or transfer food tastes. It cleans easily in your dishwasher. HEAT-RESISTANT up to 392 F degrees (200 C) and 12” in length. Stir and serve soups and stews while protecting your hands away from painful steam burns. Suitable for both right- and left-handed use. ...\ndescription: From stove top to table A piping-hot bowl of soup warms you up and leaves you feeling satisfied. Loaded with fiber-packed vegetables, meats and aromatic spices, your family clamors for every last drop. The Topenca Soup Ladle 12” Serving Spoon dishes up generous portions of your favorite broths, chowders and chili with ease. Designed for balance and versatility The Topenca 12” Soup Ladle has an innovative 45-degree offset handle. Coupled with the lightweight nylon and stainless steel ...\n\nid: I45457\ntitle: 2 pack - 8 inch Commercial Non-Stick Fry Pans w/Ergo Silicone Grip\nstore: Clipper\nfeatures: Premium Eternal Non-Stick Heavy Gauge Aluminum for Even Heat Ergonomic Removable Silicone Grip Commercial Durability Dishwasher Safe\ndescription: 2 Pack of our 8 inch Commercial Aluminum Non-Stick Fry Pans with Ergonomic Removable Grips. Millions of Meals are Prepared with these Heavy Duty Pans Every Year. Omelets or Eggs Over Easy are Always Easy with the World's Longest Lasting Non-Stick. Professionals Depend on 2 Pack of our 8 inch Commercial Aluminum Non-Stick Fry Pans with Ergonomic Removable Grips. Millions of Meals are Prepared with these Heavy Duty Pans Every Year. Omelets or Eggs Over Easy are Always Easy with the World's ..."
+   }
+  ]
+ },
+ "output": {
+  "model": "gpt-4o-mini-2024-07-18",
+  "finish_reason": "stop",
+  "content": "{\"I40350\":{\"reviews\":[\"Perfect size for my bathroom! Holds everything nicely and looks cute too!\",\"These little bins are great! I use them for organizing my makeup and they fit perfectly in my drawer.\",\"I absolutely love these baskets. They keep my bathroom tidy and the handles make it easy to pull them out when I need something. The light pink color is a nice touch too! Highly recommended!\",\"I bought these for my guest bathroom and they are so stylish! They hold towels and toiletries well without taking up too much space. The fact that they’re collapsible is a nice bonus for storage when not in use. I might buy more for other rooms!\",\"These storage bins are just okay for me. They look great and work well for small items, but I wish they were a bit sturdier. One of the handles frayed a bit after a few weeks of use. Still functional but not perfect.\"]},\"I10395\":{\"reviews\":[\"Super handy! Got it for my apartment door and it works great!\",\"I love how many items I can fit on this rack! It's been a lifesaver for organizing my belts and bags. The hooks are sturdy and the over-the-door design is perfect. Just don’t overload it too much, or it won't fit.\",\"This hook rack is really convenient! I organize all my hats and bags with it. The bronze color matches my door nicely. Just a heads up, it might not fit well on thicker doors without a adjustment.\",\"I was hesitant at first, but this over door rack is awesome! I hang my purses and scarves, and it keeps everything very accessible. It didn’t scratch my door at all, which is a plus. Will definitely recommend to friends and family!\",\"Unfortunately, this didn’t work well for me. It kept slipping off my door when I hung heavier coats on it. I ended up needing something more secure. Maybe it's better for lighter items?\"]},\"I27803\":{\"reviews\":[\"Very cute shakers, look great on the table!\",\"I bought these for a party, and they were a hit! They match my kitchen decor perfectly and work well. Plus, I love that I can wash them in the dishwasher!\",\"These shakers are wonderful! They look stylish and are sturdy. I like that they are dishwasher safe too, which makes cleaning a breeze. They are a bit on the lighter side, so don’t expect them to hold a lot of salt or pepper, but they’re perfect for everyday use.\",\"Got these as a gift for my kitchen and they are adorable. I appreciate that they hold a decent amount but don’t take up too much space on my counter. They’ve been a conversation starter for sure! Just wish they had a bit more weight to them.\",\"I’m not impressed with these shakers. They look nice but are a bit flimsy and light. I expected them to be a little sturdier, and they tip over easily. Disappointed especially for the price.\"]},\"I29299\":{\"reviews\":[\"Really nice jigger! Great for measuring cocktails!\",\"I do a lot of cocktail making, and this jigger is perfect. Sturdy, and the double size helps with efficiency. I’ve dropped it a few times and it’s still in perfect shape. Worth the investment!\",\"I bought this jigger to improve my bartending and I’m very pleased! It has a perfect pour spout and feels really nice in the hand. It doesn’t leak and cleans up easily in the dishwasher. Definitely recommend to anyone who loves mixing drinks!\",\"This jigger is a game changer! I love how it looks and feels. The measurements are easy to read, and the design is sleek. I use it for everything, from cocktails to baking. Plus, it doesn’t leave a mess— a big plus for me!\",\"Had high hopes for this jigger but it didn't deliver. The finish scratched easily and I had a hard time getting accurate measurements as the etchings got wiped off pretty fast. I wouldn't buy it again.\"]},\"I10319\":{\"reviews\":[\"Beautiful urn!\",\"We purchased this for a family member and we were very touched by how lovely it looked. The engravings are detailed and the quality is impressive. It feels very sturdy and not cheap at all. Thanks for making a difficult time a bit easier!\",\"The urn we ordered is elegant and beautifully made. The black and gold combination is classic and fits decor well. It’s slightly heavy, but that gives it a sense of worth. My family felt reassured knowing that our loved one would be remembered in something so nice.\",\"We ordered this urn to keep our beloved pet's ashes in. It’s so elegant and has a great finish. The additional keepsake is a nice touch too. It’s heavy duty and feels durable which gives me peace of mind. Highly recommend!\",\"Sadly, this did not work for us. It was beautiful but unfortunately, it did not accommodate the size we needed. We had to return it. Just be cautious about the measurements listed before purchase.\"]},\"I48887\":{\"reviews\":[\"Cute magnet, really like it!\",\"Just got this magnet and it’s adorably detailed! It adds a nice touch to our fridge, especially love the design that represents Minnesota. Would recommend for anyone visiting or living there!\",\"This magnet is a great souvenir. It’s pretty thick and does a good job holding up papers on the fridge. I wish it was a bit bigger, but the design is really fun! Perfect for any Minnesota fan!\",\"The quality on this is amazing for a fridge magnet! It shows the beauty of Minnesota with lovely illustrations. I’m tempted to buy more for gifts! It keeps my meal plans in sight and it’s a nice conversation piece. Great product!\",\"I was disappointed. The magnet didn’t stick well to my fridge and kept slipping off. Maybe my fridge isn’t the right style for it? Beautiful design though—just need better adhesion.\"]},\"I13396\":{\"reviews\":[\"Super cute comforter! My daughter loves it!\",\"I bought this for my 7-year-old daughter’s room and she adores it! The Minions are vibrant and it feels soft to the touch, perfect for bedtime cuddles. Great for a girl who loves Minions!\",\"This comforter is adorable! I love how it's reversible, giving us two designs! It's light enough for summer but warm when needed. Easy to wash, and it held up nicely after multiple cycles. Definitely a great deal!\",\"I can’t recommend this comforter enough! It fits perfectly on her twin bed and she's been sleeping better since we switched. The fabric is soft, and the colors are just vibrant enough to brighten the room. Great buy for any Minion lover!\",\"The only downside is that it didn’t come with pillow cases. For the price, I expected a bit more. However, my daughter doesn't seem to mind! It is great quality overall and looks nice in the room.\"]},\"I45514\":{\"reviews\":[\"Great value for the price!\",\"These cake boxes are fantastic! Perfect size for my Swiss rolls and really easy to close up for storage. They hold up well and are clear enough to showcase the cakes! Great for parties!\",\"I ordered these for my bakery business and they work great! I’m able to stack my treats without worrying about damaging them. Loved by customers as they can see what's inside. Definitely pleased with the quality!\",\"These cake boxes are a staple in my kitchen now. They are surprisingly sturdy given their lightweight design. I appreciate the clear window for visibility. Perfect for selling baked goods at the local market. I’ll definitely buy again!\",\"I was a bit disappointed with the size. I thought they’d be bigger for my larger cakes. However, they are perfect for individual portions or smaller items. Good quality, but just be mindful of the dimensions!\"]},\"I42766\":{\"reviews\":[\"Really handy drying mats!\",\"I’ve been using these drying mats for a couple weeks now, and they work great. They absorb moisture quickly and are easy to wash. My dishes dry faster, and my countertop stays clean!\",\"Great quality and super absorbent! I love that they are reversible, so I can switch up the look. They fit perfectly on my counter and avoid pooling water. Definitely worth checking out!\",\"These mats are awesome! They catch all the drips and keep my countertop looking good. They were also easy to clean once I put them in the wash. They look simple and blend well with my kitchen decor. Happy with my purchase!\",\"I wasn't ecstatic about these mats. They work, but I expected them to be thicker. They’re a bit flimsy and moved around with the wet dishes on them. They do the job; just don’t expect them to be super durable.\"]},\"I07810\":{\"reviews\":[\"My little one loves this chair!\",\"I got this bean bag chair for my son, and he absolutely loves it! Perfect for reading or watching cartoons. It’s very lightweight and easy to move around. So adorable!\",\"This Spongebob chair is the cutest! My daughter drags it everywhere in the house. It's sturdy enough for playtime too. I love how easy it is to wipe clean after messy snacks or drinks. Highly recommend!\",\"Perfect for my toddler! He loves Spongebob and actually sits in it to watch his shows. It’s lightweight, but durable for daily use. I think this is a big win for him!\",\"Unfortunately, it’s smaller than I expected. I thought it would be more suitable for a range of ages. However, my son seems to enjoy it for now, even though he might outgrow it soon. Overall still a good buy.\"]},\"I20592\":{\"reviews\":[\"Looks great in my living room!\",\"I love this cabinet! It holds my wine perfectly, and I store books on the top shelf. The gray finish is chic and complements my decor well. A perfect addition!\",\"I was looking for a stylish bar cabinet, and this one ticked all the boxes. It has a simple design and enough space for my wine and glassware. The mesh doors give it a modern touch. I’m really pleased with my purchase!\",\"This piece is perfect! It doubles as a bookshelf and a bar cabinet, which saves space in my apartment. It’s solid, well-made, and just looks great in my living room. I’ve received compliments from friends and family. Love it!\",\"While I like the appearance of this cabinet, it was a bit difficult to put together. A couple of pieces didn’t align perfectly, which made it frustrating. It looks stunning, but the assembly could use some work.\"]},\"I46344\":{\"reviews\":[\"Love this mask! Cute design!\",\"These face masks are adorable! I got them as a gift for my kids’ bus drivers and they loved it! The quality is great and they fit comfortably. Would buy again!\",\"I bought these masks to show appreciation to our bus drivers. They’re breathable and fit well. The design is cute, and the price is reasonable. Highly recommend for any bus driver gift!\",\"The masks are really nice. They arrived quickly and the design is perfect for buses! The filters add an extra layer of protection, which is great. Overall, satisfied with my purchase.\",\"One of the masks fit too tight for my husband. The prints were cute, but I might choose a different style next time for better comfort. Otherwise, they look great!\"]},\"I20950\":{\"reviews\":[\"Fantastic shaker kit for home use!\",\"I got this shaker set to try my hand at mixology, and it works perfectly! The jigger measurements are precise, and I love that it comes with everything I need. It's easy to clean too!\",\"This cocktail shaker set is awesome! The stainless steel looks sleek and professional. I've made several drinks with it, and it hasn’t leaked once. The muddler is a great bonus too!\",\"I really enjoy making cocktails now! This set is easy to use and looks great on my bar top. The built-in strainer works well, and the jigger is super helpful. A must-have for anyone wanting to up their drink game!\",\"My only complaint is that it’s a bit larger than I expected, but once I got used to it, it's fantastic! I use it regularly for parties and get-togethers. Highly recommend this for both beginners and pros!\"]},\"I25040\":{\"reviews\":[\"Super comfy chair!\",\"I love this gaming chair! It’s so easy to adjust and the footrest is a dream during long gaming sessions. Well worth the investment!\",\"This chair has really helped improve my gaming experience. It’s comfortable and the lumbar support is excellent. I can’t believe the difference it made! Make sure to adjust it properly for maximum comfort!\",\"I've been gaming for hours now and feel great! This chair is both stylish and supportive. The material feels nice and it’s surprisingly easy to clean. Would definitely recommend for any gamers out there!\",\"The only downside for me is the weight of it. It's a bit heavy if I want to move it around. Overall, I'm satisfied with my purchase, but a lighter option would have been better.\"]},\"I11803\":{\"reviews\":[\"So beautiful! Perfect keepsake!\",\"I bought this candle holder for my parents' anniversary, and it was perfect! Looks expensive and elegant on the table. Love it!\",\"This candle holder is so unique and perfect for celebrating special occasions. The attention to detail is impressive. I'm considering getting more for our family gatherings—they make lovely focal points!\",\"I really liked how elegant it looks on my dining table. It’s a wonderful piece for our family celebrations, especially during anniversaries. Just be sure to keep it clean so the gold shines!\",\"Disappointed with the size. I thought it would fit a larger candle. While it’s lovely, it could have been more versatile. Still pretty for decoration but may not replace my usual candle holders.\"]},\"I45700\":{\"reviews\":[\"Good vacuum bags!\",\"These bags are perfect for my Electrolux vacuum! They catch all the dirt and make it easy to dispose of. Great value for the price!\",\"I’ve been using these replacement bags for a month now and they work great! They fit perfectly in my vacuum and hold quite a bit of dirt before needing to be changed. Highly recommend!\",\"Was recommended to me by a friend, and I must say they lived up to the hype! They trap dust really well and easy to dispose. The quality feels tougher than other brands I’ve used. Very satisfied with my purchase!\",\"Honestly, I wasn’t impressed. They work, but I expected better filtration— I noticed some dust escaping when I had to empty it. Might look for a different brand next time.\"]},\"I28512\":{\"reviews\":[\"This snuffer is such a neat tool!\",\"Loved using this to put out my candles! It’s safer than blowing them out and looks classy on my shelf. Great purchase!\",\"I’ve used other snuffers before, but this one is by far the best! The handle is long enough to keep my hands safe from the flame. It snuffs out candles quickly and neatly without mess. A must-have!\",\"This product is excellent! It’s not only stylish but also does the job really well. No more soot or unwanted smoke in my home. It’s high quality and feels sturdy. Definitely recommend to fellow candle lovers!\",\"I was a bit underwhelmed. It works fine, but I expected it to be heavier. It feels a little flimsy when I use it for larger candles. It does extinguish well, just not the best quality for a snuffer.\"]},\"I42747\":{\"reviews\":[\"Perfect for parties!\",\"This dinnerware set is stunning! The rose gold is the perfect touch for any special gathering. Love it!\",\"I used these for my daughter’s birthday party and they looked fabulous! Durable and elegant. I especially loved the design and the plates didn’t buckle with food. Would purchase again!\",\"These plates were a hit at my wedding! They held up nicely and looked gorgeous. Everyone complimented them, and I loved that they were disposable too! An effortless cleanup after the big event!\",\"I was a little disappointed with the quantity. They advertised as enough for 25, but I didn’t have enough for all my guests. Still, they were pretty and held up well during the party, just needed to plan better.\"]},\"I04631\":{\"reviews\":[\"This dehydrator is awesome!\",\"So impressed with this dehydrator! I’ve dried fruits and jerky, and everything has turned out perfect!\",\"The capacity is great for my kitchen, and I love that it’s digital! I’ve used it a bunch since I bought it, and cleanup is easy with the trays being dishwasher safe. It’s perfect for my healthy snacking!\",\"This thing is a game changer! I’m making my own snacks now and love how versatile it is. The recipes included were a nice touch. My only wish is that it came with bigger trays for larger batches.\",\"A bit complicated to figure out at first, but once you get the hang of it, it’s a great appliance. Ideal for anyone looking to make homemade snacks. Just remember to keep an eye on the drying time!\"]},\"I16096\":{\"reviews\":[\"Great tool for baking!\",\"This pancake dispenser is a lifesaver! Helps me make perfect pancakes every time!\",\"I love how precise I can be with this! Ideal for pancake art, easy to control the flow, and cleanup is manageable too. It even looks cute sitting on the countertop!\",\"This is such a useful tool! It has multiple nozzle sizes, and I can make everything from pancakes to cupcakes uniform in size. Definitely beats spooning batter every time. Handy for any baking enthusiast!\",\"However, it wasn’t as easy to use as I expected. The grip is nice but it spills a little if I overfill it. Other than that, it serves its purpose—for the occasional baker, this might work better!\"]},\"I17155\":{\"reviews\":[\"Great chair cover!\",\"I love this bean bag cover! It's perfect for storing my kids' toys and looks great in the living room!\",\"I bought this for my daughter’s stuffed animals and it fits all of them! It’s cute, and it’s nice to have less clutter in the house. Easy to move too.\",\"The color is vibrant and the material is solid, looks good in any room. It’s great as a chair or just extra storage. I see these covers as a great alternative to a regular bin!\",\"On the downside, I was looking for something more structured. It’s more of a bag than I anticipated. Still, my kids love it and it does the job, so I’m satisfied.\"]},\"I04307\":{\"reviews\":[\"Stylish and functional!\",\"This cheese grater is beautiful and works well! Perfect for gatherings!\",\"I’ve never been so impressed by a grater! The design is artistic, and it grates cheese like a dream. I love the oak container you can use to serve as well. Great conversation starter!\",\"Fantastic tool for entertaining! I use it for cheeses and veggies and it’s easy to clean! Looks great on the counter and serves its purpose well. I might grab one as a gift for my sister too!\",\"One issue I faced is that the grater doesn’t hold very much at a time. I have to grate in small batches, which can be inconvenient during larger meals. Still functional and looks nice overall!\"]},\"I00817\":{\"reviews\":[\"Adorable tin!\",\"This Smokey Bear tin is perfect for my kids' summer camp supplies!\",\"It’s such a cute design! I got this for storing snacks for picnics, and it’s super convenient! My kids love it too, great for little treasures.\",\"The quality is impressive; it’s sturdy and the embossed look adds up a fun touch. We use it for different storage purposes around the house. Will consider buying more for gifts!\",\"However, I was a bit disappointed it was smaller than I imagined. It fits small items well but I wouldn’t say it’s super versatile for larger storage needs. Still, it’s a great collector's item!\"]},\"I12789\":{\"reviews\":[\"Very practical!\",\"These rod stops helped me organize my closet beautifully!\",\"I’m satisfied with these stops! They secure my hangers from sliding off my clothing rod, and installation was a breeze. Worth the purchase!\",\"These little accessories make such a difference in my closet. They keep everything from falling off the ends, which has been a huge issue before. Simple yet effective!\",\"One downside, they could be a bit snugger on the rod. Some of them don’t fit tightly, so I worry about my hangers slipping off sometimes. For the price, not a significant issue though!\"]},\"I18502\":{\"reviews\":[\"Easy to install! Love this caddy!\",\"This shower basket is perfect for my bathroom—really useful and doesn’t rust!\",\"I’ve switched to this caddy, and I am loving it! It holds all my shower essentials and it’s easy to clean! Great product overall!\",\"The suction cups are surprisingly strong! I've had it in my shower for weeks, and it hasn't moved. The included hooks are super handy for extra items like razors, highly recommend!\",\"Only downside is it took me a bit to figure out the right positioning for the caddy to avoid slipping. Overall, it’s been a great addition to my shower routine.\"]},\"I29958\":{\"reviews\":[\"Great for produce!\",\"I love these reusable bags! They are a must-have for grocery shopping. Perfect sizes!\",\"These produce bags are fantastic! They help me reduce plastic waste, and they breathe well. Sturdy and easy to clean after use. I bought them for my fruits and veggies!\",\"The different bag sizes included are super useful. I appreciate that they show tare weights too! Nice touch. I’ve been using them a lot for shopping and storage. Great purchase!\",\"Only downside is that the drawstring quality could be better. A few of them got stuck after several washes. Overall, good value though!\"]},\"I08705\":{\"reviews\":[\"Sturdy and nice bags!\",\"These bags are great for baking! The transparent window is so helpful!\",\"These bread bags are perfect for my bakery business! They’re easy to fill and allow customers to see the goodies inside. Good quality for the price!\",\"I really liked how well these bags hold up for cookies and bread! They contain moisture well and are perfect for gifts or storage. I plan to buy more for upcoming events!\",\"Only downside is the size, I wish they were a bit larger for bigger loaves. Still, they work well for everything I throw at them!\"]},\"I20576\":{\"reviews\":[\"Great for decorating!\",\"These pastry bags are fantastic for all baking needs!\",\"I was really pleased with this pack! They are durable and easy to fill for icing work. They hold up well even for thicker batters! Would recommend for any baker!\",\"These bags are a dream come true for my baking projects! They are strong and don’t rip easily. Having 200 makes me feel prepared for all my baking sessions.\",\"One minor issue was the size; some of them are a bit smaller than I expected for larger decorations, but for the price, I can’t complain much.\"]},\"I43454\":{\"reviews\":[\"Nice thermometer! Works well!\",\"This thermometer is easy to read and gives accurate results!\",\"I really appreciate the large dial on this thermometer—makes it easy to check temps at a glance. Durable and seems to be holding up well in my kitchen. Great value!\",\"I find this thermometer very handy! I hang it in my oven, and it’s been very accurate during my baking. The stainless steel feels strong and sturdy. It hasn’t rusted either, so that’s a plus!\",\"The only issue I had was that it doesn’t calibrate easily. I had to tinker around for a bit to ensure it was accurate. Still, once set properly, it works great!\"]},\"I08367\":{\"reviews\":[\"Looks durable and easy to use!\",\"I’ve used this canner a few times now, and it works perfectly!\",\"This water bath canner has been amazing for my canning projects! It’s well-designed and the rack inside is sturdy. Absolutely love it! Perfect for my summer peach preserves!\",\"Great investment for anyone interested in home canning. The enamel is holding up well, and it distributes heat evenly. I feel secure with my canning after using this product!\",\"One downside was it was a bit heavier than I anticipated. It can be cumbersome when full, but it’s manageable. I'd recommend it regardless for canning enthusiasts!\"]},\"I10164\":{\"reviews\":[\"Heavy-duty and stylish!\",\"This egg holder is perfect for my kitchen! Looks cute too!\",\"This cast iron egg holder is durable and a nice touch to my countertop. It keeps my eggs organized and showcased beautifully.\",\"So glad I got this! It holds my eggs securely and adds a vintage feel to my kitchen. I love that it can double as decor!\",\"Disappointed with the size—it’s slightly smaller than I thought. It looks great, but I just need a bit more space. Still functional, but I’d recommend checking dimensions first!\"]},\"I14523\":{\"reviews\":[\"I love this cheese shaver!\",\"This shaver is great for adding a touch of gourmet to my dishes!\",\"The 18/8 stainless steel construction feels robust. It shaves cheese evenly and is very easy to clean. Converts simple dishes into works of art! Would definitely recommend.\",\"I’ve been using this shaver regularly, and I love how easy it is to use. Perfect for garnishing salads or pasta. Worth the investment for any cheese lover!\",\"I just wish the handle was slightly larger for better grip! Besides that, it does an amazing job—such a great tool to have in any kitchen!\"]},\"I20499\":{\"reviews\":[\"Amazing scent! Love it!\",\"This candle is fantastic! The scent really fills the room!\",\"I lit this candle during dinner, and it set such a relaxing atmosphere. The fragrance is delightful and not overpowering, perfect for unwinding!\",\"The quality is great— burns evenly and lasts a long time. It’s beautifully packaged, making it a wonderful gift option too. Will repurchase for sure!\",\"The only downside is that it took a while to get here, but it was worth the wait. Highly recommend this brand and scent!\"]},\"I05744\":{\"reviews\":[\"Great spice storage!\",\"These spice racks are lifesavers! They fit perfectly on my refrigerator!\",\"I love how these magnetic racks keep my spices organized and off the counter! They hold up nicely and look good too. Just wish they could hold more jars. Great buy!\",\"Installation was a breeze, and they hold on tight! I have them on the side of my fridge and it's super convenient for cooking. Really impressed with the design!\",\"One drawback is that heavier jars can tip them over; they work better with lighter jars. Still, they help save space and are stylish!\"]},\"I02275\":{\"reviews\":[\"Great ladle for soups!\",\"This ladle is perfect!\",\"Love the offset handle! It really helps in serving soups without straining my wrist. Cleaner than regular ladles and safe for non-stick cookware. Good grip!\",\"This ladle has made soup serving so much easier! The length is ideal, and I like that it’s durable. It’s become my go-to tool in the kitchen!\",\"One downside I've noticed is that it's a little heavy for delicate hands. Other than that, it’s great!\"]},\"I45457\":{\"reviews\":[\"Perfect frying pans!\",\"Amazing non-stick quality!\",\"These frying pans are fantastic for everyday use! They heat evenly and clean up with a breeze! Great deal for the price too!\",\"Absolutely love the removable silicone grip! It makes cooking so comfortable. I've used these pans for various meals, and they hold up really well even for more intense cooking. Will definitely buy again!\",\"My only complaint is that they could be a bit deeper— some items spill over. Overall great quality though! Would recommend to others!\"]}}",
+  "usage": {
+   "completion_tokens": 5827,
+   "prompt_tokens": 8882,
+   "total_tokens": 14709,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": 0,
+    "audio_tokens": 0,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": 0,
+    "text_tokens": null
+   },
+   "prompt_tokens_details": {
+    "audio_tokens": 0,
+    "cache_write_tokens": null,
+    "cached_tokens": 0,
+    "image_tokens": null,
+    "text_tokens": null
+   }
+  }
+ },
+ "error": null,
+ "response_time": "2026-12-01T22:08:10+00:00"
+}

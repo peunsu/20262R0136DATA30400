@@ -1,0 +1,640 @@
+{
+ "call": 303,
+ "tag": "synth:all:v4",
+ "model": "gpt-4o-mini",
+ "params": {
+  "temperature": 1.0,
+  "seed": 42,
+  "max_completion_tokens": 16000,
+  "response_format": {
+   "type": "json_schema",
+   "json_schema": {
+    "name": "product_reviews",
+    "strict": true,
+    "schema": {
+     "type": "object",
+     "properties": {
+      "I32225": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I26185": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I46479": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I49757": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I09376": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I42534": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I25803": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I14737": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I33740": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I03810": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I04658": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I08216": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I07693": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I34505": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I17766": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I37328": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I08949": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I43122": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I11382": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I33986": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I14092": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I34569": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I18911": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I11038": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I31681": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I38106": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I45013": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I26579": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I36214": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I00196": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I39823": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I43548": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I01623": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I28088": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I03360": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I10527": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      }
+     },
+     "required": [
+      "I32225",
+      "I26185",
+      "I46479",
+      "I49757",
+      "I09376",
+      "I42534",
+      "I25803",
+      "I14737",
+      "I33740",
+      "I03810",
+      "I04658",
+      "I08216",
+      "I07693",
+      "I34505",
+      "I17766",
+      "I37328",
+      "I08949",
+      "I43122",
+      "I11382",
+      "I33986",
+      "I14092",
+      "I34569",
+      "I18911",
+      "I11038",
+      "I31681",
+      "I38106",
+      "I45013",
+      "I26579",
+      "I36214",
+      "I00196",
+      "I39823",
+      "I43548",
+      "I01623",
+      "I28088",
+      "I03360",
+      "I10527"
+     ],
+     "additionalProperties": false
+    }
+   }
+  }
+ },
+ "request_time": "2026-12-01T21:15:16+00:00",
+ "input": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You are helping build a product search engine. For every product in the user message, write five customer reviews that five different buyers could plausibly post on a shopping site after buying and using the product.\n\nHow to write the reviews:\n- Write like ordinary shoppers: first person, casual, sometimes imperfect grammar or small typos.\n- Mix lengths like real reviews: for each product, one short review of 10 to 25 words, three reviews of 35 to 60 words, and one longer review of 70 to 110 words.\n- Vary ratings and viewpoints: most buyers are satisfied, some are mixed, a few are negative.\n- Describe the experience: why they bought it, how they use it, what worked or did not, size, fit, quality, durability, ease of use, value, or how it compared with expectations, whichever fits the product. Real reviews also contain side remarks (delivery, a gift, the old one it replaced, family members using it); include some.\n- Most reviews mention a concrete detail of the product in the buyer's own words; some stay vague. Do not copy marketing text and do not repeat the product title.\n- The five reviews must differ from each other in content and wording.\n- Give every product the same care, from the first to the last.\n\nOutput a JSON object that maps every product id to {\"reviews\": [five review strings]}."
+   },
+   {
+    "role": "user",
+    "content": "Products (36):\n\nid: I32225\ntitle: I·CODE Meteor Routine Helper Sleep Trainer, Kids Alarm Clock, Nursery Noise Machine & Night Light with Nap Timer for Younger Children\nstore: I·CODE\nfeatures: Help children build routine sleep habits. Younger children cannot fully understand time, Meteor Routine Helper Sleep Trainer creates personalized routines, set sleep and wake times and choose soothing music and lights. No more 5 AM morning calls, parents can sleep longer in the morning. Sun, moon, and light colors will teach children when it's time to sleep or wake up. In the morning sun and green light teach the children that it's time to get out of bed! At night, the clock shows the moon and stars when it's time to go to bed. Multicolored lights and warm lights help children feel safe when sleeping in the dark. The light Timer turns off automatically at a certain time. The nap timer function allows you to set a temporary countdown for naps or other activities and add a silent alarm! ...\n\nid: I26185\ntitle: CraftKitchen Stainless Steel Colanders (7 Quart Over the Sink)\nstore: CraftKitchen\nfeatures: 7 Quart Over the Sink Colander is made from perforated stainless steel Soft Grip Handles Colander expands for over the sink use. Dishwasher Safe Limited Lifetime Warranty\ndescription: COLANDER 7 QT\n\nid: I46479\ntitle: Factory Reconditioned KitchenAid RRKHM5MY 5-Speed Ultra Power Hand Mixer - Majestic Yellow (Renewed)\nstore: Amazon Renewed\nfeatures: 5-Speed lightweight hand mixer with powerful yet quiet motor Turbo-powered beaters; electronic mixing sensor; beater-ejector button Well-balanced ergonomic design eases mixing fatigue; stable heel rest Professional Stainless Steel Turbo Beater, Liquid Blender Rod, and Dough Hooks includes Hassle-Free, 6 month Replacement Warranty-If the stand mixer fails within the first 6 months of purchase, KitchenAid will deliver a replacement free of charge.\ndescription: This pre-owned or refurbished product has been professionally inspected and tested to work and look like new. How a product becomes part of Amazon Renewed, your destination for pre-owned, refurbished products: A customer buys a new product and returns it or trades it in for a newer or different model. That product is inspected and tested to work and look like new by Amazon-qualified suppliers. Then, the product is sold as an Amazon Renewed product on Amazon. If not satisfied with the purchase, ...\n\nid: I49757\ntitle: Set of 2 Micromaster Pressure Cooker by Handy Gourmet\nstore: Handy Gourmet\nfeatures: Comes as a set of 2. Unique pressure cooker lets you easily cook meat, rice, chicken, pasta, beans, stews, etc. in the microwave. . Built in adjustable steam control vent seals in flavor. Includes measuring cup and recipes too. 2 1/2 qt. capacity. Plastic. 8\" Diameter. x 5\"H.\ndescription: Set of 2 unique pressure cooker lets you easily cook meat, rice, chicken, pasta, beans, stews, etc. in the microwave. Built in adjustable steam control vent seals in flavor. Includes measuring cup and recipes too. Dishwasher safe. 2 1/2 qt. capacity. Plastic. 8\" Diameter. x 5\"H.\n\nid: I09376\ntitle: Spider Strainer Skimmer Ladle Spoon Stainless Steel for Cooking and Frying, 5.5 Inches\nstore: Yokudo\nfeatures: You will get a kitchen strainer with a diameter of 5.5 inches. spider strainer with handle is heat-resistant and can roll in hot oil. It is an essential cooking tool in the kitchen. High Quality Stainless Steel: The whole skimmer spoon is made of 304 (18 / 8) food grade stainless steel. It is heat-resistant , long-term use will not deform, will not react with food, safe and durable. Wire Strainer: The mesh surface of integrally formed steel wire is not easy to fall apart. The concave net catches food items securely while releasing oil and other residue. Hollow Handle: Hollow handle prevents heat transfer, keeps cool and weighs less than solid handle. Long handle to prevent scald. Hanging Loop: There is a hanging hole at the end of the handle for convenient storage and use, so that your ...\n\nid: I42534\ntitle: KYY Egg Skelter Spiral Design Metal Egg Rack Egg Dispenser Modern Egg Storage Display Holder, 20-24 Eggs (Black)\nstore: KYY\nfeatures: Egg Baskets For Fresh Eggs-You can keep the oldest eggs at the bottom for you to easily pick out. You'll always know what egg needs to be used first Keep Eggs Safey-This egg rack is very stable and can protect the eggs from breaking. Holds Up To 20-24 Eggs - It can hold up to 20-24 eggs, depending on eggs’ size. Egg Holder with Spiral Design-Due to the different size of the egg,maybe the eggs can't roll down. At this moment,I'm so sorry that you have to manually rotate or roll eggs down the ramp to grab the egg. Display and organize your eggs like never before with this freestanding egg dispenser rack\n\nid: I25803\ntitle: 12 Pieces Funny Cookie Moulds for Baking, Cookie Moulds with Sayings Cuss Words, Cookie Cutters Form with Fun and Irreverent Phrases, Cookie Moulds with Wish Words for Kitchen DIY Supplies\nstore: CHENGU\nfeatures: Rich in quantity: the package comes with 12 pieces of funny cookie moulds available in different styles, enough quantity and rich styles to meet your need to make different kinds of small cookies or chocolates Various Sizes: our cookie moulds with sayings are available in different sizes, such as thick size: about 2.6 x 2 x 0.4 inch, thin size: about 2.6 x 2 x 0.3 inch, stylish style size: about 2.6 x 2 x 0.4 inch, different sizes to meet your production of different kinds or sizes of chocolate, making your food more interesting Easy to Operate: biscuit cutter form with fun and phrases, just press on your kneaded dough to get the shape you want, and easy to release, just wash it with water and dry it after use, easy and convenient to add fun to your cookie making Reliable and safe ...\ndescription: Features: Baking or party supplies: Funny word funny cookie moulds are suitable for making cookies or pancake molds, using cookie molds to press out cookies can decorate your food, make food look more delicious, make picky eaters more interested in food, make children develop healthy eating habits. Enjoy DIY pleasure: These kitchen cookie cutters are smooth on the surface, not sticky, easy to release and demold. You can use these moulds to make various desserts with your family and friends, ...\n\nid: I14737\ntitle: OstepDecor Custom Vinyl Frosted Desk Protector - 36\" x 18\" Rectangular Plastic Table Cover Desk Pad Mat for Office & Computer Desk\nstore: OstepDecor\nfeatures: ✔️PRACTICAL: Protect your table, desk, tablecloth and furniture tops against scratches, scuffs, stains, spillage etc. Great for dining table, wooden table, glass, marble, stainless steel top, office desk, writing desktops, coffee & end table, TV bench, dresser and chest table, night stand, countertop, hard floor etc. ✔️DIFFERENT THICKNESS: We offer two thickness, 1.5mm and 2mm. The 1.5mm thick clear table cover is heavy duty and won't move around. The 2.0mm thick clear table cloth cover is recommended for kitchen and dining room table which has better heat resistant, maximum to 176°F/80°C. The CLEAR one is the best choice for textured table tops or on top of a tablecloth. For glass, marble or other smooth finishes, please use a frosted one to prevent air bubbles. ✔️CUT TO FIT - We reserve ...\n\nid: I33740\ntitle: Crazy Bros Tees Weddings-Crazy Bros 11OZ Coffee Mug-Perfect Gift for Brides, 1 Count (Pack of 1), White\nstore: Crazy Bros Tees\nfeatures: Start Your Wedding Day off Right with the Perfect Coffee Mug: Our adorable I’M GETTING MEOWIED coffee mug will help you start your wedding day off on the right foot. It also works for your afternoon tea, evening Champagne, or anything else along the way. Use this charming mug for a bachelorette party, bridal gift, engagement party, gift for a recently-engaged friend, or a wedding souvenir for yourself or a special friend. Lasting Quality: High-quality, smooth ceramic stoneware resists scratches and lasts a long time. The custom imprint is permanent and won’t lose its luster or fade. Your stoneware ceramic mug can be used with either hand since the I’M GETTING MEOWIED design is printed on two sides. Good for Any Occasion; with an 11-ounce capacity, these mugs hold plenty of liquid and make ...\n\nid: I03810\ntitle: Decopolitan Twist Knob Curtain Rod, 12 to 20 Inches, Antique Silver(Count of 2)\nstore: Decopolitan\nfeatures: Durable 1 inch diameter steel rod Telescoping rods are adjustable from 12 to 20 inches for a custom fit All mounting hardware included. Steel brackets for support\ndescription: Windows are the focal point of most rooms in your home and provide the perfect opportunity to reflect your style. Decopolitan drapery hardware will complement a variety of curtains, combining rich finishes and fashionable designs with functionality.\n\nid: I04658\ntitle: aooyaoo (12oz/370ml) Warmer Milk Pot Suitable For a Gas Cooker and an Induction Cooker 18/10 Stainless Steel Mimi Size\nstore: aooyaoo\nfeatures: Material:Stainless steel Size:3.8x2.9inch Handle:4 inch Capacity:12oz/370ml Features: made of high quality stainless steel, thickened at the bottom of the pot,Increased the durability of the product. Function: It can be used in electromagnetic oven or gas cooker.Warm reminder: This pot has a contact area of about （3 inches） so if using on an induction cooking surface make sure your cook top will accept this small pot. Uses: can be used to heat coffee and milk, due to the size is small, each heating capacity is only suitable for 1-2 people to enjoy.\ndescription: Turkish coffee in this stainless steel decanters (known as Ibrik in Turkish.) Ibrik's features include bell-shaped pot and contoured ABS handle. These Turkish style coffee pot are also ideal as cappuccino and milk frothing jugs. They can also be used for melting butter, warming milk, and making sauces. This milk pot is a little small.Determine it is suitable for your induction furnace before ordering.\n\nid: I08216\ntitle: MOGI'S Premium Velvet Hangers - 50 Pack - Ivory - Gold Hooks - Non-Slip, with Bonus Accessory Bar- Great for Suits, Pants, Dresses (Ivory)\nstore: MOGI'S\nfeatures: ✔【Full Adult Standard Size】- (LxWxH): 17.5\"x0.2\"x9\" inches. Made of Top Quality ABS Plastic, Eco-friendly Ivory Nylon Flocked, Luxury Gold Hook. PREMIUM VALUE PACK of 50 pcs. ✔【Double maximize closet space】 - Designed velvet hangers Increases Closet space by as much as 50 percent.The slim and sleek design works for your closet efficiently, maximizing space and adding class, helping you organize your wardrobe in the most space efficient manner ✔【Super Strong】- Mogi's velvet hangers with 2018 NEWLY improved quality made of premium grade plastic. Rest assure that it will steadily hold even the heaviest clothes in your closet, can hold large capacity from 5kg to 8kg(11lbs to 18lbs).It is stronger and much lighter than wooden suit hangers but sturdy to hold heavy coats without getting bent ...\ndescription: MOGI’S brings you Luxurious Design High Quality Heavy Duty Non-Slip Velvet Hangers at an Affordable Price! Supreme Quality Combined Thicker and Stronger than Standard Velvet Hangers. These Velvet Hangers - 50 Pack - Ivory - GOLD HOOKS - Non-Slip, with Bonus Accessory Bar help you saving more than half the closet space compared to wood or plastic.They have can hold suits and outerwear securely with its heavy duty strength. Key Features: * These hangers measure 17.5\"x0.2\"x9\" inches and come in ...\n\nid: I07693\ntitle: asobu Insulated Pour Over Coffee Maker (32 oz.) Double-Wall Vacuum, Stainless-Steel Filter and Take on the Go Carafe (Smoke)\nstore: asobu\nfeatures: Premier Pour Over Craftsmanship - This 32-oz. coffee carafe pour over dripper is made with heat-resistant borosilicate glass and features an ergonomic, easy-carry design that makes it ideal for single cup use, hosting parties, or all-day enjoyment. Hot and Fresh Coffee Up to 12 Hours - A double-walled, vacuum-insulated design helps our coffee carafe retain drink temperatures for 12 hours to ensure a bold, fresh-brewed taste from the moment you make it until the last drop Stainless-Steel Micro Mesh Filter - Each pour-over coffee dripper features a reusable micro mesh filter that blocks debris, coffee grounds, and impurities from impacting taste, which means no more expensive paper filters. Ecofriendly, Reusable, BPA Free - Crafted with food-grade materials, our pour-over coffee maker is ...\n\nid: I34505\ntitle: Hastings Collective Thermal Coffee Carafe 50 Oz - Large Stainless Steel Insulated Carafe - 1.5 Liter Double Walled Vacuum Thermos Coffee and Beverage Dispenser with Tea Infuser and Strainer (Black)\nstore: HASTINGS COLLECTIVE\nfeatures: THE BETTER CARAFE for a better beverage. From aroma to taste our 50 oz thermal carafe for coffee keeps any drink hot or cold for hours to preserve that just brewed freshness from start to finish SUPERIOR STEEPING is a cinch with the right thermos for tea and coffee. More than just an insulated coffee carafe but a thermal tea carafe thermos too! Includes a strainer and filter for a leaf or grind free cup - always VACUUM INSULATED carafe for coffee, juice or water. Also makes great cold brews. Designed for maximum temperature retention. Perfect coffee thermos carafe for: home, office or travel use EURO-SLEEK DESIGN, stunning function. Our thermal coffee carafe features a double wall, single spout opening, a push button top and comfortable coffee thermal dispenser handle for easy pouring! ...\n\nid: I17766\ntitle: Hampton Forge Lexington 10-Piece Hostess Accessory Set\nstore: Hampton Forge\nfeatures: Ladle, pie server, slotted spoon, 2 serving spoons, Lasagna server, butter spreader, berry spoon, serving fork, sugar spoon Crafted from 18/0 stainless steel Teardrop handles and mirror finish Dishwasher safe using a non-lemon or non-acidic dishwashing detergent\ndescription: Hampton Forge 10-piece Lexington Hostess and Accessory Set is truly hostess' best friend, This serving set has everything you need to throw the perfect dinner party. Crafted from 18/0 stainless steel.\n\nid: I37328\ntitle: CircuitOffice 1 Piece Tumbled Black Obsidian Stone Gemstone Crystal Healing Rock Wiccan Supplies\nstore: CircuitOffice\nfeatures: 1-1.5 inches long approximately Black Obsidian raises your self esteem and respect. Black Obsidian can help with destructive mental wants like hording, over eating and sexual addiction. Black Obsidian can increase your testosterone or estrogen levels when used to unblock your Root Chakra. Black Obsidian raises your libido. This listing is for one singular piece of Tumbled Black Obsidian Please allow for slight size and shape variations as this is a natural product\ndescription: Black Obsidian allow you to stand up for yourself increasing your self esteem and respect. This is helpful to the timid and repressed. Black Obsidian on the other hand should not be carried or worn by those who are stuck on themselves or there ego is out of control. Black Obsidian will only intensify this and makes them more arrogant. Use Black Obsidian for meditation or on the Root or Base Chakra. Black Obsidian is good for opening up The Energy Flow in your sexual organs, This is one of the ...\n\nid: I08949\ntitle: GreenLife Soft Grip Ceramic Non-Stick 3qt Covered Saucepan, Burgundy\nstore: GreenPan\nfeatures: Thermolon healthy ceramic non-stick coating manufactured without PFAS and PFOA Aluminum reinforced body without lead and cadmium Stay-cool Bakelite handle with soft-touch and oven safe up to 350°F Dishwasher safe\ndescription: The GreenLife Soft Grip in one word? Handy! These lightweight pans have a solid base which offers good heat distribution and guarantees stability. The ergonomic Bakelite handles feel soft to the touch and stay cool, no matter what. In addition, the Thermolon ceramic non-stick coating makes cooking easy and the ceramic aluminum body makes cleaning a breeze. Roasting, braising, making sauces: Soft Grip in stylish black and cream is your ideal handy helper in the kitchen!\n\nid: I43122\ntitle: Flash Furniture Ralph Premium Steel Folding Chair with Left Handed Tablet Arm\nstore: Flash Furniture\nfeatures: Furnish your learning space without breaking your budget with this steel folding chair with tablet arm. A great alternative to standard desks, this chair can be easily moved for group work and can be used in classrooms with a big or small footprint. Left handed folding tablet arm with high pressure laminate gray surface with black edge band 18 gauge steel frame holds up to 500lbs. weight capacity, 22mm x 1.2mm Round Steel Pipe Frame Contemporary folding tablet arm chair PRODUCT MEASUREMENTS: Overall Size: 18.5\"W x 19.75\"D x 30\"H; Seat Size: 15.75\"W x 15.75\"D x 17.5\"H; Back Size: 18\"W x 14.25\"H; No Assembly Required\ndescription: If you need seating that is geared toward learning but may not want it to be a permanent fixture, this beige folding chair with left-handed folding tablet arm is an ideal solution. Many night schools, training facilities, book clubs and other groups use tablet arm chairs as an affordable and compact solution when seeking out chairs and desks. A tablet arm chair can also be a great addition in the home as a dedicated space for studying and schoolwork. Boasting riveted steel components, double ...\n\nid: I11382\ntitle: Nuptio Candle Holders for Pillar Candles - Geometric Candleholders Gold Flower Vase with Hurricane Cylinder Glass Dual Uses for Wedding Birthday Party Table Living Room Centerpieces\nstore: NUPTIO\nfeatures: MULTIPURPOSE USE: As candle holders, it fits for pillar candle or Led flameless pillar candle. As unique design vases perfects for bouquet fresh or fake flower arrangements, branch roses, orchids. Perfect for wedding decor, party decoration, event centerpieces, dinning table centerpieces, living room décor, coffee bar table decoreation, etc. ELEGANT DESIGN: The modern on-trend geometric shape add more elegance to your home. Easy to fit into other home decor and Christmas decor. Perfect for decorating bathroom, as the centerpiece on a table or to add a romantic touch to an indoor area. IDEAL GIFT: Perfect for spreading holiday spirit. They are great for using at New Year, Thanksgiving day, Mother's Day, Halloween, birthday, anniversary or to present your gifts for hostesses, family, ...\n\nid: I33986\ntitle: DoMatcha - Ceremonial Bowl, Traditional Ceramic Japanese Matcha Green Tea Chawan, Red Soul\nstore: DoMatcha\nfeatures: HISTORIC RITUAL: The Ceremonial Bowl is a traditional piece perfect for re-creating tea ceremonies at home. EXCEPTIONALLY CRAFTED: With a solid yet comfortable grip that blends beauty and function; Made for whisking and drinking, our Ceremonial Bowl measures 4.75\" wide and 3\" deep. AN ARTIST'S TOOLS: Pair with our chasen whisk and chashaku scoop to treat yourself, friends, and others to the art of preparing matcha as it has been for centuries. JAPANESE ORIGIN: Designed according to tradition, our tools heighten your matcha experience while ensuring accurate proportions every time. THE WAY OF MATCHA: We celebrate health and the simple beauty of life through centuries-old traditions to cultivate exquisite teas.\n\nid: I14092\ntitle: DEI Hedgehog Salt and Pepper Set\nstore: Design Engineering\nfeatures: Quality guaranteed Elegant displayers High quality\ndescription: Hedgehog Salt and Pepper Set Add a touch of whimsy to your holiday tabletop decor! Ceramic shaker set features embossed hedgehog design. Set of 2. Packed in an acetate box.\n\nid: I34569\ntitle: SEISSO Pasta Maker, Manual Hand Crank Pasta Machine, Washable Stainless Steel Noodle Maker with 7 Adjustable Thickness Settings, Separate Type Rollers and Cutter for Homemade Spaghetti, Linguine\nstore: SEISSO\nfeatures: Food Grade 430 Stainless Steel Material - This pasta maker machine is made of high quality 430 stainless steel, food graded durable construction for traditional lasagna, fettuccine Homemade Hand Crank Pasta Maker - This pasta maker machine is designed to simplify the process of making pasta, letting you enjoy fresh Spaghetti, lasagna, fettuccine and more at home easily 7 Adjustable Thickness Settings - You can roll sheets of dough from 7 thicknesses (0. 5 to 2.5 millimeter) for consistent texture, cook time, and taste at a short time, easier pasta maker. SEISSO 430 pasta maker is washable Separate Type Design of Pasta Dough Cutter - This pasta cutter has 2 blades, you can make 2 different size noodle－2 millimeter or 4 millimeter (0.07 in or 0.15 in) Easy to Clean - Includes pasta machine, ...\n\nid: I18911\ntitle: Estefanlo Pack Electric Gravity Pepper Grinder Salt Mill Automatic Pepper Mill Grinder Adjustable Coarseness Battery Operated Stainless Steel Pepper Mill with Light (Batteries Not Included)\nstore: Estefanlo\nfeatures: Electric Salt and Pepper Grinder Set：Will come with 2 mill grinders and one brush. This electric pepper salt grinder uses gravity sensing, on the premise that the switch is turned on. The pepper grinder is designed according to human hand feeling, easy to grip, and with stunning blue lights on the grinding head, you can grasp the amount of grind easily. Battery Operated Stainless Steel Pepper Mill Grinder：This electric salt and pepper grinder needs to install 4 AAA batteries to work. But Batteries Not Included. There is a convenient switch button on the pepper grinder, it can prevent the grinder from being automatically turned on by gravity induction, so as to avoid wasting spices. Adjustable Coarseness：Multiple grinding levels will meet your various choices. You can choose the coarseness ...\n\nid: I11038\ntitle: LEGO Kids' 9009532 DC Universe Super Heroes Batman and Superman Minifigure Alarm Clocks 2 Pack\nstore: LEGO\nfeatures: Pack of 2 alarm clocks Safety: conforms with relevant EU and US safety standards Japanese-quartz Movement Case Diameter: Mm Water Resistant To Feet\ndescription: LEGO Watches The name “LEGO” is an abbreviation of the Danish words “leg godt,” meaning “play well.” It’s our name and our ideal. The LEGO Group was founded in 1932 by Ole Kirk Christiansen. The company has passed from father to son and remains a family-owned business even today, owned by Kjeld Kirk Kristiansen, a grandchild of the founder. It has come a long way over the past decades—from a small carpenter’s workshop to a modern, global enterprise. The LEGO Group is a privately held company ...\n\nid: I31681\ntitle: Floor Chair Folding Gaming Sofa with Adjustable Backrest Padded Lazy Recliner Lounger Sleeper Bed Couch Comfortable Back Support for Reading Games Meditation (Gray)\nstore: DELOBOLL\nfeatures: 【LUXURIOUS MATERIAL】 Designed with high quality Flannel fabric and stuffed with high-density sponge to give a comfortable seat on any floor. Ultra durable & soft, offers comfort and support for floor seating. 【ADJUSTABLE BACKREST】 Easily adjust the chair into 5 different positions allowing you to lay the chair flat to take a nap, lounge to watch your favorite movie or use at 90 degrees to play board games. 【SUPER DURABILITY】 Top-quality steel frame for long-term use, the backrest is very stable and can support body weight of up to 100 kg (16 st / 220 lb). Designed with Anti-piling & Anti-crocking fabric. 【UNIVERSAL USE】 Can be easily adjusted to fixed your favorite position. Allows you to reading, relaxing, meditate comfortably on the floor or play board games with your family! Great for ...\n\nid: I38106\ntitle: Joseph Joseph Elevate Spaghetti Server, Green\nstore: Joseph Joseph\nfeatures: Spaghetti Server by Joseph Joseph Features an innovative weighted handle; prevents utensil's head from touching worktop surfaces Head is heat resistant up to 240˚C / 480˚F Ideal for use with non-stick cookware; ergonomic soft grip handle Dishwasher safe\ndescription: The Elevate Spaghetti Server utilizes an innovative weighted handle to prevent the utensil's head from touching worktop surfaces. This maximizes hygiene whilst minimizing mess and eliminates the need for a spoon rest. The tool head is heat resistant up to 240˚C / 480˚F and is ideal for use with non-stick cookware. Ergonomic soft grip handle. The Elevate Spaghetti Server is dishwasher safe. By Joseph Joseph, masters of form and function.\n\nid: I45013\ntitle: Rome 2520 Numbers Sundial, Cast Iron with Verdigris Finish, 10-Inch Diameter\nstore: Rome\nfeatures: Beautiful decorative sundial for garden Made from cast iron with verdigris finish Mottoe reads, \"Time Flies\" 10\" diameter sundial Sundial Pedestals Sold Separately Designed For All Rome Pedestal Bases Original Design by Rome Industries Crafters Of Sundials Since 1964\ndescription: A bold gnomon and Arabic numerals contribute to 1950's modernist flair. Could the inscription \"Time Flies\" be any more truthful? 10\" diameter. Made from cast iron using the ancient practice of sand mold casting. Features a verdigris finish. Designed and made by Rome Industries.\n\nid: I26579\ntitle: Homaisson 10 Pieces Pour Spout Cover, Homaisson Universal Dust Caps for Pourers Translucent Plastic Dust Cover for Bottle Caps-1.77×2.95inch\nstore: Homaisson\nfeatures: Sturdy material: - Our pour spout cover is made of high-quality PVC with an upgraded process, resistant to water and alcohol, free of abnormal odors, and reliable to be used as a dust cap for a liquor bottle. Practical Liquor Bottle Dust Cap - The liquor pourer cover comes with a thread design inside which will ensure a good sealing between the cover and the bottle spout, effectively blocking dust, dirt, or contaminants from entering your liquor bottle and keeping your wine clean and hygienic. Sufficient Quantity of 10Pieces - The package includes 10pcs liquor spout dust covers, which will be sufficient enough to fill your demand and meet your daily use and replacement. Wide Range of Applications - The simple pour spout covers are suitable for various occasions, including home, kitchen, ...\n\nid: I36214\ntitle: Deni 10800 Vertical Rotisserie Oven\nstore: Deni\nfeatures: Makes food crispy on the outside and juicy inside Slide out base allows easy food preparation away from heat source Cool Touch handles and knob Non-stick interior is easy to clean Digital timer with auto shut-off and electronic LCD display\ndescription: Deni s Vertical Rotisserie is perfect for healthy cooking indoors. The rotisserie heats up fast cooks quickly and most important clean up is a breeze. The rotisserie seals in juices and drains unhealthy fat from food as it cooks. Cook roasts chicken turkey fish or kebabs. The rotisserie has a center heater so everything you cook will have a crispy outside with a juicy interior. The rotisserie is energy efficient and quiet. Cooks food faster than a conventional oven but uses almost half the ...\n\nid: I00196\ntitle: PARACITY Pour Over Kettle Gooseneck Spout Coffee Tea Pot 12OZ Hanging Ear Hand Blunt Long Narrow Drip Cup for Coffee Maker Carafe, Camping Coffee Pot for Travel Outdoor(Stainless Steel)\nstore: PARACITY\nfeatures: 【Perfect size for a cup of coffee & tea】With the capacity of 350ml/ 12oz and portable size, this small pour over coffee kettle is perfect for daily use and does not take too much space to store. Great drip coffee maker helper for a perfect cup of coffee! 【Long Gooseneck Pot - Precise Control】The gooseneck nozzle and professional fine tip design can stably control the speed, flow size and direction of water flow. It is convenient for users to observe the outflow point of water flow and pour it accurately. The water can be poured vertically at 90°, which is more convenient to pour. 0.4cm water outlet, precise flow control, every drop is just right. The water will flow naturally and slowly over the ground coffee to brew a strong cup of coffee. 【Food grade 304 stainless steel】The pour over ...\n\nid: I39823\ntitle: Oven Temperaturer Wood Stove Thermometer,Stove Meter Thermometer for Wood Burning Stoves Top,Flues,Stovepipe Thermometer Measures Temperatures on StoveTop,Avoid Stove Fan Damaged by Overheat\nstore: Weftnom\nfeatures: Premium Quality :Our stove flue pipe thermometer is consist of aluminum dial, bimetal thermometer sensor, brass pointer and metal handle, sturdy and durable, you can use for a long time. Accurate Temperature Reading;Face reads 100 to 900 °F with extreme accuracy. Exclusive Golden Needle: The bright color needle moving is clearly visible even from far away. Magnetic Stove Thermometer :Magnet attaches the thermometer to the stove can monitor and optimize the work efficiency of your stove, protecting the stove fan from being damaged by overheating. Monitor & Optimize Stove Efficiency: Can be placed on the top or side of stove, single wall flue pipe ONLY, to avoid the wood stove fan damaged by overheat.\n\nid: I43548\ntitle: The Pioneer Woman Lids for 32 Oz Mason Jars 4 Pieces\nstore: The Pioneer Woman\nfeatures: 4pk 32 oz assorted lids Hand wash recommended Materials: tin\ndescription: Fancy up your Mason jars this holiday season! Mason Jars and straws not included.\n\nid: I01623\ntitle: SRISE Lunch Bag Insulated Lunch Box, Wide-Open Meal Prep Lunch Tote Bags Durable Nylon Snacks Organizer for Men and Women - Black\nstore: SRISE\nfeatures: 【Top Quality Material】This lunch box is made with high density oxford cloth and nontoxic aluminum foil, won't melt easily when the bag hold something hot, perfect to pack your food and lunch containers. Waterproof materials, no leak issue anymore. Also foldable save space. 【Wide Opening】 Top of the bag can be opened up to 9.5\"L x 5.5\"W by dual zipper closure, that means your lunch container can be put into the bag and taken out of the bag HORIZONTALLY. Wide open design is for easy accessing and it can prevent the liquid from leaking out of the container and soiling inside of the bag. Save your cleaning time. 【Universal Size】Srise Insulated Lunch Bag designs a main food compartment (9.45Lx5.51Wx9.45H inch), same size front and back pockets (8.6Lx1.1Wx1.5Hinch). Looks small, but hold a lot. ...\n\nid: I28088\ntitle: GREECHO Smokeless Indoor Grill, 6 Heat Settings Digital Temperature Control Smokeless Grill, 1500W Indoor Grills Electric Smokeless with Ceramic Coated Nonstick Removable Grill and Griddle Plates (15\" x 9\"), Dishwasher-Safe, Metal Blue\nstore: GREECHO\nfeatures: Smoke-Free Temptation - 1500W fume extractor design smokeless indoor grill was born for indoor grilling which creates abundant free time for you to fry your favorite steaks, eggs, and skewers on any given day. The indoor grills electric smokeless is equipped with a grease purifier and a silent fan returns filtered air, ahead of other smokeless grills that offer smoke and grease inhalation, so no more waiting for good weather, and the smokeless grill lets you eat to your heart out. Master Your Indoor Grill Temp - The smokeless indoor grill has 6 levels of temp adjustment at will(248°F-446°F), which precisely divides the temperature to quickly lock in food juices and grill a crispy texture. The heating tubes begin heating up within minutes, allowing the food to remain fresh and tender under ...\ndescription: Class lid*1 Removable grill and griddle plates*1 Heating element with detachable power cord*1 Drip tray*1 Collection pan/Water tray*1 Base unit*1 Electric fan(removable)*1 Snap-OFF fan cover*1\n\nid: I03360\ntitle: CorningWare French White 1-1/2-Quart Covered Round Dish with Glass Top\nstore: CorningWare\nfeatures: French White 1.5-qt Round Casserole w/ Glass Lid Durable stoneware material designed for use in oven, microwave, refrigerator, and freezer Corningware material resists chipping and cracking Non-porous surface does not absorb food odors, flavors, or stains 1 year warranty on lid\ndescription: Product Description Corningware French White 1-1/2-quart covered round dish. Includes 1-each 1-1/2-quart covered round dish. The recipe for a great dish starts, surprisingly, with a great dish! Corningware French White bakeware proves that when it comes to food preparation, few things are more convenient than baking and serving in one dish. With its classic, fluted design, French White oven-to-table bakeware imparts a traditional elegance that is a perfect complement to any décor. Versatile yet ...\n\nid: I10527\ntitle: 2 in 1 Mini Bag Portable Sealer, Handheld Heat Sealer with Cutter, Chip Bag Kitchen Sealer Smart Sealing & Cutter Small Sealers Machine for Plastic Bags Storage Snack Cookies Fresh (Pink)\nstore: ZOUYO\nfeatures: 🍟MINI PORTABLE SEALER:The shell of the bag sealer is made of high quality engineering grade ABS material, and the tail of the sealing machine is equipped with a small cutter, which is easy to disassemble express. 🍟Easy to use: Simple installation and operation. It can be used quickly without preheating. 🍟Keep food fresher and longer：With this heat sealer, you can re-use the original bag, keep foods and snacks fresher, longer and reduce food waste. reduce food waste. 🍟Size: 2.9*1.5inch (8cm*4cm), weight only 1.7 OZ(50GR). And it has a magnet on the bottom to stick on the fridge, easy to access. 🍟Widely used: Our sealing machine can be used to seal snacks or fruits that have been opened, to avoid food spoilage and mold growth, to ensure the freshness of the food, and not affect the second ...\ndescription: 2 in 1 sealer and cutter!one machine has the function of sealing and cutting. The mini sealing machine built in high-efficiency energy-concentrating quick-heating sheet, which can heat up quickly. The super high temperature resistant ironing belt greatly prolongs the service life. The sealer can be used immediately without pre-heating. And it can be used to reseal snacks or fruits that have been opened to avoid waste and mold growth and ensure the freshness of food. Portable & Lightweight ..."
+   }
+  ]
+ },
+ "output": {
+  "model": "gpt-4o-mini-2024-07-18",
+  "finish_reason": "stop",
+  "content": "{\"I32225\":{\"reviews\":[\"My kids love this! They've finally stopped waking up at 5 AM. So thankful!\",\"This clock is a game changer for our mornings. My son understands the colors now. Light colors help him know when to sleep and wake!\",\"Initially, I was skeptical, but this little device has made a massive impact on my children's sleep habits. The soothing sounds are great, and the colorful lights assist in creating a better bedtime atmosphere. It’s easy to set up and has a nice look for a kids' room!\",\"I bought this for my toddler to help him understand when it's bedtime and wake up. I like the nap timer too; it really helps! The colors are calming, and he gets excited when morning light comes on, letting him know it's time to rise! However, it took him a little while to fully understand it, which may not be for every kid. Overall, a good buy!\",\"This sleep trainer has changed our lives. My daughter is now going to bed on time without a fuss! I love the variety of soothing sounds, like ocean waves, and the gentle light that gradually dims at night. It even works with her naps! However, sometimes she needs help adjusting with the nap timer, so it's not always perfect. The overall quality is great, though, and I highly recommend it for parents.\" ]},\"I26185\":{\"reviews\":[\"It fits perfectly over my sink! Very easy to clean.\",\"Love this colander! It’s huge and the handles are super comfy. Expands to fit my sink perfectly!\",\"This colander has been great! I love how it expands to fit over the sink, which saves counter space. The stainless steel is easy to clean and it looks good too. I've used it for pasta and veggies, and it's held up well so far. Definitely a good buy!\",\"I didn't realize how much I needed this until I got it! The grip handles are soft and make it easy to hold with slippery foods. It's large enough to handle a lot of pasta, but I do wish it had a bit more drainage capacity. Still, it has become my go-to kitchen tool. I just wash and toss it in the dishwasher! Definitely worth it!\",\"I was looking for a decent colander and found this. While it does the job, I was a bit disappointed in its weight. It feels a bit flimsy at times when I pour heavier food into it. But, the size is good and it expands well, just hope it lasts with everyday use.\" ]},\"I46479\":{\"reviews\":[\"Awesome mixer! Works well for cakes and batters!\",\"This hand mixer is surprisingly powerful! It makes baking so much easier. It’s also quieter than my old one.\",\"Received this hand mixer as a replacement and I love it! The multiple speeds are great for different tasks, and the design is easy on the wrist when mixing for a while. I’ve used it for everything from whipped cream to cookie dough. It's a fantastic deal if you're looking to get a solid mixer without spending a fortune!\",\"I wanted a hand mixer that could handle tougher doughs, and this one works well! It's lightweight, yet the power is impressive for whipping and mixing. The turbo feature is useful for extra mixing power! The only downside is that it doesn't stand up on its own, but you can easily set it down on the counter. Solid purchase for any home baker!\",\"I was drawn in by the color and price, but honestly, I had my doubts about a refurbished product. However, this mixer operates like new! It has just the right power for my baking needs, but I feel it's lacking a bit in stability when mixing heavier mixtures; it tends to wobble slightly. Overall, an excellent purchase!\" ]},\"I49757\":{\"reviews\":[\"Used this to make rice! Works well, no complaints!\",\"I cooked a stew and this pressure cooker worked wonders! Very impressed!\",\"These microwave pressure cookers are really convenient! I've used them for rice and lentils, and everything comes out tender. The included recipes were a nice bonus, and they clean easily as I toss them in the dishwasher. The 2.5 qt size is just right for side dishes or small meals for my family. It's nice not to have to use the stove all the time!\",\"I bought these because I wanted a quick way to cook meals for the family without using the oven. I've used them for beans, rice, and even chicken! While they do cook fast, I felt they could sometimes lose a bit of texture versus traditional cooking, but they are still a huge time saver. The vent works well too!\",\"These cookers are cute and light, but I had some issues with the food sticking to the bottom on my first try. They do work as intended for quick meals like rice and veggies, but I still prefer my stove for richer flavors. They're handy to have, but be aware of the potential texture difference.\" ]},\"I09376\":{\"reviews\":[\"Perfect size for frying! Easy to clean!\",\"What a great strainer! Catches food perfectly, and the handle isn’t hot!\",\"This skimmer is a must-have in my kitchen! The heat resistance is fantastic; I can dip it into hot oil without worries. The design lets food slip through while catching the brown bits, making it perfect for frying. A good addition to my tools—definitely glad I purchased this!\",\"Honestly, I didn't think much of this skimmer at first. But it has proven its worth multiple times! It feels solid, and the mesh catches everything without being too heavy. The hanging loop is a nice touch for storage! Just be careful not to leave it in the pan too long or it can get hot; a great skimmer overall!\",\"I'm a bit torn on this skimmer. It does its job well in frying foods, but I sometimes feel uneasy about the durability over time. The price is reasonable, but for heavy usage, you may want to look for something a bit sturdier. However, it’s lightweight and easy to store, which is great! I'd still recommend it for casual cooks.\" ]},\"I42534\":{\"reviews\":[\"Looks cute and holds eggs just right!\",\"Love my egg skelter! Keeps everything organized in style.\",\"This rack is super helpful for managing my eggs! I've gotten into a routine of placing the newest eggs at the top—so handy! The design is great, but I wish the ramp worked a bit better for eggs of different sizes. It's stable, and I don't worry about breaking eggs. Overall, good product!\",\"My egg storage dilemma is finally solved with this rack! It fits on my kitchen counter very nicely and has a cute design. Organizes the eggs well, but it has a learning curve! I occasionally have to push eggs down the ramp manually, which can be a bit annoying. But it's sturdy and holds the eggs safely!\",\"Great concept, but I expected it to work a little better. I love the look of this rack, but the ramp doesn’t always roll the eggs down smoothly if they’re not perfectly round. It works, but I just find myself getting frustrated sometimes. Plus it takes up a little space, so make sure you have room on your counter!\" ]},\"I25803\":{\"reviews\":[\"These cookie molds are hilarious! So much fun to use!\",\"Perfect addition for the holidays! Everyone loves the sayings on the cookies!\",\"I bought these molds for a friend’s birthday, and they were a hit at the party! The different sizes and sayings make baking super fun, and everyone gets a kick out of them. They are easy to use and clean, which is a plus! I’ll definitely be using them more often!\",\"Had a blast making cookies with these molds! Loved how each mold produced fun and unique shapes that made my treats stand out! They are easy to operate—just press into the dough, and they release without any hassle! I made a batch for friends at school, and they couldn't stop laughing and enjoying the cookies! It's a great way to bring some humor to baking!\",\"Overall, I found these molds adorable but had some trouble with the larger sayings. The dough sometimes stuck to them, making it a bit hard to clean. Still, they add a fun touch to cookie presentation, and I love changing things up. I plan to improve my rolling technique for the next batch!\" ]},\"I14737\":{\"reviews\":[\"I love this desk protector! Looks great!\",\"Good quality and size! Perfect for my table!\",\"I wanted something to protect my new desk, and this pad does the job. I've had it for a couple of weeks now, and it’s holding up well against scratches and spills. The thickness is good, and it doesn’t slide around—a solid product!\",\"This desk mat has transformed my workspace! I love that it protects against stains and scratches, and yet, it maintains the beauty of my wooden desk. The non-slip backing is excellent, too! It's easy to wipe clean of any coffee spills, which I've done a few times. The clear design makes it unobtrusive. It's a must-have for maintaining my desk's longevity!\",\"While the protection is nice, I wish it were a bit heavier. Sometimes it slides around when I'm working on my desk. However, it does look nice and keeps my table from getting scratched up. Overall, it's doing what I need, but I would consider one with a heavier base next time!\" ]},\"I33740\":{\"reviews\":[\"Great gift! My friend loved it!\",\"This mug is cute and a perfect wedding gift!\",\"So happy I picked this mug! It’s adorable and perfect for bridal gifts or a fun mug to use on the wedding day. The quality seems high, and the print is permanent. I've already washed it a few times, and the design hasn’t faded at all! It’s quickly become a favorite in my kitchen. Very pleased with this purchase!\",\"I bought this for my sister's bridal shower, and she loved it! It's a nice touch for all the wedding festivities, and I like that it can be used for any drink. The ceramic is sturdy, and it feels nice to hold. I also appreciate that it's printed on both sides, making it easy for any left-handed drinker. Such a fun product that adds joy to the event!\",\"I was excited to gift this on my friend's wedding day, but honestly, I thought it would be bigger for the price. It’s still a charming mug, but the size didn’t impress me. The design is adorable, and it feels sturdy but wish it had more capacity. Still going to keep it on display, though!\"]},\"I03810\":{\"reviews\":[\"Easy to install! Perfect size!\",\"Good quality curtain rod! It’s sturdy and looks nice!\",\"I needed a new curtain rod for my small window and this one works perfectly! The antique silver finish looks good and it holds my curtains very well. The adjustable length is a major plus since I was unsure about my measurements. Installation was straightforward, and I’m very happy with it!\",\"Really impressed with this rod! It has a nice solid feel to it, and the design matches my decor perfectly. Installation was a breeze, and the adjustable feature worked wonderfully for my tricky window size. The curtain hangs nicely and doesn’t sag or droop. I highly recommend this for anyone needing a reliable and stylish curtain rod!\",\"While this rod looks nice and seems sturdy, I had some trouble with the brackets not staying in place well when first mounted. It holds the curtains well now, but I did have to fiddle with the installation. Overall, it works, but I expected better initial performance from it.\" ]},\"I04658\":{\"reviews\":[\"Great little pot! Perfect for warming milk!\",\"This milk pot heats quickly and evenly!\",\"I wanted something to heat milk for my coffee and this little pot is perfect! The stainless steel feels solid, and it warms the liquid nicely on both gas and induction cooktops. I appreciate how compact it is, making storage in my kitchen very easy! It's ideal for single servings, just the right size!\",\"I bought this milk pot for heating milk mostly, and I love how it has become a versatile little tool in my kitchen! It heats up quickly on both gas and induction cookers, which is an unexpected bonus. The handle stays cool, and pouring is easy without spills. Beware—watch the heat, though, since it can become hot quickly! But overall, it’s a great addition to my collection!\",\"This pot is cute and looks well made, but it’s a bit smaller than I anticipated. It’s perfect for one or two servings, but if you have a family, you may find it’s too small. It heats up without any issues, but I wish it had a lid for better heat retention. Still a good product for personal use!\" ]},\"I08216\":{\"reviews\":[\"These hangers are amazing! Love the color!\",\"Perfect for my closet! Great grip!\",\"I recently switched all my hangers to these velvet ones, and they've transformed my closet! They hold clothes securely without slipping off, even with heavier items. The ivory looks great and matches my decor well! They also save a ton of space—highly recommend getting these!\",\"I bought this pack for my daughter's closet, and wow—what a difference! She used to complain her hangers were too bulky, but these have freed up so much space! The design is sleek, and they grip clothes perfectly. They even have gold hooks, making it look chic! I’m tempted to get a second pack for myself!\",\"While I love the look and the space-saving design, I do wish they were a bit sturdier. Some of my heavier coats seem to stretch the hangers, and I’m worried they won't last long-term. Overall, they’re cute and functional, but I'm not sure how they'll hold up down the line.\" ]},\"I07693\":{\"reviews\":[\"Brews coffee perfectly every time! Love it!\",\"What a fantastic coffee maker! Keeps coffee hot for hours!\",\"I really enjoy this coffee maker! The insulated design keeps my coffee hot for hours, and I love the double-wall construction—it’s nice to touch! I had no issues with the pouring and I appreciate the filter that comes with it. The quality is great and looks stylish on my counter, too!\",\"This pour-over coffee maker is wonderful! It brews coffee flawlessly and has replaced my old method quickly. The ergonomic design makes pouring hot water easy, and the stainless-steel filter is a game changer—no more paper waste! I’m so pleased my coffee stays warm for hours after brewing! If you love coffee, this is a must-have!\",\"I was a bit hesitant to buy this but it has surpassed my expectations! It’s versatile and handy for both casual and formal gatherings. However, there’s a slight learning curve when it comes to the pouring; I found I needed to practice a bit to perfect my technique. Still, it’s a great investment for coffee enthusiasts!\" ]},\"I34505\":{\"reviews\":[\"Best carafe I’ve ever owned! Keeps drinks cold!\",\"Impressive thermal carafe! I use it for tea all the time!\",\"I bought this carafe to keep my coffee hot during meetings, and it does a wonderful job! The design is lovely and functional; it pours without mess! The included strainer is a great touch if I decide to make tea instead. I’m happy with my purchase!\",\"Such a fantastic addition to my kitchen! The thermal insulation is impressive. I made coffee in the morning, and it was still hot by afternoon! The design is sleek and modern; it fits nicely into my kitchen aesthetic. The handle is comfortable to hold during pouring, and it’s easy to clean. What a gem!\",\"While I love the look and functionality, I did notice that it spills a little when filling it up—they should have designed the spout better. But overall, it keeps beverages at the right temperature for a long time, making it worth having for special occasions and everyday use!\" ]},\"I17766\":{\"reviews\":[\"Nice set! It has everything you need!\",\"Great quality utensils! Very happy with my purchase!\",\"I got this as a hostess gift and the recipients loved it! The stainless steel feels sturdy, and the variety of spoons and servers means anyone can find the right tool for any dish. I especially like the design; they look elegant on a table!\",\"I’m a big fan of this accessory set! Everything feels strong, and the teardrop design adds style to my serving. I’ve already used it for several gatherings, and it looks great on the table. The variety of tools is impressive, too; each one is practical and high quality! Love it for entertaining!\",\"While I love the look and variety, I found the pie server to be slightly flimsy for my taste. It serves its purpose adequately, but I expected a bit more heft to it. Overall, it's a lovely set, perfect for parties, just wish all pieces were as sturdily made!\" ]},\"I37328\":{\"reviews\":[\"Looks great! Perfect for my crystal collection!\",\"Nice quality stone! Great for energy work!\",\"I bought this obsidian stone for its metaphysical properties, and I'm happy with the purchase! It has a comfortable feel, and I appreciate the size for my palm. I’ve used it for mediation, and while I can’t say I noticed a huge difference, it feels nice to hold and appears to be well-made!\",\"The quality of this obsidian stone is excellent! I use it during my meditation sessions, and it really helps ground me. The size is perfect to fit in my hand, and it has a beautiful sheen to it. I can appreciate the energy it brings to my space. I plan on getting more for my collection!\",\"While this stone looks nice and seems to have some good vibes, I didn't feel a significant increase in energy flow compared to other stones I use. It’s still a good quality stone, but I'm not overly impressed with how it compares to some of my other crystals. I’ll keep using it for now.\" ]},\"I08949\":{\"reviews\":[\"Perfect saucepan! Cooks evenly!\",\"I love this pan! It’s non-stick and beautiful!\",\"This saucepan is everything I hoped for and more! The non-stick coating works perfectly, and it looks fantastic in my kitchen. I’ve cooked various meals in it, from sauces to pasta, and cleaning has been a breeze! Well done, GreenLife—will definitely consider more pieces from this line!\",\"Absolutely love this saucepan! The ceramic coating is great for cooking without sticking, making clean up so easy! It heat evenly, and I have no issues with burning food. The burgundy color adds flair to my kitchen, and I’m very happy with how it performs overall! Highly recommend for everyday cooks!\",\"While this pot seems solid enough, I’ve had issues with stains that won’t come off after a few uses. It works well as a non-stick, but I wish it looked cleaner for longer. I’m still happy with its cooking ability, just a little disappointed in the aesthetics after use.\" ]},\"I43122\":{\"reviews\":[\"Great chair! Perfect for my classroom!\",\"These chairs are awesome! Really sturdy!\",\"I needed some extra seating for my classroom, and this is perfect! They are folding and easy to store, which is great for saving space. The tablet arm is a cool feature for students to write on, and the quality is surprisingly sturdy for the price you pay. I definitely recommend!\",\"Just received these chairs, and I'm very impressed! They feel stable and strong—even for adults! The left-handed tablet arm is a great feature and the compact design means they can be set up or packed away quickly. A good option for accommodating group work or extra seating in small spaces. Thumbs up!\",\"While comfortable, the tablet arm felt a bit flimsy when I used it. It supported my weight but it does wobble a bit when writing. Good for occasional use but I wouldn't rely on it for full-time students. Just okay in my opinion.\" ]},\"I11382\":{\"reviews\":[\"These candle holders are beautiful! Perfect for my decor!\",\"Really elegant design! Love these candle holders!\",\"I purchased these candle holders to beautify my dining table and wow, they didn't disappoint! The gold design stands out stylishly, and they can double as vases for flowers. I’m using them for a wedding, and they elevate the ambiance just the way I hoped. Great quality, highly recommend!\",\"I got these candle holders for my living room and they added the perfect touch! I appreciate the dual function; they can be used for both candles and flowers. I even got compliments from guests! They are lightweight yet sturdy, and the gold finish is classy. Definitely satisfied with my purchase!\",\"While these candle holders look great, I found them a little small for larger candles. They work perfectly with standard sizes but become wobbly with larger ones. They're still very chic and serve their purpose, just be mindful of what you place in or on them!\" ]},\"I33986\":{\"reviews\":[\"Makes great matcha tea! Love it!\",\"Really beautiful bowl! It enhances my tea ceremony!\",\"I bought this for my matcha sessions, and it’s perfect! The bowl is beautifully crafted, and it feels nice in my hands while whisking the matcha. It also adds an elegant touch to my tea rituals. Very pleased with how it enhances my experience overall!\",\"This ceremonial bowl is delightful! I appreciate the traditional craftsmanship, and it works wonderfully for whisking my matcha! The balance feels good in my hands, and it’s beautiful enough to display when not in use, which I love! Makes my tea time feel special! Highly recommend for anyone who enjoys matcha!\",\"While the design is nice, I was a little disappointed at how thick the bowl is. I expected something lighter for whisking, and it feels a bit clunky while in use compared to other bowls I’ve had. It's still a lovely piece, just not what I expected.\" ]},\"I14092\":{\"reviews\":[\"So cute! Perfect for my kitchen decor!\",\"Adorable little salt and pepper shakers!\",\"These hedgehog shakers are delightful! They add a fun touch to my kitchen table and work well for everyday use. I love the glazed design, and they’re easy to fill and clean. They also make a cute gift!\",\"I bought these little guys to liven up my dining space and they bring a smile every time I see them! They feel sturdy and look well-made. They don’t clog up easily either, which is always a plus for shakers! Very cute; I’m glad I found them!\",\"While I love the design, I wish they were a bit bigger. They hold a decent amount of seasoning, but I find myself refilling them quite often. Sure are adorable, though! They have their charm!\" ]},\"I34569\":{\"reviews\":[\"I love making pasta and this machine makes it easy!\",\"Great pasta maker! Easy to use!\",\"This pasta maker was a great find! It’s sturdy and has various thickness settings for those perfect noodles. I’ve had so much fun experimenting with different recipes at home! Cleanup isn’t too tough either, and the separate cutters make my life easier. Definitely recommend for pasta lovers!\",\"Really enjoying this pasta maker! It lets me create fresh spaghetti and linguine with ease. The adjustable thickness is a game changer for me—I can finally get my pasta just right! It cleans easily and feels solid, not flimsy. Well worth the investment for anyone who loves homemade pasta!\",\"While the machine works nicely, I had issues with the rollers sticking on occasion. It took me some time to figure out the right techniques for making the pasta without it catching. It's good, just not perfect for someone who is new to making pasta. Still think it's a solid choice!\" ]},\"I18911\":{\"reviews\":[\"Great product! Works wonderfully!\",\"Love the grinder! The light feature is awesome!\",\"This electric pepper grinder is a game changer! The gravity sensor allows me to use it with one hand, which is super convenient. It grinds spices very well, and the blue light is a nice touch for visibility! I suggest getting it if you like cooking with freshly ground spices. Easy to use overall!\",\"I really like this grinder set! They work well and are easy to refill. The feature that lets you control the coarseness is excellent—I’m having fun experimenting with different flavors! The quality feels premium for the price, and the light is just the cherry on top!\",\"While I appreciate the concept, I did encounter some hiccups with the gravity feature—it doesn't always turn on when I expect it to. It’s still usable, just needs a bit of a learning curve. Not a bad purchase overall!\" ]},\"I11038\":{\"reviews\":[\"My kids love these clocks! Super fun!\",\"Perfect gift for my nephew! Love that they're LEGO!\",\"These alarm clocks are awesome for my kids! They love the designs and they help them wake up in a fun way. The quality is impressive for toys; they seem durable, too!\",\"As a LEGO fan, I had to get these alarm clocks for my kids. They look amazing on their nightstands, and they help establish routine waking! The features are easy enough for kids to understand and use. Plus, they add a fun touch to the room decor! Win-win!\",\"While these are fun, I did have some issues with the alarms. Sometimes they don't go off at the right time, which led to a few late starts! Still a cool product, my kids enjoy having them!\" ]},\"I31681\":{\"reviews\":[\"I love this chair! Perfect for gaming!\",\"So comfortable! Great for long video sessions!\",\"This gaming lounge chair is a winner! The adjustable backrest has helped me find the best angle for long sessions, whether gaming or binge-watching shows. The soft padding makes it super cozy and it's easy to move around the house! Highly recommended for comfortable floor seating!\",\"I bought this for my gaming setup and I couldn't be happier! It's versatile for both gaming and lounging with others. The material feels durable and easy to clean, which is great since spills happen! I appreciate how lightweight it is, making it easy for my kids to move around too. No complaints from me!\",\"While the chair is comfortable, my only issue is that the back supports only a certain weight, so it feels like it’s crunched every now and then with heavier use. I do enjoy it for relaxing on the floor, just a bit worried about long-term use under heavy weight.\" ]},\"I38106\":{\"reviews\":[\"Great spaghetti server! Very practical!\",\"Really love this! It’s so easy to use!\",\"This spaghetti server has made a world of difference in my kitchen! I love the innovative design that keeps the head from touching the countertops—hygiene is a big plus. The heat resistance works well for my pots, and the grip feels comfortable and secure when serving!\",\"I bought this because I was tired of my regular serving spoons messing up my counters. This one is perfect! It serves pasta beautifully without making a mess, and the handle is nice to hold onto. Plus, it’s dishwasher safe, which is always a win in my book. I can't recommend this enough!\",\"The server works well enough, but the weighted handle isn't as intuitive as I hoped. Sometimes it feels off balance depending on how I'm serving. Still, it's a solid tool for anyone who loves pasta, just wish the design felt a bit more robust!\" ]},\"I45013\":{\"reviews\":[\"This sundial looks stunning in my garden!\",\"Very elegant design! Love it!\",\"I was pleasantly surprised by how lovely this sundial looks in my garden! The cast iron material feels durable and it has a nice weight to it. It’s clear and easy to read, even from afar! Perfect for adding a decorative touch to my outdoor space.\",\"I love how this sundial brings character to my yard! The verdigris finish is a beautiful touch, and I've received a lot of compliments from visitors. It works well as a decor piece, but the functionality for telling time is also impressive. I’m very happy with this purchase!\",\"While it looks gorgeous, I found the weight to be a bit excessive. It can feel cumbersome during relocation, so keep that in mind. Still, it's a beautiful piece, and I enjoy having it in my garden, but I wouldn't want to move it around too often!\" ]},\"I26579\":{\"reviews\":[\"Great product! Works perfect for my bottle!\",\"These caps are a lifesaver!\",\"Such a practical item! These pour spout covers fit my liquor bottles perfectly. They keep everything clean and protected from dust, which is just what I need for my bar area. They’ll surely come in handy during gatherings!\",\"I'm so glad I purchased these dust caps! They fit snugly on my pourers and prevent any spills or leaks while keeping everything fresh! The material feels durable, and I can see them lasting a long time. If you pour liquids regularly, these are a must-have!\",\"While I like these caps' design, I had some concerns about their fit. They don't always stay tightly secured, which can be frustrating. They work well enough but require more attention to ensure the seal is tight. They're handy, just wish they felt more reliable!\" ]},\"I36214\":{\"reviews\":[\"Very efficient rotisserie oven! Love it!\",\"This is a game changer for cooking!\",\"I’m amazed at how well this rotisserie works! It cooks the chicken to perfection, crispy on the outside and juicy inside. The cool-touch handles make it safe to use, and the timer is easy to set. It's my favorite equipment now!\",\"I bought this rotisserie oven after trying traditional methods, and I’m never going back! The results are consistently delicious whenever I use it. The slide-out base is brilliant for checking on my food and keeping cleanup fast. Overall, this was an excellent purchase!\",\"While it does a good job, I felt it takes a bit longer to cook than stated in the instructions. I do like the idea and how it functions, but just wish that it matched its claims more closely. Still nice to have in my kitchen!\" ]},\"I00196\":{\"reviews\":[\"Perfect for coffee making! Love it!\",\"Such an adorable kettle! Works great!\",\"This kettle has made my pour-over coffee process so easy! The gooseneck design gives me precision, and the 12oz size is ideal for single servings. It heats quickly and pours perfectly over my coffee grounds. I’ll be using this daily now!\",\"I can’t get enough of this kettle! It’s an absolute must-have for coffee lovers. The stainless steel looks great, and the long spout allows for precise pouring. It’s quite compact too, so it doesn't take up too much space on my counter. Perfect for both home brewing and travel!\",\"While I love the look and feel of this kettle, I was a bit disappointed with the heat retention—it doesn’t keep water hot for too long after heating. Still, it’s very functional and serves its purpose for pour-over coffee nicely!\" ]},\"I39823\":{\"reviews\":[\"Works like a charm! Very useful!\",\"This thermometer is fantastic for my stove!\",\"I'm really happy with this stove thermometer! It helps me keep track of my heating efficiently, and the magnetic attachment is super handy. I love that it has a wide temperature range—definitely useful for my wood-burning stove!\",\"This thermometer is a solid product! It sticks on easily and gives accurate readings. I’ve had no issues keeping my stovetop monitored while cooking. The design is clear too, so I can quickly glance to check temp. Would definitely recommend for anyone using a wood stove!\",\"While the functionality is there, I do wish the magnet was a bit stronger. Sometimes, it shifts positions when I’m using high heat. But overall, it does provide accurate readings, and it’s useful in monitoring my cooking effectively!\" ]},\"I43548\":{\"reviews\":[\"Great lids! Perfect for my jars!\",\"Love these lids! So useful!\",\"I’m a big fan of these lids! They fit my mason jars perfectly and are great for preserving or storing. The quality feels nice, and they’re easy to clean. Definitely worth adding; I'm glad I picked them up!\",\"These lids have been so helpful for my food prep! I love that it comes in a four-pack, ensuring I always have extras on hand. They attach snugly and keep everything fresh. No regrets in this purchase!\",\"While I love the variety, I found the fit on some older jars to be slightly loose. They usually work well, just make sure to check your compatibility! Overall, they look good and serve their purpose well!\" ]},\"I01623\":{\"reviews\":[\"So handy! Keeps my lunch fresh!\",\"Great quality lunch bag! Love the size!\",\"This lunch bag is fantastic! It has plenty of room for my meal prep containers, and I love the wide-open design for easy access! It keeps everything nice and cool as well. I’m looking to get one for my partner!\",\"I was looking for a lunch bag that wouldn't leak and this one does the trick! The insulation works well, and I can fit a lot inside for my workweek. I appreciate the compact design—perfect for busy mornings! Plus, it’s stylish; love it!\",\"While it works decently, I was expecting it to be a bit more spacious. It holds my containers, but I find little room for extra snacks. It’s still a good product, just wish it had a bit more flexibility with the size!\" ]},\"I28088\":{\"reviews\":[\"This grill is amazing! No smoke at all!\",\"Great indoor grill! Very happy!\",\"I’m thrilled with this indoor grill! It works as described—virtually smokeless grilling that allows me to cook anything I want, rain or shine. I used it for steaks, and the results were tasty. Cleanup was a breeze too!\",\"I bought this grill for casual weekend cooking, and it has not disappointed! The temperature settings are precise, and the non-stick plates make for super easy cleanup. I appreciate the size, too, as it fits my kitchen well! It’s a good investment for anyone who loves grilled food!\",\"While I appreciate the smokeless feature, I did notice some grease splatter. It doesn’t bother me too much, but I was hoping for a completely mess-free experience. Still, it cooks food thoroughly, and I really enjoy using it for my grilled dishes!\" ]},\"I03360\":{\"reviews\":[\"Nice dish! Bakes evenly!\",\"Love this casserole dish! Great quality!\",\"This round dish is fantastic for baking! I love that it goes from oven to table in style. It doesn’t chip easy and has proven durable through various uses. The design is classy; it looks great paired with my dinnerware!\",\"I’m really satisfied with this casserole dish! It’s versatile and can handle everything from casseroles to roasting veggies. The stoneware heats evenly, and it’s easy to clean after use! I will definitely buy more pieces from this line. It's great for entertaining or daily use!\",\"While I enjoy using this dish, I’ve found it a bit heavier compared to other bakeware I own. It performs well but can be cumbersome to handle, especially when full. Still, it looks great and bakes evenly; worth having if you love baking!\" ]},\"I10527\":{\"reviews\":[\"Works great for sealing bags!\",\"Nice little gadget! So handy!\",\"This bag sealer is a lifesaver! It seals bags quickly and keeps food fresh. I love the added cutter feature, too—makes it convenient! I’m going to grab another for my mom!\",\"I was surprised at how easy this sealer is to use—just press and it seals! It takes a little getting used to, but it’s worth it for the freshness it provides. The magnet is cool for sticking to the fridge, which makes it accessible.\",\"While I like the idea and design, I sometimes have trouble with the sealing power—it doesn’t seal consistently every time. Still, it is small enough to keep handy and is quite practical for my kitchen needs!\" ]} }",
+  "usage": {
+   "completion_tokens": 7471,
+   "prompt_tokens": 8797,
+   "total_tokens": 16268,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": 0,
+    "audio_tokens": 0,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": 0,
+    "text_tokens": null
+   },
+   "prompt_tokens_details": {
+    "audio_tokens": 0,
+    "cache_write_tokens": null,
+    "cached_tokens": 0,
+    "image_tokens": null,
+    "text_tokens": null
+   }
+  }
+ },
+ "error": null,
+ "response_time": "2026-12-01T21:16:56+00:00"
+}

@@ -1,0 +1,640 @@
+{
+ "call": 4,
+ "tag": "synth:val",
+ "model": "gpt-4o-mini",
+ "params": {
+  "temperature": 1.0,
+  "seed": 42,
+  "max_completion_tokens": 16000,
+  "response_format": {
+   "type": "json_schema",
+   "json_schema": {
+    "name": "product_reviews",
+    "strict": true,
+    "schema": {
+     "type": "object",
+     "properties": {
+      "I02163": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I02326": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I28114": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I33828": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I43008": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I40606": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I05668": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I02585": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I44094": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I02959": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I35237": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I46819": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I48971": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I19244": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I10631": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I25411": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I10473": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I38677": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I29084": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I05674": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I35406": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I06346": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I35358": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I39510": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I03327": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I21235": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I38322": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I43249": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I22632": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I33201": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I46624": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I43216": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I32064": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I15177": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I49753": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      },
+      "I01721": {
+       "type": "object",
+       "properties": {
+        "reviews": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "reviews"
+       ],
+       "additionalProperties": false
+      }
+     },
+     "required": [
+      "I02163",
+      "I02326",
+      "I28114",
+      "I33828",
+      "I43008",
+      "I40606",
+      "I05668",
+      "I02585",
+      "I44094",
+      "I02959",
+      "I35237",
+      "I46819",
+      "I48971",
+      "I19244",
+      "I10631",
+      "I25411",
+      "I10473",
+      "I38677",
+      "I29084",
+      "I05674",
+      "I35406",
+      "I06346",
+      "I35358",
+      "I39510",
+      "I03327",
+      "I21235",
+      "I38322",
+      "I43249",
+      "I22632",
+      "I33201",
+      "I46624",
+      "I43216",
+      "I32064",
+      "I15177",
+      "I49753",
+      "I01721"
+     ],
+     "additionalProperties": false
+    }
+   }
+  }
+ },
+ "request_time": "2026-12-01T18:58:48+00:00",
+ "input": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You are helping build a product search engine. For every product in the user message, write five customer reviews that five different buyers could plausibly post on a shopping site after buying and using the product.\n\nHow to write the reviews:\n- Write like ordinary shoppers: first person, casual, sometimes imperfect grammar.\n- 25 to 60 words each; vary the length.\n- Vary ratings and viewpoints: most buyers are satisfied, some are mixed, a few are negative.\n- Describe the experience of using it: what it was used for, what worked or did not, size, fit, quality, durability, ease of use, value, or how it compared with expectations, whichever fits the product.\n- Each review mentions at least one concrete detail of this specific product the way a buyer would put it, but does not copy marketing text or repeat the full product title.\n- The five reviews must differ from each other in content and wording.\n- Give every product the same care, from the first to the last.\n\nOutput a JSON object that maps every product id to {\"reviews\": [five review strings]}."
+   },
+   {
+    "role": "user",
+    "content": "Products (36):\n\nid: I02163\ntitle: Travel Coffee Mug, Stainless Steel Insulated Tumbler, 12oz Reusable Coffee Mug with Lid, Christmas Gifts for Women Men, Stocking Stuffers, Coffee Cup for Home Office Outdoor Sport Water Bottle.\nstore: Otrugfv\nfeatures: 【MINI SIZE COFFEE TRAVEL MUG】380ml/12oz capacity is a portable travel mug when you are on the go.It is still lightweight even it is full of beverages.It is suitable for most coffee machines.This reusable stainless steel coffee cup is one-key lock, sealed and leak-proof, and can be turned 180 degrees without water leakage, easy to clean. 【DOUBLE WALL & INSULATED COFFEE TUMBLER】Double-walled vacuum insulated stainless steel coffee mug body ensures that it has the perfect performance to keep the temperature.It also prevents heat transfer to the outer wall of the cup to burn your hand.The tight-fit sealed lid can help maintain your drinks at the right temperature for hours, much longer than typical ceramic ones. Under normal temperature, the insulated tumbler can keep your drinks hot for 6 ...\n\nid: I02326\ntitle: Fuyoda Replacement Parts Accessories for iRobot Roomba i3 i3+ i4 i6 i6+ i7 i7+ i8 i8+J7 J8 /Plus E5 E6 E7 I,E &J Series Vacuum Cleaner 10 Filters,10 Edge-sweeping side brushes,2 Sets of Roller Brushes\nstore: Fuyoda\nfeatures: FIT MODELS- This replacement parts is perfectly compatible with iRobot Roomba i7 i7 Plus i7+(7550) i8 i8 Plus i8+(8550) i3 i3 Plus i3+(3550) i4 i4 Plus i4+(4552) i6 i6 Plus i6+(6550) e5(5150) e6(6134, 6198) E7 vacuum cleaner, which is precisely matched and easy to install. HIGH VALUE PACKAGE- Replacement kits for Roomba i7 replacement parts include 2 set of surface rubber brushes, 10 high-efficiency filter replacements, 10 edge sweeping brush for roomba e and i series, and a cleaning brush. HIGH-EFFICIENCY REPLACEMENT KITS- This Vacuum cleaner accessories is made with high-strength and environmentally friendly materials. The vacuum angle brush is specially designed with an angle of 26 degrees. The vacumm rubber brush can effectively clean a large area and work together to help thoroughly ...\n\nid: I28114\ntitle: Blomus Menoto Wide Towel Rack\nstore: Blomus\nfeatures: Minimal assembly required Extra wide to accommodate towels Heavy polystone base keeps towel rack steady Perfect indoors or outdoors\n\nid: I33828\ntitle: Discovery World Furniture Full Bookcase Bed with 12 Drawers Merlot\nstore: Discovery World Furniture\nfeatures: The bed is constructed from solid Pine. No MDF or particleboard is used. The two 6 drawer underbed storage units are constructed from solid wood. The drawers feature European roller drawer glides with a positive stop, which prevent the drawers from falling to the ground if pulled out too firmly. The headboard features two shelves (one on each side). A slat kit is included, making this bed mattress ready. No need to purchase a bunkie board or box spring. The door on the footboard of the bed provides access to a large area that can be used for additional hidden storage. The space measures 83\" x 20\" in the full bed version with 12 drawers (6 drawers on each side)\ndescription: The Discovery World Furniture Staircase Bunk Bed with Twin Trundle provides plenty of storage space for clothing, toys, books and more! The stair unit provides the child with an easy and safe way to access the upper bed.\n\nid: I43008\ntitle: Orimade Sink Caddy Organizer with Drain Pan Kitchen Countertop Dish Sponge Brush Soap Holder SUS304 Stainless Steel\nstore: Orimade\nfeatures: Exquisite Design: This ideal sized organizing sink caddy rack provides enough space to hold kitchen accessories. Perfect to keep your dishwashing detergent, sponges, washcloths, and dish brushes organized and in one convenient place. Dry Fast: Hole design at the bottom allows water to drain out, no any wet spots on your counter. Sponges and tools dry quickly and completely in between uses. Keep sponges and scrubbers clean for a healthier, more sanitary kitchen. The removable drain pan protects your countertop from water stains. Rustproof and Easy Clean: Strong SUS304 stainless steel construction ensures the sink caddy is rustproof and waterproof. It's also easy to care - wipe clean with damp cloth or put it in the dishwasher. Save Sink Space: Keep your countertop clean, tidy and mess free ...\n\nid: I40606\ntitle: V-More Peony and Butterfly Decal Frosted Glass Candle Holder Votive Candle Holder Tealight Holder 3.54-inch Tall for Home Decor Wedding Party Celebration (Set of 3) (Frosted Peony)\nstore: V-More Candle Holder\nfeatures: ❤ QUALITY MATERIALS: Made from durable glass. This ensures that they will last in tiptop condition for years to come. ★ (Set of 3) ★ ❤ ANTIQUE DECAL DESIGN: The glass is frosted with a decal of peony and butterfly tightly attached to the surface of the glass by some special craft. It’s so beautiful and can easily match with any event or decorative style. When you light up the candles, the warm light throughout the pattern makes you feel romantic and joyful. ❤ MODERATE SIZE: These candle holders measure 3.14”L X 3.14”W X 3.54”H, and can hold both regular tealights and votive candles. 3 each set. ❤ FOR WEDDING CELEBRATION & PARTY & SPECIAL OCCASIONS: Absolutely beautiful and unique way to add elegance and a bit of glamour to your wedding. Decorate your tabletop beautifully and affordably ...\ndescription: Our glass candle holders are made from durable glass frosted with a decal of peony and butterfly. They come as a set of 3 and can hold both votive candles and tealights well. The size is moderate with the dimension of 3.14”L X 3.14”W X 3.54”H. These glass candle holders look antique and beautiful, but have so many uses, not only for your wedding, party and special occasions, but also for your home - a timeless and stunning addition to any decor! They add elegance and romance to your wedding ...\n\nid: I05668\ntitle: Steinzeit Design Tea Pot (44 oz) - Premium Ceramic Teapot with Infuser for Loose Tea - Black Teapot Ceramic with Removable Strainer\nstore: Steinzeit\nfeatures: 🫖 ROBUST CERAMIC - has better heat retention and is much more stable than fragile glass. Compared to stainless steel, ceramic does not absorb annoying odors. 🫖 THE MATERIAL WONDER CERAMIC - is based on natural raw materials and is completely recyclable. This durable material is free of toxic substances and perfect for people and the environment. 🫖 UNIQUE DESIGN - The impressive pattern of the matte black reactive glaze is created naturally during the firing process. This makes each teapot absolutely unique. 🫖 HIGH QUALITY TEA SIEVE - made of rust-resistant 304 stainless steel. Is ideal for loose tea and pieces of fruit. It is easily removable and reaches the bottom of the teapot. 🫖 MONEY BACK GUARANTEE - if you are not 100% satisfied with your WALDWERK tea pot, we will immediately ...\n\nid: I02585\ntitle: AmazerBath Shower Curtain Rod, 201 Stainless Steel Adjustable Spring Tension Curtain Rod, Rust-Resistant Curtain Rod Bathroom Rod, 42-72 Inches (Bronze)\nstore: AmazerBath\nfeatures: Thick stainless steel shower rod is rust-resistant and durable Inside and outside tube diameter: 0.85 inches / 1.0 inches. The end of the shower curtain rod is detachable, you can match the hooks and shower curtains you want Adjustable length of 42 inches-72 inches easily fits most shower stalls Easy-to-install tension mounting. No cutting, drilling or tools necessary to install rod Apply for all surfaces, include both smooth and rough surface like wallpaper wall, tile wall, wooden frame, etc. Blends with bathroom decor and hardware\n\nid: I44094\ntitle: 8 Pieces Silicone Straw Tips Cover Reusable Drinking Straw Lids Sunflower Cherry Blossom Rainbow Cat Paw Straw Cap Cover for 6-8 mm Straws Anti-dust Straw Tips Plugs\nstore: Patelai\nfeatures: Safe and reliable material: straw cap covers are made of BPA free silicone material, non-toxic, no smell, safe for long-term application, reusable and can be easily cleaned after usage, saving your time 8 Adorable designs: the package comes with 8 pieces straw tips covers, including shapes of cherry blossom, sunflower, rainbow and cat's paw; These cute straw covers can decorate your straw cups and kids and adults will love them Wide match: silicone straw covers are heat resistant, can withstand the temperature from -40 - 480 degree Fahrenheit (-40 - 230 Degree Celsius); They are suitable for straws with a diameter between 7 mm and 8 mm, fit your straw cup, stainless steel straws, etc. Practical straw tips cover: these straw lids are dust-proof, sealed and splash-proof, especially suitable ...\ndescription: 8 Pieces silicone straw tips cover reusable drinking straw lids sunflower cherry blossom rainbow cat paw straw cap cover for 6-8 mm straws anti-dust straw tips plugsFeatures:Exquisite decorations:Silicone straw tips lids are nice for decorating your straw cup, making your cup cute and stylish, dust-proof, sealed and splash-proof, essential for outdoor activities.Nice gifts:Silicone straws are the nice gifts in most occasion, nice for family or children's party celebrations and trendy for a ...\n\nid: I02959\ntitle: Stainless Steel Manual Can Opener with Soft Grips Handle, Ergonomic Smooth Edge, Safety Feature Prevents Sharp Edges and Cuts - Ergonomic Soft Grips Handle,,Lid Lifter That Won't Touch Food - Black\nstore: Huiyan\ndescription: ▶SMOOTH AND SAFE EDGE CUT： Can opener cuts the can’s lid efficiently from the side in a smooth, clean manner without leaving jagged sharp edges, smooth and no sharp edge cover, protect ensure your fingers safe. safe to use can opener by yourself and even your children. ▶HIGH QUALITY： Can opener is made from food safe stainless steel blade and extremely durable sturdy. ensuring can opener won't rust or break over the time. ▶EASY TO USE： Can opener with ergonomic design, easy turning knob and a ...\n\nid: I35237\ntitle: GE WB06X10704 Shaft Turntable for Microwave\nstore: GE\nfeatures: WB06X10704 1 year manufacturer warranty Genuine GE factory part Model number: WB06X10704\n\nid: I46819\ntitle: Oscar Mayer 2 Slot Hot Dog and Bun Toaster with Mini Tongs, Hot Dog Toaster Works with Chicken, Turkey, Veggie Links, Sausages and Brats, Yellow\nstore: Nostalgia\nfeatures: GREAT TASTING: Toasts up to 2 delicious, regular-size or extra-plump hot dogs and two buns at the same time for a meal everyone loves QUICK & EASY: Place your hot dogs and buns into the toaster, choose your settings, and press down lever to start cooking. Your food will be ready in no time ADJUSTABLE SETTINGS: Adjustable toasting timer and stop toasting button allows you to toast your hot dogs and buns to your preferred doneness HOT DOG CAGE & TONGS: Keep hands safe and avoid burns when removing hot dogs by using the included hot dog cage and mini tongs CRUMB TRAY: Slide out the crumb and drip tray when done toasting for easy and mess-free cleaning EASY STORAGE: Wrap the appliance cord underneath the base of the unit for tidy storage WORKS WITH OTHER DOGS: Also works with pre-cooked ...\ndescription: Keep things quick and easy while preparing a meal everyone loves. The large hot dog cage fits two regular-size or extra-plump hot dogs. Adjust the heat setting to toast hot dogs to your preference. When done, easily remove the hot dog cage using the included mini tongs. Add your favorite hot dog toppings and enjoy!\n\nid: I48971\ntitle: Pulse Brands Engagement Photo Prop Sign - My Humans are Getting Married - Engagement Gifts - Bride to Be - Engaged - Engagement Gifts for Couples\nstore: Pulse Brands\nfeatures: Perfect for an engagement photo announcement to family and friends! Large, clear, and easy to read font. Size: 8.25 in x 8.62 in (length x width) A fantastic engagement gift or bridal shower gift for any pet lover! The ribbon can easily be cut and retied for the desired length. 100% SATISFACTION GUARANTEED! - We are so confident about the quality of our products, we will refund your purchase if you are not satisfied.\ndescription: 100% SATISFACTION GUARANTEED! - We are so confident about the quality of our products, we will refund your purchase if you are not satisfied. Perfect sign for your dog or cat to use on your wedding day. Fantastic photo prop to be sure to include your furry family member in your wedding photos. Size: 8.25 in x 8.62 in (length x width)\n\nid: I19244\ntitle: Fox Run Home Canning Tool Set, Red, 3.5 x 11 x 6 inches, 5-Piece\nstore: Fox Run\nfeatures: DUABLE DESIGN: This canning set is made from sturdy, heat-resistant plastic and features metal construction. Sure to serve you well for many years to come. PUT THE \"CAN\" IN CANNING: 5 piece set includes canning funnel, tongs, jar lifter, bottle wrench, and magnetic lid lifter. You need it? We've got it. HELPFUL HANDLES: Tools feature stay-cool, non-slip grips for safe, comfortable use. ESSENTIAL SET: This set is all the necessities for home canning and preserving fresh produce. MEASUREMENTS: This set weighs 1.2 pounds and has dimensions of 3.5 x 11 x 6 inches.\ndescription: Add this convenient set from Fox Run to your canning preparation. Featuring five tools that will make preserving a little easier -- a jar lifter, magnetic lid lifter, plastic funnel, jar & bottle wrench, and tongs, so you can safely handle any preserving task. With vinyl coatings that provide a comfortable, stay-cool, nonslip grip. Plus, the plastic funnel comes complete with a small spout and wide mouth to prevent splattering. The perfect solution to make your yearly canning rituals as safe ...\n\nid: I10631\ntitle: Southern Homewares Star Napkin Holder Rustic Chrome Finish\nstore: Southern Homewares\nfeatures: ORGANIZED AND READY! - Star napkin holder helps keep your surface neat and tidy. RAISED BASE! - Prevents unused napkins from getting dirty with a slightly raised base. CLASSY BRONZE FINISH! - Decorative design that blends in with most room styles. HOLDS MANY NAPKINS! - Provides room for enough napkins to ensure cleanliness at an arm’s reach. OVERALL DIMENSIONS - 5.25” x 1.5” x 5.6”\ndescription: This Southern Homewares decorative Star shaped napkin holder looks great on any home or restaurant table. Featuring a classic chrome finish, This holder keeps your napkins organized and ready to use. The napkin holder's base sits off the surface so that your unused napkins stay clean and dry. Star napkin holder is tall enough to keep napkins upright without slouching over the edges. You can also use it to hold other items such as folders, cards, and more. Or, use as a caddy to move from one ...\n\nid: I25411\ntitle: CozyBath Bamboo Shoe Rack, 4 Tiers Shoe Organizer for Closet, Sturdy Boots Shoes Storage for 20-24 Pairs, FreeStanding Shoe Shelf with Removable Pocket for Entryway Bedroom Front Door\nstore: CozyBath\nfeatures: 100% Bamboo Full panel bamboo shoe rack: The shoe racks feature a full panel design that allows all types of shoes to be placed and can prevent high heels from falling. In addition, there is also room for high boots. It really meets your whole family's needs for storing shoes and provides a good aesthetic to your home. Large capacity shoe organizer: The closet shoe rack has a large capacity to help save space (32.9\" length x 11.8\" width x 25.2\" height). The 4-tier shoe rack features six sections for storing shoes and small items. The extra space at the bottom can be used to store and organize up to 20-24 pairs of adult or children's shoes, which can help to tidy up your space. Sturdy bamboo shoe rack: Our entryway shoe shelf is made of solid bamboo, which has better toughness and high ...\n\nid: I10473\ntitle: Sarah Peyton Convection Cooled 10-Inch Firm Support Memory Foam Mattress, Twin\nstore: Sarah Peyton\nfeatures: The\"Convection Cooled\" memory foam mattress is composed of a unique, ventilated design to keep you cool throughout the night Wake up feeling refreshed and ready for the day with this mattress smart design The mattress is comprised of three different layers which, together, combine to make a peaceful sanctuary every night The top 2.5-inch contains plush memory foam that cradles you to sleep. The 3-inch \"Convection Cooled\" core layer has passages which displace warm air with cool air making the mattress cooler than others. The high-density base layer is 4.5-inch and provides long-lasting support eliminating back pain and motion transfer\ndescription: The Sarah Peyton Memory Foam Collection caters to all body types with its high-quality memory foam mattresses that provide both supreme comfort and support. Ease onto lush memory foam which conforms and responds to the curvature of your body for total relaxation.\n\nid: I38677\ntitle: 12\" Dial Thermometer Homebrew Brew Kettle Brew Pot\nstore: Home Brew Ohio\nfeatures: Brewcraft 12\" SS Dial Thermometer Homebrew Brew Kettle Brew Pot Easy To Read Numbers Has Clip To Attach To Brew Pot\ndescription: This dial thermometer has a large face and a 12\" probe that gives quick and accurate readings. Monitor the temperature easily by using the metal clip to attach to the lip of the mash tuna or boil kettle. Reads temperatures from 0 to 220 degrees Fahrenheit in two degree increments.\n\nid: I29084\ntitle: Mailbox Art Deco Style Sign Plaque for Home or Office Decor, Mount to Door or Wall, Choose Silver or Brass Colored Finish - Handmade in the USA\nstore: Medallurgy\nfeatures: GET THE PERFECT ART DECO SIGN FOR YOUR HOUSE OR BUSINESS: Forget about plain, boring signs. These modern looking Art Deco style signs for home or business are exactly what you need! Be sure to purchase a directional arrow too if you need to point someone in the right direction. HIGHLIGHT YOUR MAILBOX: Does your substitute mail carrier have a hard time finding your mailbox? This striking Art Deco “MAILBOX” sign will get their attention. HARDWARE INCLUDED: Two mounting screws will be included with each sign. PRODUCT MATERIAL & DIMENSIONS: Made of strong ABS plastic to last a lifetime. Width- 7\" Height- 1 3/4\" MADE IN AMERICA: These signs are made right here in the USA. Don't wait for an overseas shipment.\ndescription: GET THE PERFECT ART DECO SIGN FOR YOUR HOUSE OR BUSINESS: Forget about plain, boring signs. These modern looking Art Deco style signs for home or business are exactly what you need! Be sure to purchase a directional arrow too if you need to point someone in the right direction. HIGHLIGHT YOUR MAILBOX: Does your substitute mail carrier have a hard time finding your mailbox? This striking Art Deco “MAILBOX” sign will get their attention. HARDWARE INCLUDED: Two mounting screws will be included ...\n\nid: I05674\ntitle: Gifts for Mom from Daughter, Son, Kids - Mom Gifts, Mother Gifts, Mama Gifts - Mothers Day Gifts, Mom Birthday Gifts - Gift for Mom - New Mom Gifts for Women - 4-in-1 Mom Tumbler - 16Oz Can Cooler\nstore: Vvisually\nfeatures: GIFTS FOR MOM FROM DAUGHTER, SON: Let's create a hilarious moment for your mother with this Can Coozie Insulated 4 In 1. Your mom will definitely laugh so hard when drinking coffee in this Mama Can Cooler every day. Suitable for Gifts for Mom Who Has Everything, Mom and Daughter Gifts, Gifts for Your Mom, Mom Gift, Gifts for Mother, Mother and Daughter Gifts, Gifts for Mother in Law, New Mom Gifts for Women, ... MOM GIFTS FROM DAUGHTERS SONS ON ANY OCCASION: Let's make her important events meaningful, happy and memorable with our Mom can cooler. She will be surprised and delighted when receiving it. Ideal for Mom Birthday Gifts from Daughter Son, Birthday Gift for Mom, Mother Day Gifts from Daughter Son or any normal day you want to make her feel special PREMIUM MATERIAL CAN COOLER: ...\n\nid: I35406\ntitle: Ergonomic Kneeling Chair, Adjustable Height for Home Office Computer Desk, Improve Posture, Rollers, Angled Knee Stool, Healthy Seating for Healthy People\nstore: HEALTHY HAPPY LONG LIFE\nfeatures: MODERN DESIGN TO IMPROVE POSTURE -This kneeling chair can adjust the angle of your lower body to ease the weight placed on your lower back in a conventional chair. Active sitting at a 90-degree angle achieves this with a little help from the knee pads to keep you from tilting too far forward while you’re working away in ergonomic comfort. ADJUSTABLE HEIGHT back posture chair - Easy to reach side-lever adjusts the height of your chair from 20 inches to 23 inches. No need to get up repeatedly to adjust your seat. Stay comfortably seated while you get the perfect ergonomic positioning for you. The ergonomic office chair has 4 well built casters allowing you to move around in the chair easily, with two of the wheels lockable to prevent unwanted movement. LIFETIME 100% SATISFACTION GUARANTEE, ...\n\nid: I06346\ntitle: Yankee Candle Large 2016 Limited Edition BLACK MAGIC Jar Candle for Halloween\nstore: Yankee Candle\ndescription: Yankee Candle Large 2016 Limited Edition BLACK MAGIC Jar Candle for Halloween\n\nid: I35358\ntitle: Craftwize Mr and Mrs Sign - Brown (Wedding Gift Box Included), 2021 Large ~ Unique Wedding Sign, Newlywed Gift, Mr and Mrs Gifts, Wedding Table Decoration\nstore: Craftwize\ndescription: Looking for newlywed gifts for couples? Well, look no further! The Mr and Mrs wooden sign by Craftwize is one of the best wedding gifts for couples unique. With dimensions of 14 in. x 4.25 in. x .8 in. it is the ideal size as a photo prop and to compliment the head table. Made of solid cedar wood with white letters this beautiful sign has just the right amount of distressing and comes with a 1 inch saw tooth hook attached for easy hanging. Each sign is carefully packaged in foam so that during ...\n\nid: I39510\ntitle: Spring Home Flamenco Gypsy Ruffled Sheer Shower Curtain (White)\nstore: spring Home\nfeatures: Ruffled sheer fabric Shower Curtain ruffle shower curtain Another Great Product From spring Home ruffle sheer shower curtain size approx : 72 inch x 72 inch The 100% poly voile fabric is smooth to the touch and elegant in its draping. This curtain is gorgeous and rare to find. Original brand name. 100% polyester fabric machine wash\ndescription: This sheer curtain is gorgeous and rare to find. Original brand name. The curtain has a gorgeous patterned which lightens up this moody, masculine swath. The 100% poly sheer fabric is smooth to the touch and elegant in its draping... so fresh and modern look! 100% polyester fabric machine wash 100 % polyester sheer fabric .Sheer 100% Polyester (with layered voile ruffles)\n\nid: I03327\ntitle: FOMANSH Under Cabinet Wine Rack, Organization and Storge Rack for Bottles, Under Cabinet Organizer for Liquor Bottle, Decor Kitchen Wall Mounted Wine Bottle Holder,Metal Black\nstore: FOMANSH\nfeatures: ▶【Save Space】: Chic Space Saver Solution. Bring your bottle out of the wine cellar, pantry cabinet, or kitchen shelf to free-up space for other kitchen essentials and create additional storage unit in your kitchen cabinet！ ▶【Neat Design and Widely Application】: Simple pragmatism perfect for any home decor.This decorative unit will keep your kitchen or mini-bar neat and tidy.The wine rack can be used at home, kitchen, pantry, cabinet, dining room, basement, countertop, bar or wine cellar. ▶【Durable Material】: This kitchen storage solution is built by high-quality iron, rustless, solid and sturdy. And sturdy enough to hold a sufficient amount of weight, without worrying it will fall or break. ▶【Sturdy Storage】: Your special wine or alcohol bottle collection deserves a better treatment! This ...\n\nid: I21235\ntitle: 3 Inch Mini Photo Album, Heart Hollow Card Binder Photo Album Kpop Photo Card Holder with Pendant 40 Pockets (purple plaid)\nstore: YAHUIPEIUS\nfeatures: Size: 8.5*11*2.6cm/3.3*4.3*1inch. Inner page size of album: 6.4*9.5cm/2.5*3.7inch. Enough Capacity: This photo card holder book with 40 pockets and 1 piece of plastic bear pendant, which can be put into use separately or in combination to meet your daily use and replacement demands. Design Features: The photo card binder is designed with a hollow heart shape at the center, delicate and adorable, so that you can see the picture inside clearly through the hollow, leaving you a nice using experience. Occasion: This photo card holder can be used to collect your favorite star photos, an unique and beautiful gift idea for a range of celebrations including Christmas, mothers' day, thanksgiving day, wedding guest book, photo storage, travel record, baby shower, birthday, family gathering etc. ...\ndescription: With exquisite craftsmanship and attractive appearance, the mini photocard binder is considered as an ideal present for your friends, family members, neighbors, colleagues, etc.\n\nid: I38322\ntitle: Viwehots Dish Drying Mat-Silicone Draining Mat, 15.55x11.73 Inches Non Slip Counter Top Mat, Easy to Drain and Clean Large Sink Mat, Heat Resistant Hot Pad Color Burgundy\nstore: Viwehots\nfeatures: FOOD-GRADE SILICONE&PERFECT SIZE - Silicone dish drying mat was made from 100% BPA free <br>food grade silicone, non-slip, flexible enough to comfortably grab cups, dishes, pans or other kitchen utensils. MULTI FUNCTIONAL SILICONE DRYING MATS - Use it as a dish drying mat, kitchen tools mat, multi tools mat, <br>table mats, hot pads, big placemat, countertop mat, workshop protector, notebook mat, Protects stove top, table top,workshop or counter top or anywhere <br>you need extra grip or exteme heat, cold or dry protection. LIGHTWEIGHT & DISH DRYING MAT - The new drying mat released unique edition <br>distributes heat to better protect your table or counter from drying, burn or hot things. SAFE TO USE IN ALL SITUATIONS - Silicone dish drying mat with stands extreme temperatures <br>from ...\ndescription: Viwehots dish drying mat small features: Made of 100% food grade silicone, BPA free . No small and nontoxic, can be touched food directly, keep you and your family health. Applicable temperature : -22 to 480 degree Fahrenheit. Stain and odor resistant Non-slip texture Soft feeling Durable Flexible Waterproof Dishwasher safe Easy cleaning: simply hand-wash drying mat or toss it into the dishwasher. Roll up and store away . Size: 15.55x11.73 Inches Color: Burgundy Silicone dish drying mat ...\n\nid: I43249\ntitle: HASKO accessories - Shower Caddy with Suction Cup - 304 Stainless Steel 2Tier Basket for Bathroom - Rustproof (Chrome)\nstore: HASKO accessories\nfeatures: CORROSION RESISTANT SHOWER CADDY: Rustproof and corrosion resistant construction prevents rusting. Shower Caddy is made up of Chrome plated stainless steel. NO TOOLS, NO DRILLING, NO SCREWS, NO HOLES: With the suction cup technology, it becomes extremely easy to install bathroom and kitchen accessories – simply press the suction cup against a clean flat surface and twist the knob until it is fully tight. SUPER SUCTION SISTEM - Holds up to 22 lbs. ATTENTION - Suction will not work over grout lines or on porous surfaces such as: WOOD, unfinished MARBLE, GRANITE, porcelain, wallpaper, natural stones (such as Travertines), painted wall & any surface that is bumpy, etc... 100% RISK-FREE SATISFACTION GUARANTEE – We also offer you 100% risk-free satisfaction guarantee to let you buy with ...\ndescription: Do you want to install a premium quality Shower Caddy but do no want to drill holes in the wall or damage the tiles? Are you looking for a Shower Caddy that can be easily removed from one point and installed at another one based on the best location identified from your experience over time? Well, we have an incredible solution to all your problems and you will love it for its many incredible features and benefits: HASKO Accessories Suction Cup Shower Caddy ☆ Durable Construction : Since it is ...\n\nid: I22632\ntitle: Digital Pocket Scale 50 x 0.001g, Mini Jewelry Gold Lab Carat Powder Weigh Scales with Calibration Weights Tweezers, Weighing Pans, LCD Display\nstore: RASSE\nfeatures: 【MULTIFUNCTION&WIDELY APPLICATION】This digital milligram scales can be used in various measurements. Digital scale can weigh up to 50g in 0.001 gram increments. It means gram scale can be used as a Jewelry scale, Lab scale, Carat scale, Diamond scale so that milligram scales can weigh gold, powder, gemstones, medication, pills accurately. The LCD screen Will display readings in g / oz / dwt / ct / gn / tl. With weight scale's mini size, milligram scales can go anywhere with you in your pocket 【TARE AND PCS FUNCTION】The weigh digital milligram scales with 2 buttons is easy to use. Tare button subtracts container weight to zero out the jewelry scale so you measure what you want; perfect for jewelry or carat scale weighing , powder scale or other small things weighing. The PCS function gives ...\n\nid: I33201\ntitle: Burton & Burton Porcelain Fishing I Love It When Mug\nstore: burton+BURTON\nfeatures: A AWESOME GIFT==>Perfect for any friend or relative...it is the gift that will keep on gifting the whole year through. MICROWAVE AND DISHWASHER SAFE==>Made from food grade safe ceramic, this is both microwave and dishwasher safe and free from any chemicals. MULTIAGE USE==>With easy-grip handle, this coffee mug is suitable for left-hander and right-hander people, non-slip bottom design is more convenient for daily use, make the healthy choice. FOR EVERY SPECIAL MOMENT==>This wine glass is suitable for outdoor barbecues, overseas trips, business trips and offices, travel parties, but also for beach vacations with friends, anniversaries with your wife, and birthday parties with your father. HUMANIZED AND FASHION DESIGN==>Each cup has different patterns and textures, which are designed by ...\ndescription: ❤PRODUCT DETAIL SPECIFICATION: Condition: New Pattern mode: Single-sided printing Material: Highest quality ceramics Capacity: 11 Ounces Packing: One elegant gift box ❤Why choose us? Exquisite box design with cute mug is the first choice for gift High quality ceramics Microwave and Dishwasher Safe ❤Looking for a quality personalized gift? A mug that is personalized is so much more meaningful than a standard mug. Its a fact, people love receiving tailored gifts made just for them. The feeling ...\n\nid: I46624\ntitle: MORILS WDT Espresso Tool, Espresso WDT Stirrer for Barista, 0.35mm 10 Needles Type Espresso Coffee Stirring Distribution Tool Nature Beech Wood Handle with Stand Professional Hand Distribution Tool\nstore: MORILS\nfeatures: 10 Thin Needles: Our 10 pins WDT is made by food safe 0.35mm stainless steel needles, 10 pin WDT distributor more easily break any clumps by stirring the grounds, and more even extractions and reduced channeling, is a must-have espresso coffee tool. Professional Barista WDT Tool: MORILS espresso stirrer is made espresso distribution tool for baristas, used by professional baristas to stir coffee after placing it inside the portafilter, which can bring a more comfortable experience for baristas. Premium Wood Stand & Handle: Our espresso stirrer handle and stand are made of top grade beech wood. Not only is it very durable but the beautiful wooden grain will look great with the rest of your espresso accessories. Great Gift Idea For Home Barista: This coffee stirring distribution tool is a ...\n\nid: I43216\ntitle: Signature Design by Ashley Centiar Urban Industrial 23.75\" Counter Height Bucket Seat Barstool, 2 Count, White\nstore: Signature Design by Ashley\nfeatures: SET OF TWO BAR STOOLS: Two-toned, sleek and totally handsome. It's simply a treat for the eyes. These industrial accent stools are a sophisticated addition for your personal at-home bistro HANDSOMELY CRAFTED: Contoured faux leather bucket seat sits atop a tubular metal base, so it looks as good as it feels. Padded backrest, sturdy footrest and sled-style legs add to the appeal MID-CENTURY INSPIRED: These counter-height bar stools with bucket seats upholstered in white faux leather upholstery and tubular metal bases in a black finish have a charmingly vintage tone CASUAL KITCHEN BARSTOOLS (SET OF 2): Dimensions-21.25 x 19 x 34 inches. Seat height- 24 inch ASSEMBLY REQUIRED: Easy-to-follow instructions and hardware included\ndescription: With its distinctive contoured bucket seat and tubular metal base, this bar stool serves up a fresh twist on mid-century inspired style. Contrasting white faux leather upholstery adds to the aesthetic. What a timeless look for eat-in kitchens and casually cool dining rooms. From the minimalist to the brash, we offer bar stools in a range of styles so you can always find the perfect piece for your space. Combining the latest trends and technology with unmatched prices and quality, we're your ...\n\nid: I32064\ntitle: Mr. Root Beer 20041 Home Root-Beer-Making Kit +FREE Refill Kit Value PACK!!!\nstore: Mr. Beer\nfeatures: Root-beer-making kit offers a fun way to brew 2 gallons of creamy old-fashioned root beer at home Also provides 1 packet of brewery wash, 4 1-liter bottles with caps and labels, and 1 funnel Instruction sheet and fun guide offer easy tutorials; additional root-beer refill packs INCLUDED! VALUE PACK! INCLUDES FREE REFILL KIT\ndescription: The most complete root beer making kit. Includes root beer mix, flavor crystals, root beer yeast,brewery wash, bottles, funnel, and root beer guide/instructions. Also includes a free refill! Fun, simple, and economical, makes 2 gallons Excellent gift item Rootbeer that is naturally carbonated Smoother creamier taste Flavor is more like old fashioned root beer.\n\nid: I15177\ntitle: Violet Linen Legacy Damask 60\" X 15\" Window Valance - Brown\nstore: Violet Linen\nfeatures: 100% Polyester Imported Update your home decor with this attractive damask Window Valance . Requires standard or decorative curtain rod and brackets for hanging (not included). Each valance is measured 60\" by 15\" , Available in Beige , Green, Burgundy and Brown color options. 100% Polyester, Machine Washable, Imported .\ndescription: Update your home decor with this attractive damask Window Valance .\n\nid: I49753\ntitle: Update International (IM-800) Demitasse Spoons - Imperial Series [Set of 12]\nstore: Update International\nfeatures: Imperial series demitasse spoon Constructed of extra heavy-weight 18/10 stainless steel Mirror-polish finish that is excellent for anyone looking to create a refined yet inviting setting Classic pattern that is both decorative and elegant; adds a distinguished touch to any dining area Measures 4-3/4-inch length\ndescription: The Imperial series demitasse spoon is constructed of extra heavy-weight 18/10 stainless steel and have a mirror-polish finish that is excellent for anyone looking to create a refined yet inviting setting. Classic pattern that is both decorative and elegant. The Imperial series adds a distinguished touch to any dining area. Measures 4-3/4-inch length by 2.5-mm thickness.\n\nid: I01721\ntitle: Furniture of America Contemporary Glass Top Coffee Table, 54\" x 17.75\" x 26.25\", Black\nstore: Furniture of America\nfeatures: Striking Contemporary inspired design 8mm Beveled tempered glass top, oval design support High-gloss lacquer finish, available in Black or White Materials: Tempered glass, wood, wood veneer Overall product dimensions: 17.75\"H x 47.25\"W x 23.625\"D\ndescription: Polished and sleek, this Contemporary style coffee table is sure to enhance the beauty of any home. An 8mm tempered glass table top rests upon an oval design support for striking appeal. The high-gloss lacquer finish lends a polished look. Available in Bl"
+   }
+  ]
+ },
+ "output": {
+  "model": "gpt-4o-mini-2024-07-18",
+  "finish_reason": "stop",
+  "content": "{\"I02163\":{\"reviews\":[\"This travel mug is perfect! I take it to work every day, and it keeps my coffee hot for hours. The lid is super tight, so no leaks at all! It's also a nice size—fits in my cup holder easily. Really happy with it!\",\"My husband got this as a gift, and it’s been a game changer for our mornings. It holds just the right amount of coffee, but I wish it was dishwasher safe. Still, it looks great and feels high quality!\",\"I ordered this for my outdoor adventures. While it keeps drinks hot, I found it a bit heavy when full. The design is sleek, but it could use a few more color options. Overall, decent mug!\",\"I had high hopes for this insulated mug. While it looks nice and doesn’t leak, it doesn’t hold heat as long as I expected, only a few hours. It’s okay, but not the best. Probably would not buy again.\",\"Pretty cute travel mug! I love that it's stainless steel and lightweight. I do have to hand wash it, which is a bummer, but it’s been doing a great job on my coffee runs!\"]},\"I02326\":{\"reviews\":[\"These replacement parts are fantastic! The filters fit perfectly in my Roomba and the cleaning is so much easier now. Installation was a breeze, and they really clean the floors well! Highly recommend!\",\"I got this set for my iRobot and while most pieces work, a couple of the brushes didn’t fit as well as I wanted. Overall a good value, just be cautious with sizing.\",\"These replacement accessories are a game changer! I noticed a big difference in how well my Roomba cleans after using these. Great deal and super easy to replace! Very satisfied.\",\"Honestly, I wasn’t sure if these would do much, but they totally exceeded my expectations! The suction is stronger and it picks up dirt way better now. Highly recommended for any Roomba user!\",\"I think some of the parts are okay, but I didn’t get the results I wanted. My Roomba still misses spots, and I’m not sure if it’s the machine or the products. Mixed feelings here.\"]},\"I28114\":{\"reviews\":[\"I love this towel rack! It looks perfect in my bathroom and holds plenty of towels without tipping. It doesn’t take up much space, and the design is really modern. Worth every penny!\",\"The design is sleek and fits well in my small bathroom, but I wish the base was a bit heavier. Sometimes it wobbles if I’m not careful when grabbing a towel.\",\"Great product! It holds multiple towels easily and looks so stylish. Minimal assembly was needed and fitting it in my cramped space was easy! Five stars from me!\",\"It's a good towel rack, but I expected it to be a little sturdier. It does the job, but I've had to adjust it a few times after bumping it. Overall decent for the price.\",\"I'm really disappointed with this towel rack. It seems flimsy, and I don’t think it will last long in my busy household. I guess you get what you pay for.\"]},\"I33828\":{\"reviews\":[\"We purchased this bed for our kids, and they absolutely love it! The drawers provide plenty of storage for toys and clothes, and the construction feels solid. Best purchase for a playroom!\",\"I’m really impressed with the quality of this bed! The wood feels sturdy and it was easy to assemble. The under-bed storage is a brilliant idea—I’d buy it again!\",\"The bed has some great storage, but the assembly was a bit confusing. A couple of parts didn’t fit as well as they should have. Overall comfortable, just could be better.\",\"The concept is great, but the bed creaks a little when our kids jump on it, which worries me about durability. It looks nice, but there's room for improvement here.\",\"I really wanted to love this bed. It looks nice but feels cheap in terms of the hardware. Drawers are hard to pull out, which is frustrating for my kids. Wouldn't recommend.\"]},\"I43008\":{\"reviews\":[\"This sink caddy has helped organize my kitchen so much! The removable drain pan prevents puddles on my countertop, which is a huge plus. It fits all my dish tools perfectly! Love it!\",\"It does the job, but honestly, I thought it would be a bit bigger. It works for my sponge and soap but not much else. Still, it’s nice to have everything in one spot.\",\"Great caddy for the price! It’s well-made and looks nice. My only complaint is that it could use a bit more space for larger brushes. Easy to clean and maintain.\",\"The design is cool, but I'm not entirely satisfied. It rusts a bit around the edges and I expected better quality for the price. I wouldn’t buy again.\",\"Absolutely love this caddy! It’s stylish and functional. The drainage feature keeps my sponges dry and clean. Fits perfectly next to my sink! 5 stars!\"]},\"I40606\":{\"reviews\":[\"These candle holders are stunning! The frosted glass and peony design create such a beautiful ambiance when lit. I used them for my dinner party and got so many compliments!\",\"They look gorgeous, but I wish they were a bit larger. They fit just the average tealights well, but the votives seem a little cramped in there. Still lovely though!\",\"Really pretty candle holders! The design is unique, and they add a touch of elegance to any tabletop. Just be careful, glass can be delicate!\",\"I love the aesthetic of these holders, but I found the frosted surface collects dust easily. A little maintenance is required, but worth it for the look!\",\"Unfortunately, I was expecting more from this set. They’re pretty but fragile and one broke during shipping. The remaining ones are nice, though!\"]},\"I05668\":{\"reviews\":[\"This teapot is a dream come true! The ceramic retains heat beautifully, and the infuser is perfect for loose leaf tea. I’m making tea every day now! Highly recommend it!\",\"Love the design! The black finish is sleek and modern. The only issue is that the spout is a bit too narrow for pouring smoothly sometimes. Still a solid pot.\",\"Great pot for brewing tea! I appreciate that it doesn’t retain odors like metal ones. The infuser is very functional, just wish it could hold more tea leaves!\",\"I was excited to try this teapot, but it chipped a little on the first use. Disappointed in the quality, but the tea it brewed was fantastic!\",\"Overall, a decent teapot, but it’s not as durable as I expected. It looks nice but be careful with it—it's fragile. I wouldn’t buy again.\"]},\"I02585\":{\"reviews\":[\"This shower curtain rod is fantastic! Super easy to install with no tools needed. Fits perfectly in my bathroom and feels sturdy enough to hold a heavy curtain. Highly recommended!\",\"I had some trouble getting it to fit, but once it was adjusted, it worked like a charm! Looks nice and does the job. Just make sure to follow the instructions closely!\",\"Good value for the price! It’s rust-resistant and holds my curtain up well. Not sure how it will hold up long-term, but so far, I’m happy with it!\",\"The tension rod is okay, but I find it keeps slipping a little even when tightened. It works for lighter curtains but not the heaviest ones. A bit disappointing. Better options are available.\",\"This rod looks great in my bathroom! Easy to install and blends well with my decor. Gives a good modern feel. Very happy with my purchase!\"]},\"I44094\":{\"reviews\":[\"These straw tips are adorable! I love all the cute designs, especially the cat paw! They fit perfectly on my stainless steel straws and are super easy to clean. Great value!\",\"I thought these would be a fun addition for my kids, but they can be a bit difficult to keep track of since they’re small. Still, the kids love using them!\",\"Cute designs but they don't fit tight enough on some straws I own. They fall off sometimes, which is frustrating. Would be better with a stronger grip!\",\"Very practical! These silicone caps do their job well and keep the straws clean. I toss them in the dishwasher for easy cleaning. Great for picnics!\",\"Really happy with my purchase! These straw covers are colorful and fun. No more dust on my drinks! Highly recommend them, especially for kids!\"]},\"I02959\":{\"reviews\":[\"Awesome can opener! I love how it cuts from the side and leaves no sharp edges. Makes opening cans super easy and my kids can even use it safely. Highly recommend!\",\"While this opener does work well, it can be a bit tricky to get the hang of at first. But once you do, it’s smooth and easy! Definitely a good purchase.\",\"The design is ergonomic and feels good in my hand. I appreciate the safety feature a lot! My only complaint is that it could be a little easier to clean. But solid product!\",\"This can opener is pretty decent. It does its job, but I expected a bit more durability. After a few months, the grip started slipping a little. Still functional, just not great.\",\"I’m disappointed with this can opener. It feels flimsy and doesn’t open all types of cans very well. I’ve had better ones in the past. Wouldn’t recommend.\"]},\"I35237\":{\"reviews\":[\"I bought this turntable shaft for my microwave, and it works perfectly! Easy to install and fits like a glove. My microwave is back running smoothly! Very satisfied!\",\"The shaft was an exact replacement for my old turntable piece. I’m glad I found it as it saves me from buying a whole new microwave. Highly recommend!\",\"This part was just what I needed for my GE microwave. Fits correctly and works as intended. Just be careful during installation—it’s a bit tricky!\",\"Was happy to find a replacement part for my microwave! It works but I did expect it to be a bit sturdier. Time will tell how it holds up.\",\"It’s a decent replacement part, but I was a little disappointed. It seems a bit flimsy and wiggles if you move it too much. Overall, it works though.\"]},\"I46819\":{\"reviews\":[\"This hot dog toaster is a blast! Makes perfect hot dogs every time and the tongs are super handy. I love that both hot dogs and buns cook simultaneously. Great kitchen gadget!\",\"I got this as a gift and it's pure fun! Cooking hot dogs quickly is a delight, but it takes a bit of time to figure out the settings for the perfect cook. Still cool!\",\"Not as great as I expected. It toasts the buns nicely, but the hot dogs can be unevenly heated sometimes. Thought it would be better for the price.\",\"This toaster is a must-have for any barbecue lover! Cooks hot dogs fast and easy. Just pop them in and let it do the work. Perfect for kids!\",\"I’m not impressed with this product. It feels very plastic-y and cheap. It works but doesn’t always cook hot dogs evenly, which is frustrating.\"]},\"I48971\":{\"reviews\":[\"This engagement photo prop was a hit at our shoot! The quality is great, and it looked so cute with our dog holding it. Made for perfect photos. Highly recommend!\",\"I got this sign as a gift for a friend, and she loved it! The size and print are just right for a fun engagement announcement. Thank you for a great product!\",\"While the concept is adorable, I found the ribbon to be flimsy and hard to adjust. It works, but a more durable option would have been nice for the price.\",\"Very cute prop for engagement photos! Make sure to follow the instructions to adjust the ribbon as I found it tricky at first. Overall, very happy with it!\",\"I received this as a gift and while it’s cute, it’s a bit cheap-looking. I love the idea, but it could use a fresher design or better materials. Still, it served its purpose.\"]},\"I19244\":{\"reviews\":[\"This canning tool set is a must-have for anyone who loves preserving! Every tool works well, and I appreciate the grip on the tongs. They make the process smooth!\",\"The set has everything you need for canning. It’s durable and feels well-made. The only downside is that the funnel could be a little bigger, but it does the job.\",\"Great value for the price! I do a lot of canning and found this set to be super handy. The jar lifter is especially useful and easy to handle. Highly recommended!\",\"I think this set is okay but nothing extraordinary. Some pieces feel a bit flimsy and I had trouble with the jar lifter. It gets the job done, though.\",\"Pretty disappointed with the canning set. The funnel didn’t fit well into my jars, and the tongs felt awkward. I expected more from this brand.\"]},\"I10631\":{\"reviews\":[\"I really like this napkin holder! It’s stylish and keeps my napkins clean. The raised base is a smart feature too; it prevents them from getting dirty. Perfect for my kitchen!\",\"The design is cute and fits well with my home decor. However, I wish it had a little more room for more napkins. Overall a pretty good purchase!\",\"It's a charming little napkin holder! I’ve had it for a few weeks and it’s been holding up well. Just wish it came in different colors as I have a colorful kitchen!\",\"I think it’s a nice concept but the chrome finish scratches easily. It still keeps my napkins organized but I expected better quality for the price paid.\",\"This holder does the job, but I’m not crazy about the design. It feels a bit cheap, and I wish it had a more solid build. Disappointed overall.\"]},\"I25411\":{\"reviews\":[\"This shoe rack is such a lifesaver! It holds all my shoes and still looks stylish. It’s sturdy and fits perfectly in my entryway. I love that it’s bamboo!\",\"I appreciate the aesthetic of this shoe rack. It’s spacious and can hold a lot of shoes. The removable pocket is a great touch for smaller items like socks!\",\"It’s good but I had some assembly issues. A couple of screws didn’t fit well, but once it was together, it works fine. Just be careful when putting it together!\",\"Absolutely love this rack! Sturdy and can fit many shoes. The design is sleek and modern, matching my decor perfectly. Highly recommend if you need space!\",\"I’m a bit disappointed with this shoe organizer. It’s not as sturdy as I thought it would be. It holds shoes but feels a bit flimsy when trying to move it.\"]},\"I10473\":{\"reviews\":[\"This memory foam mattress is a game changer! Slept like a baby the first night and woke up without any back pain. The cooling feature works wonders!\",\"Perfect for my kid’s room. The medium firmness is just right and the ventilation keeps it comfortable at night. I might get another one for myself!\",\"Okay, so the mattress is pretty comfy, but I expected it to be a bit thicker. Overall, it’s a decent buy for the price I paid. Just not as plush as I wanted.\",\"Not the best mattress. It’s too soft for my liking and I sink a bit too much. It might work well for someone who prefers that aspect. Just not for me!\",\"I had high hopes for this mattress, but I’m left disappointed. It retains too much heat for my liking, and I wake up sweaty. Wouldn’t purchase again.\"]},\"I38677\":{\"reviews\":[\"This thermometer is excellent! It clips on perfectly and gives quick readings. I use it for home brewing and it’s very accurate. Highly recommend it!\",\"The thermometer works well, but it feels a little flimsy when attached to the pot. It does the job but could use a sturdier clip mechanism for better reliability.\",\"Quite useful for my brewing! It’s easy to read and accurate, but I wish it could read slightly higher temperatures. Still, I’m glad I bought it!\",\"The dial is clear and easy to read, but I find the metal probe can be a bit difficult to clean after use. Overall it’s a good thermometer, just needs some improvements.\",\"I expected a lot from this thermometer, but it didn’t really impress me. It works, but I had a couple of readings that were off compared to my other gauges.\"]},\"I29084\":{\"reviews\":[\"This mailbox sign is just what I needed! It’s clear and stylish and really adds character to my exterior. The quality is great—for the price, you can’t beat it!\",\"Super easy to install with the included screws. The Art Deco design is elegant and attracts attention. I wish it was a bit larger, though. Still, very happy!\",\"I love how unique this mailbox sign is! It really stands out on my mailbox. The quality feels solid and it’s holding up well to the weather. Recommended!\",\"It’s a nice sign but I expected the finish to be a bit more polished. The edges are slightly rough and could be better. Still, it serves its purpose!\",\"I’m not impressed with this sign. The color faded relatively quickly in the sun, and it didn’t hold up as well as I had hoped. Liked the design, though.\"]},\"I05674\":{\"reviews\":[\"This tumbler is a fantastic gift for moms! It’s cute and practical! My mom giggled when she saw it and uses it every day for her coffee on the go. Great durability!\",\"I bought it for Mother’s Day, and she loved it! The 4-in-1 feature is clever, and it feels high-quality. Only downside is that I wish it was a bit bigger!\",\"Very cute and functional! The can cooler aspect is great for hot days. My mom has already received several compliments while using it. Definitely worth it!\",\"The design is adorable but the insulator doesn’t keep drinks very cold. It looks nice, though. Just wish it worked a little better for the price.\",\"Got this for my mom, and while she found it hilarious, she said it doesn’t keep her drink very hot or cold for long. It's still appreciated and used though!\"]},\"I35406\":{\"reviews\":[\"This kneeling chair is a lifesaver! My back feels so much better when I work at my desk. The adjustable height is super convenient too!\",\"I love the idea of this ergonomic chair, but it’s not the most comfortable for long periods. It takes some getting used to, but I think it helps my posture!\",\"It’s neat and colorful, and I enjoy the design. However, the cushioning feels a bit minimal after a few hours. A little more padding would have been great!\",\"This chair looks stylish in my office, but I expected more comfort. The knee pads could use extra cushioning for sure. Good for short work sessions only!\",\"Disappointing overall. The chair is difficult to adjust and not comfortable for office use. I had to return it, unfortunately. I was looking forward to liking it!\"]},\"I06346\":{\"reviews\":[\"This candle is fantastic! The scent is warm and inviting, perfect for Halloween vibes. I love how long it burns as well! Definitely a seasonal favorite!\",\"The jar is super cute and looks perfect on display! It burns well, but I was hoping the scent would be a little stronger. Still, it’s nice for cozy nights!\",\"I bought this for Halloween decoration, and it looks great! The scent isn’t overpowering, but I like that it still gives a nice ambiance. I would buy it again!\",\"While it’s pretty, I was a bit let down on the scent throw. It looks festive, but I’d like a stronger smell. A decent candle nonetheless!\",\"This candle is beautiful! It set the mood perfectly for my Halloween party. Prolonged burn time is a bonus. I’d like to get a few more for the season!\"]},\"I35358\":{\"reviews\":[\"This Mr and Mrs sign is just adorable! I used it for our wedding and it made the perfect touch for our head table. The quality is impressive! Highly recommend!\",\"I love this sign, it’s rustic and looks beautiful in our home. Great as a wedding gift! It comes nicely packaged and ready to hang with little to no damage.\",\"The dimensions are perfect for displaying at home. There was slight damage during shipping but they handled my complaint well. Love the personal touch it adds!\",\"I thought it would be bigger for the price, but it still looks cute on our wall. The design is lovely, just wish it were a bit sturdier. Would suggest to friends!\",\"The sign is pretty but feels a little flimsy for display. Overall happy with the purchase as it looks nice, just not super durable.\"]},\"I39510\":{\"reviews\":[\"This shower curtain is beautiful! The ruffles add so much character, and I love the sheer fabric. It brightens up my bathroom perfectly!\",\"Really lovely design! It’s well made and the fabric feels high quality. I do wish there was a bit more weight to it, but overall a great purchase!\",\"I was looking for something light and airy and this shower curtain fit the bill! It’s stunning and very feminine, my bathroom has never looked this good!\",\"I expected it to be a bit thicker, but it’s gorgeous. Just be careful; it does require some washing as it collects dust easily. Still worth it for the look!\",\"Great product but the color isn’t as vibrant as I thought it would be. It blends in nicely, but I hoped for more of a pop. Still, it’s a beautiful curtain!\"]},\"I03327\":{\"reviews\":[\"This wine rack is just what I needed under my cabinet! It’s sleek and saves me space. Perfect for my mini bar setup, definitely worth the money!\",\"Such a stylish piece! I love that it can hold a good amount of bottles and looks chic. Install took just a few minutes. Highly recommend this!\",\"Had some trouble getting it to stay secure, but it’s a lovely rack once you figure it out. Looks great in my kitchen!\",\"The design is nice and it looks great in my kitchen. Installation was a little tricky but ultimately worth it for the space-saving aspect.\",\"This wine rack is cute but not very sturdy. It holds a few bottles fine, but I wouldn’t trust it with heavier ones. I just wish it felt more durable.\"]},\"I21235\":{\"reviews\":[\"This mini album is adorable! Perfect size for keeping my favorite photos! The design is cute, and it feels well made for the price.\",\"I bought this for my Kpop photo card collection and it fits perfectly! The pages are just the right size. Highly recommend for fans looking to organize!\",\"So cute and functional! I love that it has a heart design. The quality is good, but the clasp feels a little flimsy. Great for the price!\",\"I thought this would be bigger. It’s really small, but it still holds enough cards for my collection. Could use a sturdier cover. Overall cute!\",\"A lovely little photo album, but I feel like it could hold a few more cards. The design is charming, just wish it was a bit more durable!\"]},\"I38322\":{\"reviews\":[\"This drying mat is a real lifesaver! It’s super absorbent and keeps my counter clean. Love the color too! Definitely recommend to everyone!\",\"I use this mat daily, and it's been fantastic! Dries my dishes quickly without leaving water spots. It's lightweight and easy to clean.\",\"Really happy with this silicone mat. The size is perfect, and it grips well to the counter. Just be sure to keep it clean after use for best results!\",\"While it's good, my only complaint is that it can slide around a bit on my countertop. Other than that, it absorbs well and looks great!\",\"I expected a thicker mat, but it works well enough. It’s decent for drying dishes, but I would prefer something with more grip. Overall an okay product.\"]},\"I43249\":{\"reviews\":[\"This shower caddy is awesome! I love that there's no drilling required—just stick it on! It holds all my shower essentials in a neat way. Highly recommend!\",\"I’m impressed by how sturdy this caddy feels! The suction holds well, even with heavy items. Easy to install and looks stylish in my bathroom!\",\"While it looks good, I had issues with the suction losing grip after a few weeks. It still functions well but could use some improvement in that department.\",\"Great concept, but it didn’t stay up longer than a few days. The shower caddy is slim and pretty, but I wish it was stronger. Disappointed.\",\"I'm really happy with this shower caddy! It has held up well for months and keeps everything organized. Easy to put up and take down!\"]},\"I22632\":{\"reviews\":[\"This digital scale is fantastic! It’s accurate and super easy to use. I love the small design, making it perfect to carry around for any of my measuring needs!\",\"Great little scale for my jewelry! The precision is excellent, and I appreciate the tare feature. Definitely a must-have for anyone needing exact measurements!\",\"I was looking for something compact, and this scale is perfect! It’s user-friendly and gives consistent readings. Really happy with my purchase!\",\"While it’s generally good, sometimes it gives an odd reading. It might need a bit of calibration sometimes, but overall it gets the job done!\",\"Decent scale but I expected more durability. The plastic feels a bit cheap, and I worry about dropping it. Still works for my needs, though.\"]},\"I33201\":{\"reviews\":[\"I love this coffee mug! The design is so fun and perfect for fishing enthusiasts. It’s durable and dishwasher safe which is a huge plus!\",\"This mug was a hit at our family gathering! It’s cute and functional, keeps drinks hot just right. I highly recommend it for any fishing loving friend!\",\"Really charming! Perfect size for a morning coffee, and it feels good to hold. Just wish it was a bit bigger. Overall a wonderful gift!\",\"I initially bought this for myself but ended up giving it to my uncle. He adored it! Great for anyone who loves a unique mug.\",\"The mug is cute, but it's a little small for my liking. I love the designs, but I wish it had a larger capacity for coffee lovers like me!\"]},\"I46624\":{\"reviews\":[\"This WDT tool is a game changer for my espresso brewing! The distribution is much better now, and it’s super easy to clean. Highly recommend for coffee lovers!\",\"I love the wooden handle—looks classy! The 10 needles do an amazing job of breaking up clumps and ensuring an even extraction. Great quality!\",\"This tool works well but the handle could be more comfortable for long use. Overall a great tool for any serious barista and very functional!\",\"While it's good, I wish the needles were a bit thicker. It works but takes a bit longer to distribute properly. Still happy with the purchase overall!\",\"Not the most durable tool out there, but it does its job well enough. The wooden design is nice, but I feel like it could break easily. Just okay.\"]},\"I43216\":{\"reviews\":[\"I absolutely love these bar stools! They’re stylish and comfortable; perfect for my counter. They really add a modern touch to my kitchen!\",\"The design is great, and they fit perfectly! I do wish they had more cushioning, but they still work well. Consider getting felt pads for the legs.\",\"These stools are beautiful but a bit tricky to assemble. Once together, they look fantastic! I get compliments on them from everyone who visits!\",\"I really love the look of these stools, but they wobble a bit when you sit down. I think I can fix it, but it’s a little annoying.\",\"Great purchase overall! The height is just right for my kitchen counter and the design is sleek. I’m happy with my choice!\"]},\"I32064\":{\"reviews\":[\"This root beer kit is awesome! It made brewing root beer a fun family project. The taste is fantastic, just like the old-fashioned kind. It’s a great gift too!\",\"I had a blast making root beer with this kit! The instructions are easy to follow, and it tastes amazing. Just make sure to have enough bottles!\",\"This kit is perfect for anyone wanting to brew their own root beer! It’s easy to use, and you get a great flavor. I’m buying a refill pack next!\",\"I was a bit skeptical, but this kit exceeded my expectations! Makes a liter of root beer quickly and the flavor is so much better than store-bought!\",\"The kit was fun to use, but I had some trouble with carbonation. A bit more explanation in the instructions would've helped. Still enjoyable overall!\"]},\"I15177\":{\"reviews\":[\"This window valance is stunning! The color is rich and it fits perfectly over my windows. It really adds a touch of elegance to the room!\",\"I love this valance! It’s a little heavier than I expected, but it drapes beautifully. Just make sure you get the right size for your curtains!\",\"Very nice design and fabric! The color options are great too. It fits well and looks fabulous in my living room. Highly recommend!\",\"It’s a beautiful valance! Just wish I had noticed that the rod wasn’t included. It took a few days to get it up, but now it looks great!\",\"The valance adds a lovely touch but could be a bit longer. Otherwise, I am satisfied with the material and look!\"]},\"I49753\":{\"reviews\":[\"These demitasse spoons are gorgeous! They add such a classic touch to my coffee set. The weight feels nice in hand and they’re dishwasher safe too!\",\"I bought this set for entertaining, and they look so elegant on the table! The polished finish is superb. Definitely worth the purchase!\",\"I love using these for my espresso! Perfect size and they just feel fancy. I’m so glad I bought them, they really elevate the experience!\",\"They look beautiful, but I noticed some scratches after one wash in the dishwasher. Just be careful and hand wash to keep them looking new!\",\"Very nice little spoons! They are on the heavier side and feel quite durable. I have no complaints so far. Will buy again if needed!\"]},\"I01721\":{\"reviews\":[\"I love this coffee table! The design is sleek and modern, and it fits perfectly in my living room. The glass top is easy to clean and looks great!\",\"What a beautiful coffee table! It adds such a stylish touch to my home. It feels sturdy, and I love the high-gloss finish. Would recommend for sure!\",\"The table is stunning but make sure you have a clear area because it takes up some space. It’s worth it for the look! Very happy with my purchase!\",\"I like the table, but it took a bit to assemble. I was worried about the glass cracking, but so far, it seems very durable!\",\"This coffee table is nice! The glass top looks chic, and the height is perfect for my couch. Just wish it came with better assembly instructions.\"]} }",
+  "usage": {
+   "completion_tokens": 6517,
+   "prompt_tokens": 9106,
+   "total_tokens": 15623,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": 0,
+    "audio_tokens": 0,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": 0,
+    "text_tokens": null
+   },
+   "prompt_tokens_details": {
+    "audio_tokens": 0,
+    "cache_write_tokens": null,
+    "cached_tokens": 0,
+    "image_tokens": null,
+    "text_tokens": null
+   }
+  }
+ },
+ "error": null,
+ "response_time": "2026-12-01T19:00:29+00:00"
+}
