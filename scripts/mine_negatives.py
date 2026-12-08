@@ -2,7 +2,6 @@ import argparse
 
 import numpy as np
 
-from src.bm25 import BM25, tokenize_all
 from src.config import RUN_DIR
 from src.data import load_catalog, load_split, load_synth, product_text, review_texts
 from src.dense import Encoder, search
@@ -10,7 +9,7 @@ from src.utils import save_json, set_seed
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("--method", choices=["dense", "bm25", "random"], default="dense")
+    parser.add_argument("--method", choices=["dense", "random"], default="dense")
     parser.add_argument("--model")
     parser.add_argument("--out", required=True)
     parser.add_argument("--similarity", choices=["dot", "cos"], default="cos")
@@ -30,9 +29,6 @@ if __name__ == "__main__":
 
     if args.method == "random":
         top = [np.random.choice(len(catalog_ids), args.depth + 1, replace=False) for _ in train]
-    elif args.method == "bm25":
-        bm25 = BM25(tokenize_all([product_text(it) for it in catalog]))
-        top = bm25.search(tokenize_all(["\n".join(review_texts(x)) for x in train]), args.depth + 1)
     else:
         encoder = Encoder(args.model)
         docs = encoder.encode([product_text(it) for it in catalog], desc="products")

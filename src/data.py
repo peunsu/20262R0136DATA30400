@@ -2,7 +2,7 @@ import json
 
 from sklearn.model_selection import train_test_split
 
-from .config import DATA_DIR, ROOT, RUN_DIR, SEED, SPLIT_PATH, VAL_SIZE
+from .config import DATA_DIR, ROOT, SEED, SPLIT_PATH, VAL_SIZE
 from .utils import load_json, save_json
 
 PRODUCT_FIELDS = ("title", "store", "features", "description")
@@ -44,12 +44,6 @@ def load_split():
     train = [x for x in gold if x["query_id"] not in val_ids]
     val = [x for x in gold if x["query_id"] in val_ids]
     return train, val
-
-
-def load_pseudo(name):
-    labels = load_json(RUN_DIR.parent / "pseudo" / f"{name}.json")
-    extra = [{**x, "item_id": labels[x["query_id"]]["item_id"]} for x in load_test() if x["query_id"] in labels]
-    return extra, {q: v["negatives"] for q, v in labels.items()}
 
 
 def load_synth(name):

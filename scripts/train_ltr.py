@@ -13,21 +13,25 @@ from transformers import get_linear_schedule_with_warmup
 
 from src.checkpoint import load_checkpoint, save_checkpoint
 from src.config import MODEL_DIR, RESULTS_PATH, RUN_DIR, SEED
-from src.data import load_catalog, load_pseudo, load_split, load_synth, product_text, review_texts
+from src.data import load_catalog, load_split, load_synth, product_text, review_texts
 from src.dense import N_REVIEWS, Encoder, search
 from src.runs import evaluate
 from src.utils import load_json, set_seed
 
 TUNING_FIELDS = ["batch_size", "lr", "epochs", "scale", "similarity", "warmup_ratio", "negatives", "neg_start",
-                 "neg_end", "batching", "refresh_from", "R@10", "R@50", "R@100", "MRR", "train_min"]
+                 "neg_end", "batching", "R@10", "R@50", "R@100", "MRR", "train_min"]
 
 
 def log_tuning(path, row):
     path = Path(path)
     new = not path.exists()
     path.parent.mkdir(parents=True, exist_ok=True)
+    fields = TUNING_FIELDS
+    if not new:
+        with path.open(newline="") as f:
+            fields = next(csv.reader(f))
     with path.open("a", newline="") as f:
-        writer = csv.DictWriter(f, fieldnames=TUNING_FIELDS)
+        writer = csv.DictWriter(f, fieldnames=fields, restval="")
         if new:
             writer.writeheader()
         writer.writerow(row)
@@ -36,10 +40,10 @@ def log_tuning(path, row):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--base", default="facebook/contriever-msmarco")
-    parser.add_argument("--out", default=str(MODEL_DIR / "contriever-ltr"))
-    parser.add_argument("--batch-size", type=int, default=64)
-    parser.add_argument("--epochs", type=int, default=3)
-    parser.add_argument("--lr", type=float, default=2e-5)
+    parser.add_argument("--out", default=str(MODEL_DIR / "contriever-ltr-tuned"))
+    parser.add_argument("--batch-size", type=int, default=128)
+    parser.add_argument("--epochs", type=int, default=5)
+    parser.add_argument("--lr", type=float, default=1e-4)
     parser.add_argument("--warmup-ratio", type=float, default=0.06)
     parser.add_argument("--scale", type=float, default=20.0)
     parser.add_argument("--similarity", choices=["cos", "dot"], default="cos")
@@ -47,8 +51,6 @@ if __name__ == "__main__":
     parser.add_argument("--neg-start", type=int, default=2)
     parser.add_argument("--neg-end", type=int, default=50)
     parser.add_argument("--batching", choices=["random", "category"], default="random")
-    parser.add_argument("--refresh-from", type=int, default=0)
-    parser.add_argument("--pseudo", default=None)
     parser.add_argument("--synth", default=None)
     parser.add_argument("--full", action="store_true")
     parser.add_argument("--no-save", action="store_true")
@@ -63,12 +65,6 @@ if __name__ == "__main__":
     if args.full:
         train = train + val
     negatives = load_json(RUN_DIR.parent / "negatives" / f"{args.negatives}.json") if args.negatives else None
-    if args.pseudo:
-        extra, extra_negatives = load_pseudo(args.pseudo)
-        train += extra
-        if negatives:
-            negatives.update(extra_negatives)
-        print(f"added {len(extra)} pseudo-labeled test queries", flush=True)
     if args.synth:
         extra = load_synth(args.synth)
         train += extra
@@ -77,13 +73,6 @@ if __name__ == "__main__":
     encoder = Encoder(args.base)
     encoder.model.gradient_checkpointing_enable(gradient_checkpointing_kwargs={"use_reentrant": False})
     encoder.model.train()
-
-    def mine(depth):
-        docs = encoder.encode([products[i] for i in ids], desc="refresh products")
-        queries = encoder.encode_groups([review_texts(x) for x in train], desc="refresh train")
-        top = search(queries, docs, depth + 1, args.similarity)
-        encoder.model.train()
-        return {x["query_id"]: [ids[j] for j in row if ids[j] != x["item_id"]][:depth] for x, row in zip(train, top)}
 
     def category_batches(epoch):
         rng = random.Random(SEED + epoch)
@@ -128,9 +117,6 @@ if __name__ == "__main__":
     step = start_epoch * steps_per_epoch
     for epoch in range(start_epoch, args.epochs):
         rng = random.Random(SEED + epoch)
-        if args.refresh_from and epoch + 1 >= args.refresh_from:
-            negatives = mine(args.neg_end)
-            print(f"refreshed negatives for epoch {epoch + 1}", flush=True)
         bar = tqdm(make_batches(epoch), desc=f"epoch {epoch + 1}/{args.epochs}")
         for idx in bar:
             batch = [train[i] for i in idx]
@@ -178,7 +164,7 @@ if __name__ == "__main__":
             "batch_size": args.batch_size, "lr": args.lr, "epochs": args.epochs, "scale": args.scale,
             "similarity": args.similarity, "warmup_ratio": args.warmup_ratio, "negatives": args.negatives or "",
             "neg_start": args.neg_start if negatives else "", "neg_end": args.neg_end if negatives else "",
-            "batching": args.batching, "refresh_from": args.refresh_from or "",
+            "batching": args.batching,
             **{k: f"{v:.4f}" for k, v in metrics.items()}, "train_min": f"{train_min:.1f}",
         })
         print("val " + " ".join(f"{k}={v:.4f}" for k, v in metrics.items()) + f" train_min={train_min:.1f}", flush=True)

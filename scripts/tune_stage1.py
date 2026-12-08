@@ -9,9 +9,9 @@ from src.config import MODEL_DIR, RESULTS_PATH, ROOT
 LOG = RESULTS_PATH.parent / "tuning_stage1.csv"
 
 
-def key(batch_size, lr, epochs, scale, similarity, warmup_ratio, negatives, neg_start, neg_end, batching, refresh=""):
+def key(batch_size, lr, epochs, scale, similarity, warmup_ratio, negatives, neg_start, neg_end, batching):
     neg = (negatives, int(neg_start), int(neg_end)) if negatives else ("", "", "")
-    return int(batch_size), float(lr), int(epochs), float(scale), similarity, float(warmup_ratio), *neg, batching, refresh
+    return int(batch_size), float(lr), int(epochs), float(scale), similarity, float(warmup_ratio), *neg, batching
 
 
 def finished():
@@ -19,7 +19,7 @@ def finished():
         return set()
     with LOG.open(newline="") as f:
         return {key(r["batch_size"], r["lr"], r["epochs"], r["scale"], r["similarity"], r["warmup_ratio"], r["negatives"],
-                    r["neg_start"], r["neg_end"], r["batching"], r.get("refresh_from", "")) for r in csv.DictReader(f)}
+                    r["neg_start"], r["neg_end"], r["batching"]) for r in csv.DictReader(f) if not r.get("refresh_from")}
 
 
 if __name__ == "__main__":
