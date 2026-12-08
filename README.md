@@ -43,11 +43,11 @@ Put the provided data files in `data/`: `catalog.json`, `train_gold.json`, `test
 ## Reproduce
 
 ```bash
-STUDENT_ID=<student id> ./run_all.sh            # train everything from scratch
-STUDENT_ID=<student id> ./run_all.sh download   # use the trained models from Google Drive
+./run_all.sh            # train everything from scratch
+./run_all.sh download   # use the trained models from Google Drive
 ```
 
-Both modes write the final submission to `outputs/submissions/<student id>_final.csv`.
+Both modes write the final submission to `outputs/submissions/2021170827_final.csv`.
 
 Approximate times on an RTX 5090:
 
@@ -62,12 +62,14 @@ Approximate times on an RTX 5090:
 
 ### Trained models (Google Drive)
 
+All four are in [this Drive folder](https://drive.google.com/drive/folders/1R7Y3gA8MjKg2V0nDO5zjKLVqRITYgjIK?usp=sharing).
+
 | Model | Used for | Link |
 |---|---|---|
-| `contriever-ltr-tuned` | stage 1, trained on 18k (val results, LTR baseline) | TODO |
-| `rankt5-large-ltr2-fid` | stage 2, trained on 18k (val results) | TODO |
-| `contriever-ltr-all` | stage 1, trained on 20k (final submission) | TODO |
-| `rankt5-large-ltr2-fid-all` | stage 2, trained on 20k (final submission) | TODO |
+| `contriever-ltr-tuned` | stage 1, trained on 18k (val results, LTR baseline) | [contriever-ltr-tuned.tar](https://drive.google.com/file/d/1bUMQ7atlr89ri-Bb8e_mZ-uiJiHt6JrE/view) |
+| `rankt5-large-ltr2-fid` | stage 2, trained on 18k (val results) | [rankt5-large-ltr2-fid.tar](https://drive.google.com/file/d/1FiwboPQsj8FRF-5bWN174W8ed4gUbIW1/view) |
+| `contriever-ltr-all` | stage 1, trained on 20k (final submission) | [contriever-ltr-all.tar](https://drive.google.com/file/d/1ESNyASLPWmm7RZ_sV0xGmvf4F_cDTOVT/view) |
+| `rankt5-large-ltr2-fid-all` | stage 2, trained on 20k (final submission) | [rankt5-large-ltr2-fid-all.tar](https://drive.google.com/file/d/1Z22bxmiSc5oUbjGNX-isxGH2vu2xQvZ1/view) |
 
 `./run_all.sh download` fetches them with `gdown` into `models/`. To download by hand, extract each `.tar` into `models/` so that `models/<name>/config.json` exists; `run_all.sh` then skips the download.
 

@@ -7,13 +7,13 @@ cd "$(dirname "$0")"
 export PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
 
 MODE=${1:-train}
-STUDENT_ID=${STUDENT_ID:-studentID}
+STUDENT_ID=${STUDENT_ID:-2021170827}
 
 declare -A DRIVE_IDS=(
-  [contriever-ltr-tuned]=FILL_ME
-  [rankt5-large-ltr2-fid]=FILL_ME
-  [contriever-ltr-all]=FILL_ME
-  [rankt5-large-ltr2-fid-all]=FILL_ME
+  [contriever-ltr-tuned]=1bUMQ7atlr89ri-Bb8e_mZ-uiJiHt6JrE
+  [rankt5-large-ltr2-fid]=1FiwboPQsj8FRF-5bWN174W8ed4gUbIW1
+  [contriever-ltr-all]=1ESNyASLPWmm7RZ_sV0xGmvf4F_cDTOVT
+  [rankt5-large-ltr2-fid-all]=1Z22bxmiSc5oUbjGNX-isxGH2vu2xQvZ1
 )
 
 download() {
