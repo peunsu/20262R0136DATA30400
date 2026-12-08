@@ -143,7 +143,7 @@ We used GPT-4o mini only for one experiment, and it is not part of the final pip
   - `llm/calls.jsonl`: the call ledger that the cap is counted from.
   - `llm/targets.json`: the products to generate reviews for.
   - `llm/synth_v4.jsonl`: the generated reviews used in the experiment.
-  - `llm/synth*_pilot.jsonl`, `llm/synth.jsonl`, `llm/synth_v4_test.jsonl`, and `llm/synth_v5_test.jsonl`: outputs of the prompt pilots.
+  - `llm/synth_v*_pilot.jsonl`, `llm/synth_v4_test.jsonl`, and `llm/synth_v5_test.jsonl`: outputs of the prompt pilots.
 - To rerun it, set `OPENAI_API_KEY` in the environment or in a `.env` file, then run `python -m scripts.make_synth_targets` and `python -m scripts.gpt_synth --split all --prompt v4 --out synth_v4.jsonl --max-calls <n>`.
 - The training scripts take `--synth synth_v4` to add the synthetic queries.
 

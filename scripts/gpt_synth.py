@@ -96,8 +96,8 @@ if __name__ == "__main__":
     parser.add_argument("--workers", type=int, default=4)
     parser.add_argument("--max-calls", type=int, required=True)
     parser.add_argument("--temperature", type=float, default=1.0)
-    parser.add_argument("--prompt", choices=["v3", "v4", "v5"], default="v3")
-    parser.add_argument("--out", default="synth.jsonl")
+    parser.add_argument("--prompt", choices=["v3", "v4", "v5"], default="v4")
+    parser.add_argument("--out", default="synth_v4.jsonl")
     args = parser.parse_args()
 
     catalog = {it["item_id"]: it for it in load_catalog()}
