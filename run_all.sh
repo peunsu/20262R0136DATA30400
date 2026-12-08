@@ -1,12 +1,66 @@
 #!/usr/bin/env bash
+# Usage:
+#   ./run_all.sh            train every model from scratch, then predict
+#   ./run_all.sh download   download the trained models from Google Drive, then predict
 set -euo pipefail
 cd "$(dirname "$0")"
+export PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
+
+MODE=${1:-train}
+STUDENT_ID=${STUDENT_ID:-studentID}
+
+declare -A DRIVE_IDS=(
+  [contriever-ltr-tuned]=FILL_ME
+  [rankt5-large-ltr2-fid]=FILL_ME
+  [contriever-ltr-all]=FILL_ME
+  [rankt5-large-ltr2-fid-all]=FILL_ME
+)
+
+download() {
+  local name=$1
+  [ -f "models/$name/config.json" ] && return
+  mkdir -p models
+  gdown "https://drive.google.com/uc?id=${DRIVE_IDS[$name]}" -O "models/$name.tar"
+  tar -xf "models/$name.tar" -C models
+  rm "models/$name.tar"
+}
 
 python -m scripts.make_split
+
+# Required baselines
 python -m scripts.run_dummy
 python -m scripts.run_bm25 --name bm25
 python -m scripts.run_dense --model facebook/contriever-msmarco --name dense_zeroshot --similarity dot
-python -m scripts.train_ltr --out models/contriever-ltr
-python -m scripts.run_dense --model models/contriever-ltr --name dense_ltr --similarity cos
-python -m scripts.run_hybrid --run-b dense_zeroshot --name hybrid_zeroshot
-python -m scripts.run_hybrid --run-b dense_ltr --name hybrid_ltr
+
+# Development pipeline: train on the 18k train split, select settings on the 2k val split
+if [ "$MODE" = download ]; then
+  download contriever-ltr-tuned
+  download rankt5-large-ltr2-fid
+else
+  python -m scripts.train_ltr --out models/contriever-ltr-tuned
+fi
+python -m scripts.run_dense --model models/contriever-ltr-tuned --name dense_ltr_tuned --similarity cos
+if [ "$MODE" != download ]; then
+  python -m scripts.mine_negatives --model models/contriever-ltr-tuned --depth 200 --out contriever-ltr-tuned
+  python -m scripts.train_ce --negatives contriever-ltr-tuned --out models/rankt5-large-ltr2-fid
+fi
+python -m scripts.run_rerank --model models/rankt5-large-ltr2-fid --first-stage dense_ltr_tuned \
+  --name rankt5_large_ltr2_fid --val-only
+
+# Final pipeline: same recipe retrained on all 20k labelled queries, val-selected depth 100 and weight 0.1
+if [ "$MODE" = download ]; then
+  download contriever-ltr-all
+  download rankt5-large-ltr2-fid-all
+else
+  python -m scripts.train_ltr --full --out models/contriever-ltr-all
+fi
+python -m scripts.run_dense --model models/contriever-ltr-all --name dense_ltr_all --similarity cos
+if [ "$MODE" != download ]; then
+  python -m scripts.mine_negatives --model models/contriever-ltr-all --full --depth 200 --out contriever-ltr-all
+  python -m scripts.train_ce --full --negatives contriever-ltr-all --out models/rankt5-large-ltr2-fid-all
+fi
+python -m scripts.run_rerank --model models/rankt5-large-ltr2-fid-all --first-stage dense_ltr_all \
+  --name rankt5_large_ltr2_fid_all --depth 100 --test-only-weight 0.1
+
+cp outputs/submissions/rankt5_large_ltr2_fid_all.csv "outputs/submissions/${STUDENT_ID}_final.csv"
+echo "final submission: outputs/submissions/${STUDENT_ID}_final.csv"
