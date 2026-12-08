@@ -19,7 +19,7 @@ def finished():
         return set()
     with LOG.open(newline="") as f:
         return {key(r["batch_size"], r["lr"], r["epochs"], r["scale"], r["similarity"], r["warmup_ratio"], r["negatives"],
-                    r["neg_start"], r["neg_end"], r["batching"]) for r in csv.DictReader(f) if not r.get("refresh_from")}
+                    r["neg_start"], r["neg_end"], r["batching"]) for r in csv.DictReader(f)}
 
 
 if __name__ == "__main__":

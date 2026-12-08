@@ -26,12 +26,8 @@ def log_tuning(path, row):
     path = Path(path)
     new = not path.exists()
     path.parent.mkdir(parents=True, exist_ok=True)
-    fields = TUNING_FIELDS
-    if not new:
-        with path.open(newline="") as f:
-            fields = next(csv.reader(f))
     with path.open("a", newline="") as f:
-        writer = csv.DictWriter(f, fieldnames=fields, restval="")
+        writer = csv.DictWriter(f, fieldnames=TUNING_FIELDS)
         if new:
             writer.writeheader()
         writer.writerow(row)
