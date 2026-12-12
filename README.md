@@ -6,9 +6,9 @@ Each query is five user reviews of one product whose identity is hidden. The sys
 
 ## Pipeline
 
-```
-5 reviews ─► retriever (fine-tuned Contriever) ─► 100 candidates ─► reranker (fine-tuned RankT5-large, FiD) ─► rank fusion ─► 10 products
-```
+![Inference pipeline: a fine-tuned Contriever retriever selects 100 candidates, and a fine-tuned RankT5-large FiD reranker scores them before rank fusion returns ten products.](assets/framework.png)
+
+*Inference pipeline (Figure 1 of the report). Gray boxes are inputs, blue boxes are Contriever, orange boxes are RankT5, and white boxes are intermediate results and the output.*
 
 - **Retriever.** Starts from [`facebook/contriever-msmarco`](https://huggingface.co/facebook/contriever-msmarco) ([Izacard et al., 2022](https://arxiv.org/abs/2112.09118)).
   - It embeds each review and each product separately. The query vector is the mean of the five review embeddings.
@@ -54,19 +54,45 @@ pip install -r requirements.txt
 
 We ran everything with Python 3.12, PyTorch 2.11.0 (CUDA 12.8), and one NVIDIA RTX 5090 (32 GB). The provided data files are already in `data/`.
 
-## Run
+## Reproduce the final submission
 
 ```bash
-./run_all.sh download                    # predict with our trained checkpoints
-./run_all.sh                             # train every model from scratch, then predict
-RERANK_BATCH=128 ./run_all.sh download   # on a GPU with less than 24 GB
+./run_all.sh final                       # download the final checkpoints and predict
+RERANK_BATCH=128 ./run_all.sh final      # the same on a GPU with less than 24 GB
 ```
 
-Both modes write the final submission to `outputs/submissions/2021170827_final.csv`. `run_all.sh` runs these steps in order:
+This mode does three things:
+1. It downloads the two final checkpoints from Google Drive (about 3.4 GB). Both were trained on train + val.
+2. It retrieves 100 candidates for each test query and reranks them.
+3. It writes the final submission to `outputs/submissions/2021170827_final.csv` (public Recall@10 0.82485).
+
+It takes about 13 h on an RTX 5090, almost all of it reranking the test set.
+
+### Checkpoints
+
+All four checkpoints are in [this Google Drive folder](https://drive.google.com/drive/folders/1R7Y3gA8MjKg2V0nDO5zjKLVqRITYgjIK?usp=sharing). The `final` mode uses the last two.
+
+| Checkpoint | Model | Trained on | Used for | Size | Link |
+|---|---|---|---|---|---|
+| `contriever-ltr-tuned` | retriever | training split (18k) | validation results | 0.4 GB | [tar](https://drive.google.com/file/d/1bUMQ7atlr89ri-Bb8e_mZ-uiJiHt6JrE/view) |
+| `rankt5-large-ltr2-fid` | reranker | training split (18k) | validation results | 3.0 GB | [tar](https://drive.google.com/file/d/1FiwboPQsj8FRF-5bWN174W8ed4gUbIW1/view) |
+| `contriever-ltr-all` | retriever | train + val (20k) | final submission | 0.4 GB | [tar](https://drive.google.com/file/d/1ESNyASLPWmm7RZ_sV0xGmvf4F_cDTOVT/view) |
+| `rankt5-large-ltr2-fid-all` | reranker | train + val (20k) | final submission | 3.0 GB | [tar](https://drive.google.com/file/d/1Z22bxmiSc5oUbjGNX-isxGH2vu2xQvZ1/view) |
+
+`run_all.sh` fetches the checkpoints with `gdown`. To download them by hand, extract each `.tar` into `models/` so that `models/<name>/config.json` exists. `run_all.sh` then skips the download.
+
+## Train from scratch
+
+```bash
+./run_all.sh            # train every model, then reproduce every reported result
+./run_all.sh download   # the same results with our four checkpoints instead of training
+```
+
+Both modes run these steps in order:
 1. The train/val split.
 2. The required baselines: random, BM25, and zero-shot Contriever.
 3. The pipeline trained on the training split, scored on validation.
-4. The pipeline retrained on train + val, which produces the test submission.
+4. The pipeline retrained on train + val, which produces the final submission at the same path as above.
 
 Each run writes:
 - its ranking to `outputs/runs/<run>.{val,test}.json`
@@ -82,20 +108,7 @@ Training scripts save a checkpoint after every epoch, and rerunning the same com
 | Reranker training (18k / 20k) | 16.6 h / 18.4 h |
 | Reranking, validation / test | 1.3 h / 13 h |
 
-A full training run takes about 50 h. `download` skips training and takes about 15 h, most of it reranking the test set.
-
-## Checkpoints
-
-All four checkpoints are in [this Google Drive folder](https://drive.google.com/drive/folders/1R7Y3gA8MjKg2V0nDO5zjKLVqRITYgjIK?usp=sharing).
-
-| Checkpoint | Model | Trained on | Used for | Link |
-|---|---|---|---|---|
-| `contriever-ltr-tuned` | retriever | training split (18k) | validation results | [tar](https://drive.google.com/file/d/1bUMQ7atlr89ri-Bb8e_mZ-uiJiHt6JrE/view) |
-| `rankt5-large-ltr2-fid` | reranker | training split (18k) | validation results | [tar](https://drive.google.com/file/d/1FiwboPQsj8FRF-5bWN174W8ed4gUbIW1/view) |
-| `contriever-ltr-all` | retriever | train + val (20k) | final submission | [tar](https://drive.google.com/file/d/1ESNyASLPWmm7RZ_sV0xGmvf4F_cDTOVT/view) |
-| `rankt5-large-ltr2-fid-all` | reranker | train + val (20k) | final submission | [tar](https://drive.google.com/file/d/1Z22bxmiSc5oUbjGNX-isxGH2vu2xQvZ1/view) |
-
-`./run_all.sh download` fetches them with `gdown`. To download them by hand, extract each `.tar` into `models/` so that `models/<name>/config.json` exists. `run_all.sh` then skips the download.
+Training from scratch takes about 50 h. `download` skips training and takes about 15 h.
 
 ## Pretrained models and their training data
 
@@ -116,7 +129,7 @@ The table follows the rows of Table 3 in the report. All ablations are scored on
 
 | Report row | Command |
 |---|---|
-| No reranker | run `dense_ltr_tuned` (written by `run_all.sh`) |
+| No reranker | run `dense_ltr_tuned` (written by `run_all.sh` in the `train` and `download` modes) |
 | Reranker without fine-tuning | `run_rerank --model Soyoung97/RankT5-large` |
 | Zero-shot Contriever / BM25 as retriever | `run_rerank --first-stage dense_zeroshot` / `--first-stage bm25` |
 | Rerank 50 instead of 100 candidates | printed in the depth × weight grid of every validation `run_rerank` |
@@ -160,4 +173,5 @@ results/      validation scores, retriever grid search, Kaggle public scores
 splits/       validation query IDs
 llm/          all GPT-4o mini prompts and outputs
 notebooks/    provided random baseline
+assets/       pipeline figure
 ```
