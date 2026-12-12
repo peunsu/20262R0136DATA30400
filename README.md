@@ -68,6 +68,8 @@ This mode does three things:
 
 It takes about 13 h on an RTX 5090, almost all of it reranking the test set.
 
+Our submitted file is `results/2021170827_final.csv`. To check a reproduction, run `cmp outputs/submissions/2021170827_final.csv results/2021170827_final.csv`. On a different GPU or with a smaller `RERANK_BATCH`, bfloat16 rounding can change a few rankings.
+
 ### Checkpoints
 
 All four checkpoints are in [this Google Drive folder](https://drive.google.com/drive/folders/1R7Y3gA8MjKg2V0nDO5zjKLVqRITYgjIK?usp=sharing). The `final` mode uses the last two.
@@ -169,7 +171,7 @@ run_all.sh    full pipeline
 scripts/      entry points (python -m scripts.<name>): split, baselines, training, retrieval, reranking, GPT experiment
 src/          BM25, Contriever encoder, RankT5 reranker, data loading, evaluation, submission checks
 data/         provided data files
-results/      validation scores, retriever grid search, Kaggle public scores
+results/      validation scores, retriever grid search, Kaggle public scores, submitted CSV
 splits/       validation query IDs
 llm/          all GPT-4o mini prompts and outputs
 notebooks/    provided random baseline
