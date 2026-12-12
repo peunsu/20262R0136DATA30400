@@ -157,7 +157,7 @@ GPT-4o mini was used only for the synthetic-review experiment in Section 5.3 of 
   - `synth_v4.jsonl`: the generated reviews.
   - `synth_v*_pilot.jsonl` and `synth_v*_test.jsonl`: outputs of the prompt pilots.
 - **To rerun it:**
-  1. Set `OPENAI_API_KEY`.
+  1. Set `OPENAI_API_KEY`, either in the environment (`export OPENAI_API_KEY=<key>`) or as a line `OPENAI_API_KEY=<key>` in a `.env` file at the repository root. `.env` is git-ignored.
   2. Run `python -m scripts.make_synth_targets`.
   3. Run `python -m scripts.gpt_synth --split all --prompt v4 --out synth_v4.jsonl --max-calls <n>`.
   4. Pass `--synth synth_v4` to the training scripts.
